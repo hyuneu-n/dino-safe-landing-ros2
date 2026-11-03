@@ -1,0 +1,84 @@
+{
+  "scope": "Actual odom XY displacement / observer wall dt, not aerodynamic airspeed. Cruise includes safety holds and in-place turns.",
+  "cruise_odom_pairs": 8156,
+  "odom_wall_interval_s": {
+    "count": 8156,
+    "median": 0.019589230534620583,
+    "p95": 0.028346388309728354,
+    "maximum": 0.1325238540302962
+  },
+  "observed_xy_speed_wall_mps": {
+    "count": 8156,
+    "median": 1.7169698204832395,
+    "p95": 18.32028211517909,
+    "maximum": 164.82127915040343
+  },
+  "yaw_increment_deg": {
+    "count": 8156,
+    "median": 0.0,
+    "p95": 0.5759999999999942,
+    "maximum": 3.0239999999997385
+  },
+  "cruise_low_translation_wall_s": 78.19935458246619,
+  "stationary_definition": "XY/Z displacement <0.001m and yaw change <0.0001rad; long event threshold 0.15 wall seconds. Distinguish odom oversampling from actual holds.",
+  "stationary_events_ge_150ms": [
+    {
+      "duration_s": 0.4037717201281339,
+      "reasons": [
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.21444499399513006,
+      "reasons": [
+        "CRUISE H2 wp11/61 cost=0.35"
+      ]
+    },
+    {
+      "duration_s": 0.16423788107931614,
+      "reasons": [
+        "CRUISE H2 wp55/61 cost=0.02",
+        "CRUISE H2 wp55/61 cost=0.17",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    }
+  ],
+  "status_counts": {
+    "NO_PATH": 4,
+    "NO_SENSOR": 2,
+    "OK": 448
+  },
+  "control_events": 29755,
+  "commands": 6124,
+  "command_ack_ms": {
+    "count": 6124,
+    "median": 11.693588458001614,
+    "p95": 26.855499343946565,
+    "maximum": 72.83535902388394
+  },
+  "command_failures": 0,
+  "command_unacknowledged": 0,
+  "integration_dt_s": {
+    "count": 6123,
+    "median": 0.03999999999999204,
+    "p95": 0.060000000000002274,
+    "maximum": 0.1
+  },
+  "tick_compute_ms": {
+    "count": 6123,
+    "median": 1.403024885803461,
+    "p95": 21.907325368374586,
+    "maximum": 75.55796694941819
+  },
+  "measured_xy_speed_sim_mps": {
+    "count": 8163,
+    "median": 1.9999999999991562,
+    "p95": 16.00000000000565,
+    "maximum": 47.99999999996594
+  },
+  "gate_counts": {
+    "WAIT_SERVICE": 453,
+    "WAIT_ODOM": 19,
+    "STALE_ODOM": 0
+  }
+}

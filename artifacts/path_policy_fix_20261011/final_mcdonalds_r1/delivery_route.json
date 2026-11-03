@@ -1,0 +1,80 @@
+{
+  "layout": "metropolis",
+  "seed": 0,
+  "start_xy": [
+    -210.0,
+    -88.0
+  ],
+  "target_xy": [
+    172.0,
+    68.0
+  ],
+  "waypoints_xy": [
+    [
+      -210.0,
+      -88.0
+    ],
+    [
+      -175.0,
+      -88.0
+    ],
+    [
+      -175.0,
+      -112.0
+    ],
+    [
+      -150.0,
+      -112.0
+    ],
+    [
+      -150.0,
+      -56.0
+    ],
+    [
+      -150.0,
+      0.0
+    ],
+    [
+      -90.0,
+      0.0
+    ],
+    [
+      -30.0,
+      0.0
+    ],
+    [
+      30.0,
+      0.0
+    ],
+    [
+      90.0,
+      0.0
+    ],
+    [
+      150.0,
+      0.0
+    ],
+    [
+      172.0,
+      68.0
+    ]
+  ],
+  "selected_destination": {
+    "id": "mcdonalds_delivery",
+    "label": "맥도날드 · 매장 앞 픽업",
+    "kind": "restaurant",
+    "x": 172,
+    "y": 68,
+    "z": 0,
+    "note": "간판·파라솔·주차 차량이 있는 매장 앞 배송 공간",
+    "requires_elevation_support": false,
+    "flight_validated": false,
+    "nominal_target_blocked": false,
+    "obstacles": [
+      "railing",
+      "low cargo",
+      "planter"
+    ],
+    "scan_altitude": 12
+  }
+}

@@ -1,0 +1,530 @@
+[
+  {
+    "destination": "mcdonalds_delivery",
+    "algorithm": "astar",
+    "seed": 0,
+    "planning_ms": 0.033684002119116485,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "expanded": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          252.0,
+          148.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "mcdonalds_delivery",
+    "algorithm": "rrtstar",
+    "seed": 0,
+    "planning_ms": 0.016220001270994544,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          252.0,
+          148.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "mcdonalds_delivery",
+    "algorithm": "rrtstar",
+    "seed": 1,
+    "planning_ms": 0.02026799484156072,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          252.0,
+          148.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "mcdonalds_delivery",
+    "algorithm": "rrtstar",
+    "seed": 2,
+    "planning_ms": 0.017213002138305455,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          252.0,
+          148.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "civic_plaza",
+    "algorithm": "astar",
+    "seed": 0,
+    "planning_ms": 0.028353999368846416,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "expanded": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          140.0,
+          105.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "civic_plaza",
+    "algorithm": "rrtstar",
+    "seed": 0,
+    "planning_ms": 0.018244994862470776,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          140.0,
+          105.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "civic_plaza",
+    "algorithm": "rrtstar",
+    "seed": 1,
+    "planning_ms": 0.023724001948721707,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          140.0,
+          105.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "civic_plaza",
+    "algorithm": "rrtstar",
+    "seed": 2,
+    "planning_ms": 0.01625100412638858,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          140.0,
+          105.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "subway_delivery",
+    "algorithm": "astar",
+    "seed": 0,
+    "planning_ms": 0.029164999432396144,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "expanded": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -184.0
+        ],
+        [
+          150.0,
+          -8.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "subway_delivery",
+    "algorithm": "rrtstar",
+    "seed": 0,
+    "planning_ms": 0.01756299752742052,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -184.0
+        ],
+        [
+          150.0,
+          -8.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "subway_delivery",
+    "algorithm": "rrtstar",
+    "seed": 1,
+    "planning_ms": 0.018074999388772994,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -184.0
+        ],
+        [
+          150.0,
+          -8.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "subway_delivery",
+    "algorithm": "rrtstar",
+    "seed": 2,
+    "planning_ms": 0.014197001291904598,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -184.0
+        ],
+        [
+          150.0,
+          -8.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "campus_delivery",
+    "algorithm": "astar",
+    "seed": 0,
+    "planning_ms": 0.036219003959558904,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "expanded": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          420.0,
+          410.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "campus_delivery",
+    "algorithm": "rrtstar",
+    "seed": 0,
+    "planning_ms": 0.018934995750896633,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          420.0,
+          410.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "campus_delivery",
+    "algorithm": "rrtstar",
+    "seed": 1,
+    "planning_ms": 0.017402999219484627,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          420.0,
+          410.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "campus_delivery",
+    "algorithm": "rrtstar",
+    "seed": 2,
+    "planning_ms": 0.014586999895982444,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "BLOCKED_ENDPOINT",
+      "nodes": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_mesh_aabbs": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          420.0,
+          410.0
+        ]
+      ],
+      "mesh_policy": "Conservative whole-mesh AABB at cruise slab; may reject feasible passages",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  }
+]

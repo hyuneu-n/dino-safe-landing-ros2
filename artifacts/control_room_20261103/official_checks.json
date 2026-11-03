@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "top theme toggle",
+    "original layout retained",
+    "local NotoSansKR loaded",
+    "concise labels",
+    "native dark canvas",
+    "theme persisted",
+    "responsive widths"
+  ],
+  "page_errors": []
+}

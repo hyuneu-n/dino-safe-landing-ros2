@@ -1,0 +1,76 @@
+{
+  "scope": "Actual odom XY displacement / observer wall dt, not aerodynamic airspeed. Cruise includes safety holds and in-place turns.",
+  "cruise_odom_pairs": 4110,
+  "odom_wall_interval_s": {
+    "count": 4110,
+    "median": 0.020001466968096793,
+    "p95": 0.020520959014538674,
+    "maximum": 0.029947393108159304
+  },
+  "observed_xy_speed_wall_mps": {
+    "count": 4110,
+    "median": 3.987320561610578,
+    "p95": 15.9917854022309,
+    "maximum": 18.85534060901065
+  },
+  "yaw_increment_deg": {
+    "count": 4110,
+    "median": 0.0,
+    "p95": 0.8159999999998466,
+    "maximum": 1.5360000000000322
+  },
+  "cruise_low_translation_wall_s": 33.29498055926524,
+  "stationary_definition": "XY/Z displacement <0.001m and yaw change <0.0001rad; long event threshold 0.15 wall seconds. Distinguish odom oversampling from actual holds.",
+  "stationary_events_ge_150ms": [
+    {
+      "duration_s": 0.27612676890566945,
+      "reasons": [
+        "CRUISE H2 wp1/37 cost=0.16",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.15982023207470775,
+      "reasons": [
+        "CRUISE H2 wp9/37 cost=0.34"
+      ]
+    }
+  ],
+  "status_counts": {
+    "NO_SENSOR": 1,
+    "OK": 248
+  },
+  "control_events": 19231,
+  "commands": 4116,
+  "command_ack_ms": {
+    "count": 4116,
+    "median": 5.5959096644073725,
+    "p95": 9.460038447286934,
+    "maximum": 42.411701986566186
+  },
+  "command_failures": 0,
+  "command_unacknowledged": 0,
+  "integration_dt_s": {
+    "count": 4116,
+    "median": 0.03999999999999204,
+    "p95": 0.04000000000000625,
+    "maximum": 0.060000000000002274
+  },
+  "tick_compute_ms": {
+    "count": 4116,
+    "median": 0.9253425523638725,
+    "p95": 6.602552544791251,
+    "maximum": 28.29966600984335
+  },
+  "measured_xy_speed_sim_mps": {
+    "count": 4109,
+    "median": 3.9999999999999867,
+    "p95": 16.00000000000005,
+    "maximum": 16.00000000000614
+  },
+  "gate_counts": {
+    "WAIT_SERVICE": 1,
+    "WAIT_ODOM": 0,
+    "STALE_ODOM": 27
+  }
+}

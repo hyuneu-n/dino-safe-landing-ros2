@@ -1,0 +1,153 @@
+{
+  "passed": true,
+  "pages": 13,
+  "png_size": [
+    3840,
+    2160
+  ],
+  "pptx": "/home/hyuneun/safe_landing/docs/presentation/path_planning_seminar_20261016_4k.pptx",
+  "zip": "/home/hyuneun/safe_landing/docs/presentation/path_planning_slides_20261016_4k.zip",
+  "video_embedded": false,
+  "video_page": 7,
+  "video_rectangle_cm": {
+    "x": 1.719,
+    "y": 4.394,
+    "width": 23.255,
+    "height": 13.081
+  },
+  "pdf_unchanged": true,
+  "pdf_present": true,
+  "pdf_path": "/home/hyuneun/safe_landing/docs/presentation/종합설계_서현은_261016.pdf",
+  "records": [
+    {
+      "page": 1,
+      "label": "표지",
+      "file": "slide_01.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "2a9a39ce88146f4f47682bc8e2eab8bb6e13f274c1d9eebb6a6392fc9cf8ff38"
+    },
+    {
+      "page": 2,
+      "label": "본문 01",
+      "file": "slide_02.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "0e2571672d55fc2a3f25300e13bbcca8c9146f0a59c19d0e2e1d73c201b2a21a"
+    },
+    {
+      "page": 3,
+      "label": "본문 02",
+      "file": "slide_03.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "8383deccab2201e5eddd0feed4fa97f791cb1c0a264f8ecccf7e7e1a9e3fc9b4"
+    },
+    {
+      "page": 4,
+      "label": "본문 03",
+      "file": "slide_04.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "1eb5de9f0b44bfb26cf04c1b2096742d552a3d4a2160b159f6c418e5a1652f8c"
+    },
+    {
+      "page": 5,
+      "label": "본문 04",
+      "file": "slide_05.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "c412137eab1661b49751bf83dee9c25d3ad3e8c5ccb1769197f7974f68308882"
+    },
+    {
+      "page": 6,
+      "label": "본문 05",
+      "file": "slide_06.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "fcbe2ff1a5e1c6d192777068ebb0ddd45e5aef46d9b626b5e612d3afe540e072"
+    },
+    {
+      "page": 7,
+      "label": "본문 06",
+      "file": "slide_07.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "3f3475d8498758405f9efae217a5fa25c2a2d7e70a97197e6f396207e28a7bfc"
+    },
+    {
+      "page": 8,
+      "label": "본문 07",
+      "file": "slide_08.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "b29e908a53c9830401e25ff4c092defc73a2679601cec3d99c718fc0ba076132"
+    },
+    {
+      "page": 9,
+      "label": "부록 1",
+      "file": "slide_09.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "b8cfe2acb0ccedac2f491e4f0e94230cb80ec824b4db783eb00deddcea3b19d7"
+    },
+    {
+      "page": 10,
+      "label": "부록 2",
+      "file": "slide_10.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "d9c2ac036dbfe7c5b33b0c32cbf68822988c659e4aed2991452e0d1efe0bcfce"
+    },
+    {
+      "page": 11,
+      "label": "부록 3",
+      "file": "slide_11.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "03456eff45f47a4e32a0b944f1695d87fdc53a5f5144e244013c772b5e1f7a7b"
+    },
+    {
+      "page": 12,
+      "label": "부록 4",
+      "file": "slide_12.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "6aacac364ac356b8dd08376ccc69c22c5facf95a2904d3a1cfe51e4df521b003"
+    },
+    {
+      "page": 13,
+      "label": "부록 5",
+      "file": "slide_13.png",
+      "size": [
+        3840,
+        2160
+      ],
+      "sha256": "470f06ca08d46f6c1c4f49611680ff0a36927b8062b86e5906f342786ee14e60"
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "protocol": {
+    "created_wall": 1793205220.6114686,
+    "frozen_sha256": {
+      "mission_controller.py": "1bfc097124b6c3fac801c8d7d4a4f76845be257f87ca1d0f36bd431231b92704",
+      "motion_feedback.py": "916e517a83cb1339cf12583b59c5980c1e18eb000ad7a33a3264431b7b95c176",
+      "geometric_rollout_planner.py": "e4a595d5d4ade9a6fd1524038442cc013c2bfca8ec0118f216cae1578661b1f9",
+      "local_path_planner.py": "ea448ada4db8c623b31d9c6339db7cf2659169003234b6652f6b9b740340587c",
+      "geometric_global_planner.py": "9aa9c9786da2fd909a3daefa00ae54e3a13b93bf7ab703f8a85d50858a00e7b7",
+      "landing_detector.py": "f7c26ebaeb199672a3df7e62f4e8b479d92adf15de33aa5c44e01b76a98c4534",
+      "landing_geometry.py": "ff4deca7b72d0843b2fef5df6246406d55b70680ffcc2b0e8c43cbc751037ed3",
+      "landing_policy.py": "75a2579b718fc420f8dc47335eff9d33bb62dcb2d89453731aaf67ec5c713ac8",
+      "landing_surface_policy.py": "e68ccba98200ac1bac092f5f3e02612bc17ff14e2d5cc77dbc3e979bf13a91cf",
+      "eval/run_metropolis_obstacle.sh": "2da550d773d877afe021c3e6bef445083031bb1c3ab660fc46f135ac8bf92abd",
+      "eval/check_dynamic_obstacle.py": "d5d9bdf9b5a403b398fb6b2711a419d63c50bfe18d2c5cd9317505010ba6bd03",
+      "worlds/generated/metropolis_seed0.world": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09"
+    },
+    "specs": [
+      {
+        "label": "subway_1",
+        "destination": "subway_delivery",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "mcdonalds_1",
+        "destination": "mcdonalds_delivery",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "civic_1",
+        "destination": "civic_plaza",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "campus_1",
+        "destination": "campus_delivery",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "subway_2",
+        "destination": "subway_delivery",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "mcdonalds_2",
+        "destination": "mcdonalds_delivery",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "civic_2",
+        "destination": "civic_plaza",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "campus_2",
+        "destination": "campus_delivery",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "subway_3",
+        "destination": "subway_delivery",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "mcdonalds_3",
+        "destination": "mcdonalds_delivery",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "civic_3",
+        "destination": "civic_plaza",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "campus_3",
+        "destination": "campus_delivery",
+        "kind": "normal",
+        "ahead": 22
+      },
+      {
+        "label": "obstacle_18",
+        "destination": "mcdonalds_delivery",
+        "kind": "obstacle",
+        "ahead": 18
+      },
+      {
+        "label": "obstacle_22",
+        "destination": "mcdonalds_delivery",
+        "kind": "obstacle",
+        "ahead": 22
+      },
+      {
+        "label": "obstacle_26",
+        "destination": "mcdonalds_delivery",
+        "kind": "obstacle",
+        "ahead": 26
+      },
+      {
+        "label": "front_faults",
+        "destination": "mcdonalds_delivery",
+        "kind": "front_faults",
+        "ahead": 22
+      },
+      {
+        "label": "down_fault_abort",
+        "destination": "mcdonalds_delivery",
+        "kind": "down_fault_abort",
+        "ahead": 22
+      }
+    ],
+    "configured_max_speed_mps": 8,
+    "segment_sec": 0.5,
+    "segments": 2,
+    "prediction_sec": 1.0,
+    "nominal_control_hz": 30,
+    "nominal_replan_sec": 0.25,
+    "arrival_tolerance_m": 2.0,
+    "scope": "All routes use the original metropolis with one static obstacle spawned in flight. Normal trials repeat identical start/route conditions; no arbitrary-location or moving-object guarantee.",
+    "acceptance": "Measured arrival <=2m, positive conservative primitive body clearance, no audited primitive/mesh surface overlap; motion jump <=5deg/odom record. Fault abort separately expected, never arrival success."
+  },
+  "completed": 5,
+  "planned": 17,
+  "expected_passes": 4,
+  "runs": [
+    {
+      "label": "subway_1",
+      "destination": "subway_delivery",
+      "kind": "normal",
+      "ahead": 22,
+      "exit_code": 0,
+      "audit_exit_codes": {
+        "mesh": 0,
+        "motion": 0,
+        "control": 0
+      },
+      "mesh_audit_exit_code": 0,
+      "overall_passed": true,
+      "world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+      "goal": [
+        70.0,
+        -104.0
+      ],
+      "elapsed_sec": 106.17114578885958,
+      "final_position": [
+        69.93750315745197,
+        -105.05256011803425,
+        0.39999816894531326
+      ],
+      "goal_distance_m": 1.0544138928356115,
+      "trajectory_collision_samples": 0,
+      "trajectory_sample_count": 7475,
+      "minimum_horizontal_surface_clearance_m": 1.0508337459446295,
+      "geometry_scope": "Explicit SDF boxes/cylinders only, excludes model:// included meshes; conservative vertical quantization. Not a complete landing-surface or physics validation.",
+      "source_files": [
+        "flight_check.json",
+        "full_flight_audit.json"
+      ],
+      "conservative_primitive_body_clearance_lower_bound_m": 0.5508337459446295,
+      "actual_obstacle_xy": [
+        -188.0,
+        -88.0
+      ],
+      "depth_obstacle_seen": true,
+      "mesh_surface_clear": true,
+      "mesh_overlap_samples": 0,
+      "parsed_mesh_count": 110,
+      "unsupported_mesh_count": 0,
+      "plan_ms_median": 56.34,
+      "plan_ms_p95": 74.845,
+      "status_counts": {
+        "NO_SENSOR": 1,
+        "OK": 164,
+        "NO_PATH": 4,
+        "EXECUTION_GUARD_STOP": 1
+      },
+      "odom_path_length_m": 321.92606377178714,
+      "strict_passed": true,
+      "expected_outcome_passed": true,
+      "final_mission": "LANDED",
+      "fault_hold_passed": null
+    },
+    {
+      "label": "mcdonalds_1",
+      "destination": "mcdonalds_delivery",
+      "kind": "normal",
+      "ahead": 22,
+      "exit_code": 0,
+      "audit_exit_codes": {
+        "mesh": 0,
+        "motion": 0,
+        "control": 0
+      },
+      "mesh_audit_exit_code": 0,
+      "overall_passed": true,
+      "world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+      "goal": [
+        172.0,
+        68.0
+      ],
+      "elapsed_sec": 130.4880330679007,
+      "final_position": [
+        172.0,
+        68.0,
+        0.4899983215332039
+      ],
+      "goal_distance_m": 0.0,
+      "trajectory_collision_samples": 0,
+      "trajectory_sample_count": 9538,
+      "minimum_horizontal_surface_clearance_m": 2.365412974638111,
+      "geometry_scope": "Explicit SDF boxes/cylinders only, excludes model:// included meshes; conservative vertical quantization. Not a complete landing-surface or physics validation.",
+      "source_files": [
+        "flight_check.json",
+        "full_flight_audit.json"
+      ],
+      "conservative_primitive_body_clearance_lower_bound_m": 1.8654129746381112,
+      "actual_obstacle_xy": [
+        -188.0,
+        -88.0
+      ],
+      "depth_obstacle_seen": true,
+      "mesh_surface_clear": true,
+      "mesh_overlap_samples": 0,
+      "parsed_mesh_count": 110,
+      "unsupported_mesh_count": 0,
+      "plan_ms_median": 51.891,
+      "plan_ms_p95": 80.621,
+      "status_counts": {
+        "NO_SENSOR": 1,
+        "OK": 248
+      },
+      "odom_path_length_m": 454.892509236992,
+      "strict_passed": true,
+      "expected_outcome_passed": true,
+      "final_mission": "LANDED",
+      "fault_hold_passed": null
+    },
+    {
+      "label": "civic_1",
+      "destination": "civic_plaza",
+      "kind": "normal",
+      "ahead": 22,
+      "exit_code": 0,
+      "audit_exit_codes": {
+        "mesh": 0,
+        "motion": 0,
+        "control": 0
+      },
+      "mesh_audit_exit_code": 0,
+      "overall_passed": true,
+      "world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+      "goal": [
+        60.0,
+        25.0
+      ],
+      "elapsed_sec": 105.59822435583919,
+      "final_position": [
+        59.41791725462211,
+        23.894385446587446,
+        0.6699967193603523
+      ],
+      "goal_distance_m": 1.2494814377109817,
+      "trajectory_collision_samples": 0,
+      "trajectory_sample_count": 7489,
+      "minimum_horizontal_surface_clearance_m": 0.980407254874855,
+      "geometry_scope": "Explicit SDF boxes/cylinders only, excludes model:// included meshes; conservative vertical quantization. Not a complete landing-surface or physics validation.",
+      "source_files": [
+        "flight_check.json",
+        "full_flight_audit.json"
+      ],
+      "conservative_primitive_body_clearance_lower_bound_m": 0.4804072548748551,
+      "actual_obstacle_xy": [
+        -188.0,
+        -88.0
+      ],
+      "depth_obstacle_seen": true,
+      "mesh_surface_clear": true,
+      "mesh_overlap_samples": 0,
+      "parsed_mesh_count": 110,
+      "unsupported_mesh_count": 0,
+      "plan_ms_median": 57.077,
+      "plan_ms_p95": 82.106,
+      "status_counts": {
+        "OK": 168
+      },
+      "odom_path_length_m": 333.54264159897974,
+      "strict_passed": true,
+      "expected_outcome_passed": true,
+      "final_mission": "LANDED",
+      "fault_hold_passed": null
+    },
+    {
+      "label": "campus_1",
+      "destination": "campus_delivery",
+      "kind": "normal",
+      "ahead": 22,
+      "exit_code": 1,
+      "audit_exit_codes": {},
+      "expected_outcome_passed": false,
+      "final_mission": null,
+      "fault_hold_passed": null
+    },
+    {
+      "label": "subway_2",
+      "destination": "subway_delivery",
+      "kind": "normal",
+      "ahead": 22,
+      "exit_code": 0,
+      "audit_exit_codes": {
+        "mesh": 0,
+        "motion": 0,
+        "control": 0
+      },
+      "mesh_audit_exit_code": 0,
+      "overall_passed": true,
+      "world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+      "goal": [
+        70.0,
+        -104.0
+      ],
+      "elapsed_sec": 103.91687941900454,
+      "final_position": [
+        70.10714265467526,
+        -105.01730498806756,
+        0.40000007629394607
+      ],
+      "goal_distance_m": 1.0229315652564495,
+      "trajectory_collision_samples": 0,
+      "trajectory_sample_count": 7373,
+      "minimum_horizontal_surface_clearance_m": 1.0158153014136957,
+      "geometry_scope": "Explicit SDF boxes/cylinders only, excludes model:// included meshes; conservative vertical quantization. Not a complete landing-surface or physics validation.",
+      "source_files": [
+        "flight_check.json",
+        "full_flight_audit.json"
+      ],
+      "conservative_primitive_body_clearance_lower_bound_m": 0.5158153014136957,
+      "actual_obstacle_xy": [
+        -188.0,
+        -88.0
+      ],
+      "depth_obstacle_seen": true,
+      "mesh_surface_clear": true,
+      "mesh_overlap_samples": 0,
+      "parsed_mesh_count": 110,
+      "unsupported_mesh_count": 0,
+      "plan_ms_median": 57.699,
+      "plan_ms_p95": 72.195,
+      "status_counts": {
+        "NO_SENSOR": 1,
+        "OK": 163,
+        "NO_PATH": 4
+      },
+      "odom_path_length_m": 321.8579941850126,
+      "strict_passed": true,
+      "expected_outcome_passed": true,
+      "final_mission": "LANDED",
+      "fault_hold_passed": null
+    }
+  ]
+}

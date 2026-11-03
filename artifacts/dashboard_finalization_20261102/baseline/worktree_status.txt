@@ -1,0 +1,117 @@
+ M dashboard/README.md
+ M dashboard/app.js
+ M dashboard/dashboard_server.py
+ M dashboard/index.html
+ M dashboard/styles.css
+ M docs/PATH_PLANNING_IMPLEMENTATION_20260923.md
+ M docs/PROFESSOR_FEEDBACK_AND_PATH_PLANNING.md
+ M docs/presentation/README.md
+ M docs/results/path_planning_20260923/comparison.md
+ M docs/results/path_planning_20260923/h1_summary.json
+ M docs/results/path_planning_20260923/h2_summary.json
+ M docs/results/path_planning_20260923/h3_summary.json
+ M eval/prepare_delivery_route.py
+ M eval/run_local_planner_gazebo.sh
+ M eval/summarize_planner_log.py
+ M eval/test_local_path_planner.py
+ M eval/test_trajectory_clearance.py
+ M eval/trajectory_clearance.py
+ M landing_detector.py
+ M local_path_planner.py
+ M mission_controller.py
+ M run_city_demo.sh
+?? AGENTS.md
+?? artifacts/
+?? dashboard/obstacles.py
+?? docs/ACTIVE_TASK_CHECKLIST.md
+?? docs/CONTROL_VALIDATION_20261029.md
+?? docs/FINALIZATION_TASK_PLAN_20261029.md
+?? docs/TECHNICAL_ARCHITECTURE_AND_ALGORITHMS.md
+?? "docs/presentation/astar_\354\247\200\353\217\204\354\231\200\352\262\275\353\241\234_\354\204\244\353\252\205.json"
+?? "docs/presentation/astar_\354\247\200\353\217\204\354\231\200\352\262\275\353\241\234_\354\204\244\353\252\205.png"
+?? docs/presentation/build_path_planning_seminar.py
+?? docs/presentation/draw_astar_explanation.py
+?? docs/presentation/export_path_planning_4k.py
+?? docs/presentation/overview_path_planning_20261012.jpg
+?? docs/presentation/path_planning_20261016_4k/
+?? docs/presentation/path_planning_browser_check_20261012.json
+?? docs/presentation/path_planning_browser_check_initial_20261012.json
+?? docs/presentation/path_planning_evidence_20261012.json
+?? docs/presentation/path_planning_live_preview_20261012.png
+?? docs/presentation/path_planning_seminar_20261012_previous_draft.pdf
+?? docs/presentation/path_planning_seminar_20261016_4k.pptx
+?? docs/presentation/path_planning_slides_20261016_4k.zip
+?? docs/presentation/plots_path_planning/
+?? docs/presentation/render_path_planning_20261012_html/
+?? docs/presentation/render_path_planning_20261012_png/
+?? docs/presentation/speaker_notes_path_planning_20261012.md
+?? docs/presentation/validate_path_planning_deck.py
+?? "docs/presentation/\353\260\234\355\221\234\353\214\200\353\263\270_\352\262\275\353\241\234\354\204\244\354\240\225_20261016.md"
+?? "docs/presentation/\354\242\205\355\225\251\354\204\244\352\263\204_\354\204\234\355\230\204\354\235\200_261016.pdf"
+?? "docs/presentation/\354\242\205\355\225\251\354\204\244\352\263\204_\354\204\234\355\230\204\354\235\200_261016_html.html"
+?? docs/results/path_planning_20261006/
+?? docs/results/path_planning_20261006_before_progress_fix/
+?? docs/results/path_planning_20261006_invalid_activation_race/
+?? docs/results/path_planning_20261006_invalid_depth_unchecked/
+?? docs/results/path_planning_20261006_invalid_no_render_activation/
+?? docs/results/path_planning_20261006_progress_only/
+?? "docs/\352\262\275\353\241\234\354\203\235\354\204\261_\354\225\214\352\263\240\353\246\254\354\246\230\354\204\240\354\240\225\352\263\274_N\354\212\244\355\205\235_\352\262\200\354\246\235_20261011.md"
+?? "docs/\352\262\275\353\241\234\354\203\235\354\204\261_\354\265\234\354\242\205\352\265\254\355\230\204\352\263\274_\352\265\220\354\210\230\355\224\274\353\223\234\353\260\261_\353\213\265\353\263\200_20261011.md"
+?? eval/audit_control_feedback.py
+?? eval/audit_execution_targets.py
+?? eval/audit_full_flight.py
+?? eval/audit_mesh_flight.py
+?? eval/audit_motion_continuity.py
+?? eval/audit_validation_endpoints.py
+?? eval/benchmark_motion_step.py
+?? eval/camera_stream_guard.py
+?? eval/capture_presentation_map.py
+?? eval/capture_presentation_map.sh
+?? eval/check_dynamic_obstacle.py
+?? eval/check_validation_safety.py
+?? eval/compare_global_planners.py
+?? eval/compare_prediction_designs.py
+?? eval/depth_fault_relay.py
+?? eval/encode_native_evidence.py
+?? eval/flight_view_camera.py
+?? eval/record_depth_health.py
+?? eval/record_down_surface.py
+?? eval/record_obstacle_delivery.sh
+?? eval/record_planner_delivery.py
+?? eval/render_planner_preview.py
+?? eval/resume_final_control_validation.py
+?? eval/run_city_parameter_validation.py
+?? eval/run_dynamic_obstacle.sh
+?? eval/run_final_control_validation.py
+?? eval/run_h1_validation_expansion.py
+?? eval/run_horizon_flight_comparison.py
+?? eval/run_metropolis_obstacle.sh
+?? eval/run_planner_matrix.sh
+?? eval/run_policy_regression.py
+?? eval/run_research_regression.py
+?? eval/summarize_flight_run.py
+?? eval/summarize_parameter_validation.py
+?? eval/summarize_planner_matrix.py
+?? eval/test_async_planner_guards.py
+?? eval/test_control_audit.py
+?? eval/test_dashboard_obstacles.py
+?? eval/test_detector_anchor.py
+?? eval/test_flight_view.py
+?? eval/test_full_flight_audit.py
+?? eval/test_geometric_planning.py
+?? eval/test_landing_geometry.py
+?? eval/test_landing_policy.py
+?? eval/test_landing_surface_policy.py
+?? eval/test_mesh_flight_audit.py
+?? eval/test_mission_policy_guards.py
+?? eval/test_motion_feedback.py
+?? eval/test_parameter_truth.py
+?? eval/validate_planner_holdout.py
+?? eval/validate_planner_parameters.py
+?? eval/validate_rollout_horizons.py
+?? geometric_global_planner.py
+?? geometric_rollout_planner.py
+?? landing_geometry.py
+?? landing_policy.py
+?? landing_surface_policy.py
+?? motion_feedback.py

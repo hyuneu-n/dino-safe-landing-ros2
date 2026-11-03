@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "files": {
+    "worlds/generated/metropolis_seed0.world": true,
+    "dashboard/index.html": true,
+    "dashboard/app.js": true,
+    "dashboard/styles.css": true,
+    "dashboard/dashboard_server.py": true,
+    "dashboard/README.md": true
+  }
+}

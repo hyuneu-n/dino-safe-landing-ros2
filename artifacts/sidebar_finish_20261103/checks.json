@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "scope": "Actual Gazebo obstacle spawn/delete and actual ROS image streams, no new flight",
+  "checks": [
+    "source terrain loaded",
+    "terrain toggle",
+    "both geometry presets",
+    "ghost preview does not spawn",
+    "real pillar spawned",
+    "real owned pillar deleted",
+    "actual chase and landing streams simultaneously visible",
+    "optional PCA and actual down-camera view",
+    "responsive both themes"
+  ],
+  "page_errors": []
+}

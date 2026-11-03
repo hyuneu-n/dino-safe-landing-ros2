@@ -1,0 +1,7 @@
+{
+  "recorded_wall": 1793615937.7207983,
+  "exit_code": 143,
+  "status": "interrupted_no_landing_evidence",
+  "last_progress": "2026-11-02T19:36:28",
+  "cause": "External SIGTERM; initiating source unknown. No terminal controller ABORT in retained tail. Not counted as completed landing or planner failure."
+}

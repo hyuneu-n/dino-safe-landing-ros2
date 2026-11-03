@@ -1,0 +1,29 @@
+{
+  "horizontal_fov_rad": 1.5,
+  "min_depth_m": 0.3,
+  "max_range_m": 24.0,
+  "vertical_min_fraction": 0.25,
+  "vertical_max_fraction": 0.75,
+  "depth_percentile": 5.0,
+  "ray_column_stride": 2,
+  "resolution_m": 0.5,
+  "lateral_half_width_m": 20.0,
+  "safety_radius_m": 1.2,
+  "desired_clearance_m": 3.0,
+  "horizon": 2,
+  "step_length_m": 4.0,
+  "steering_deg": [
+    -40.0,
+    -20.0,
+    0.0,
+    20.0,
+    40.0
+  ],
+  "max_heading_deg": 65.0,
+  "path_sample_spacing_m": 0.25,
+  "max_candidates": 500,
+  "weight_goal": 0.45,
+  "weight_clearance": 0.3,
+  "weight_turn": 0.15,
+  "weight_unknown": 0.1
+}

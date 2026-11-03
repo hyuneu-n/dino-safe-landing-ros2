@@ -1,0 +1,107 @@
+{
+  "path": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/flight_paths.png",
+  "wall": 1793616006.3281531,
+  "state_sample_wall": 1793616005.7988505,
+  "mission": "CRUISE H2 wp13/61 cost=0.28",
+  "position": [
+    -85.8682277250845,
+    -17.87436153848855,
+    22.0
+  ],
+  "distance_to_nominal_target_m": 549.8911881468146,
+  "health": {
+    "odom": {
+      "state": "ok",
+      "age_s": 0.025,
+      "reason": null,
+      "source_stamp": 56.676
+    },
+    "mission": {
+      "state": "ok",
+      "age_s": 0.006,
+      "reason": null,
+      "source_stamp": null
+    },
+    "planning": {
+      "state": "ok",
+      "age_s": 0.185,
+      "reason": null,
+      "source_stamp": null
+    },
+    "front_depth": {
+      "state": "ok",
+      "age_s": 0.172,
+      "reason": null,
+      "source_stamp": 55.936
+    },
+    "down_depth": {
+      "state": "ok",
+      "age_s": 0.168,
+      "reason": null,
+      "source_stamp": 55.936
+    },
+    "chase": {
+      "state": "ok",
+      "age_s": 0.806,
+      "reason": null,
+      "source_stamp": 55.252
+    },
+    "landing": {
+      "state": "stale",
+      "age_s": 42.675,
+      "reason": null,
+      "source_stamp": 0.0
+    },
+    "candidates": {
+      "state": "ok",
+      "age_s": 0.189,
+      "reason": null,
+      "source_stamp": null
+    },
+    "selected_path": {
+      "state": "ok",
+      "age_s": 0.186,
+      "reason": null,
+      "source_stamp": 1793616005.4905586
+    },
+    "costmap": {
+      "state": "ok",
+      "age_s": 0.304,
+      "reason": null,
+      "source_stamp": 1793616005.4905586
+    },
+    "setpoint": {
+      "state": "ok",
+      "age_s": 0.006,
+      "reason": null,
+      "source_stamp": 1793616005.7905347
+    },
+    "landing_status": {
+      "state": "ok",
+      "age_s": 0.413,
+      "reason": null,
+      "source_stamp": null
+    }
+  },
+  "viewport": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "speed_mps": 2.709333333333205,
+    "yaw_rad": 0.6090500957759478,
+    "speed_window_s": 0.30000000000000426,
+    "speed_source": "measured_odom_position_deltas"
+  },
+  "source": "Native browser screenshot; live Gazebo camera + ROS telemetry",
+  "route_world_sha256": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09",
+  "chase": {
+    "jpeg": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/flight_paths_chase.jpg",
+    "png": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/flight_paths_chase.png",
+    "size": [
+      640,
+      400
+    ],
+    "source": "Native resolution ROS camera/overlay encoded by backend JPEG quality82, decoded without resize"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "complete": true,
+  "scope": "local light ground-only dashboard; no deployment",
+  "world_sha256": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09",
+  "flight_trials": [
+    {
+      "name": "city_ground",
+      "goal": [
+        -180.0,
+        -88.0
+      ],
+      "surface_z_m": -0.035,
+      "final_position": [
+        -178.88213737573574,
+        -87.99999112813342,
+        0.35000259399414124
+      ],
+      "goal_error_m": 1.1178626242994678,
+      "elapsed_wall_s": 60.843072953866795,
+      "sample_start": 487,
+      "sample_end": 3523,
+      "passed": true
+    },
+    {
+      "name": "campus_ground",
+      "goal": [
+        310.0,
+        340.0
+      ],
+      "surface_z_m": 12.0,
+      "final_position": [
+        310.3211506798915,
+        340.73705757626084,
+        12.434003334045409
+      ],
+      "goal_error_m": 0.8039848443336949,
+      "elapsed_wall_s": 167.62108408100903,
+      "sample_start": 3670,
+      "sample_end": 12034,
+      "passed": true
+    }
+  ],
+  "explicit_geometry_collision_free": true,
+  "mesh_surface_clear": true,
+  "audit_limits": [
+    "Explicit SDF boxes/cylinders only, excludes model:// included meshes; conservative vertical quantization. Not a complete landing-surface or physics validation.",
+    "Triangle surfaces only; not watertight-solid initial-containment or physics contact. Conservative .05m sampling margin; supports metre Z_UP triangle COLLADA with no node transforms, SDF yaw only."
+  ],
+  "final_related_tests": 20,
+  "previous_full_related_tests": 79,
+  "browser": {
+    "scope": "HTTP/ROS-free interaction fixture; spawn/flight callbacks are test doubles, not flight evidence",
+    "passed": true,
+    "checks": [
+      "light theme",
+      "drag pans without selecting goal",
+      "wheel zoom",
+      "click ground previews actual A* before flight",
+      "explicit confirmation posts goal and displays acceptance",
+      "building point rejected with reason",
+      "sized obstacle preview does not spawn",
+      "explicit sized obstacle placement",
+      "single owned obstacle delete",
+      "no horizontal overflow at desktop/tablet/mobile"
+    ],
+    "page_errors": []
+  },
+  "source_sha256": {
+    "ground_policy.py": "1ea86672cbcc529075e93d5e3aeec8506954f661d859b767acfad5f464b12cc9",
+    "mission_goal.py": "8ae055794132bbb7aa6d1d7556e9e211c2a1e606a686076158ef8fad28f6c493",
+    "mission_controller.py": "de345c479a45b80bec1449b2378507871b68b6310807a0bf06e804149de68df4",
+    "landing_detector.py": "35689c55fd1f1bfddf44aec8c451a0b1a174d3fc0780ef1cd1d93df69afae049",
+    "run_ground_dashboard.sh": "03b7aad220276dfd92e191f2a305af51ed59abcdf69f12bd1ef8b536119735d3",
+    "dashboard/telemetry.py": "9106e4f383687649edef84ac68160e71b5b7daa4e28015fab2277b57a34b1159",
+    "dashboard/ground_service.py": "4324985d598e2af089436e47328064c0b24234847ffcf4d17cd8cefd1508f38e",
+    "dashboard/dashboard_server.py": "b62dd26c278c44594b9e5ff2de528b3c34141a6c0551055c0511e68971ad3389",
+    "dashboard/map.js": "a739252b4b5a319f3a7bbea0c339a797fb586dc0831cb4d0748c7cba12b23353",
+    "dashboard/controls.js": "aec766f3de4fb52e73540324b38b2068baa9c5d995331226bf03640e185d003a",
+    "dashboard/styles.css": "51d20e733dffca04028b612b3addfeef07895561f859aabc65c837d0468124d9",
+    "dashboard/obstacles.py": "921f7d71227be059280b3d553c3c69bf55c6e6a439d1538a41c6b2c0a74c6418",
+    "dashboard/city_map.py": "52ebb18e040cbabdfab2412dbf68ee27c6bae214575eae8c75a0f176782cf91a",
+    "dashboard/app.js": "0cefd8c7511994d6c489d73752b7b1873ac63b8a12a3927cf0be495933c4cdb4",
+    "dashboard/index.html": "3f88d56b9a0b5438d0276e392ae2597d99da64c1ceba3aab402b798fd3ec2bcc",
+    "dashboard/interaction.js": "9544522b59f43d3cb7297a3f09a2f4c57d9a25fb39ebeb8c278a6a3afef9907e"
+  },
+  "live_evidence_note": "Flight source followed by save-frames flag fix and UI text/status display only; no flight behavior changed after live v2."
+}

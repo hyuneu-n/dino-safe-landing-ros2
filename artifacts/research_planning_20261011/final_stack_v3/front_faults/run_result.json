@@ -1,0 +1,23 @@
+{
+  "overall_passed": true,
+  "world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+  "goal": [
+    172.0,
+    68.0
+  ],
+  "elapsed_sec": 139.06062873199699,
+  "final_position": [
+    172.0,
+    68.0,
+    0.4899983215332039
+  ],
+  "goal_distance_m": 0.0,
+  "trajectory_collision_samples": 0,
+  "trajectory_sample_count": 9881,
+  "minimum_horizontal_surface_clearance_m": 2.7187174871946764,
+  "geometry_scope": "Explicit SDF boxes/cylinders only, excludes model:// included meshes; conservative vertical quantization. Not a complete landing-surface or physics validation.",
+  "source_files": [
+    "flight_check.json",
+    "full_flight_audit.json"
+  ]
+}

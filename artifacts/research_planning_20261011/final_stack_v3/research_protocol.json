@@ -1,0 +1,42 @@
+{
+  "specs": [
+    {
+      "label": "subway_h2",
+      "destination": "subway_delivery",
+      "horizon": 2,
+      "kind": "normal"
+    },
+    {
+      "label": "mcdonalds_h2",
+      "destination": "mcdonalds_delivery",
+      "horizon": 2,
+      "kind": "normal"
+    },
+    {
+      "label": "civic_h2",
+      "destination": "civic_plaza",
+      "horizon": 2,
+      "kind": "normal"
+    },
+    {
+      "label": "campus_h2",
+      "destination": "campus_delivery",
+      "horizon": 2,
+      "kind": "normal"
+    },
+    {
+      "label": "front_faults",
+      "destination": "mcdonalds_delivery",
+      "horizon": 2,
+      "kind": "front_faults"
+    },
+    {
+      "label": "down_fault_abort",
+      "destination": "mcdonalds_delivery",
+      "horizon": 2,
+      "kind": "down_fault_abort"
+    }
+  ],
+  "world": "worlds/generated/metropolis_seed0.world",
+  "scope": "Same known map; A* + geometric multi-segment velocity rollout, force/wind excluded. Normal4 (four destinations H2), controlled front recovery1, expected down-loss abort1. No success pooling with development or historical stack."
+}

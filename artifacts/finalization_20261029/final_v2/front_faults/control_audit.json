@@ -1,0 +1,119 @@
+{
+  "scope": "Actual odom XY displacement / observer wall dt, not aerodynamic airspeed. Cruise includes safety holds and in-place turns.",
+  "cruise_odom_pairs": 4698,
+  "odom_wall_interval_s": {
+    "count": 4698,
+    "median": 0.02002266957424581,
+    "p95": 0.020983384735882283,
+    "maximum": 0.054748271126300097
+  },
+  "observed_xy_speed_wall_mps": {
+    "count": 4698,
+    "median": 1.974259315765738,
+    "p95": 16.00326330735221,
+    "maximum": 150.05508482007525
+  },
+  "yaw_increment_deg": {
+    "count": 4698,
+    "median": 0.0,
+    "p95": 0.6515999999999617,
+    "maximum": 2.0160000000001137
+  },
+  "cruise_low_translation_wall_s": 45.50487873214297,
+  "stationary_definition": "XY/Z displacement <0.001m and yaw change <0.0001rad; long event threshold 0.15 wall seconds. Distinguish odom oversampling from actual holds.",
+  "stationary_events_ge_150ms": [
+    {
+      "duration_s": 2.215323824202642,
+      "reasons": [
+        "CRUISE H2 wp1/37 cost=0.16",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 2.2617925638332963,
+      "reasons": [
+        "CRUISE H2 wp1/37 cost=0.28",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 2.241143316961825,
+      "reasons": [
+        "CRUISE H2 wp2/37 cost=0.19",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 2.2417384090367705,
+      "reasons": [
+        "CRUISE H2 wp3/37 cost=0.15",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 2.261313100112602,
+      "reasons": [
+        "CRUISE H2 wp4/37 cost=0.05",
+        "CRUISE H2 wp4/37 cost=0.11",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 1.3447334510274231,
+      "reasons": [
+        "CRUISE H2 wp5/37 cost=0.04",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.18159676203504205,
+      "reasons": [
+        "CRUISE H2 wp9/37 cost=0.35"
+      ]
+    },
+    {
+      "duration_s": 0.1595828770659864,
+      "reasons": [
+        "CRUISE H2 wp15/37 cost=0.31",
+        "CRUISE H2 wp15/37 cost=0.48"
+      ]
+    }
+  ],
+  "status_counts": {
+    "NO_SENSOR": 101,
+    "OK": 248
+  },
+  "control_events": 21018,
+  "commands": 4496,
+  "command_ack_ms": {
+    "count": 4496,
+    "median": 6.520656985230744,
+    "p95": 13.460823451168835,
+    "maximum": 36.58154187723994
+  },
+  "command_failures": 0,
+  "command_unacknowledged": 0,
+  "integration_dt_s": {
+    "count": 4495,
+    "median": 0.03999999999999204,
+    "p95": 0.04000000000000625,
+    "maximum": 0.0800000000000054
+  },
+  "tick_compute_ms": {
+    "count": 4495,
+    "median": 1.0818920563906431,
+    "p95": 6.977471406571569,
+    "maximum": 26.52882901020348
+  },
+  "measured_xy_speed_sim_mps": {
+    "count": 4698,
+    "median": 1.9999999999999925,
+    "p95": 15.999999999999925,
+    "maximum": 31.999999999983107
+  },
+  "gate_counts": {
+    "WAIT_SERVICE": 5,
+    "WAIT_ODOM": 4,
+    "STALE_ODOM": 26
+  }
+}

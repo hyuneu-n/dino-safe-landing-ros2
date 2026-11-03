@@ -1,0 +1,1154 @@
+{"event": "ODOM", "wall": 1730132.19912275, "state": "IDLE", "stamp": 10.26, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.199567367, "state": "IDLE", "stamp": 10.28, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.200190472, "state": "IDLE", "stamp": 10.3, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.219989237, "state": "IDLE", "stamp": 10.32, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.232582381, "state": "IDLE", "sequence": 1, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03333333333333333}
+{"event": "WARMUP_SERVICE", "wall": 1730132.233138441, "state": "IDLE"}
+{"event": "COMMAND_ACK", "wall": 1730132.239556337, "state": "IDLE", "sequence": 1, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.239967827, "state": "IDLE", "stamp": 10.34, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.259544309, "state": "IDLE", "stamp": 10.36, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.265379654, "state": "IDLE", "sequence": 2, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730132.265816545, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5430169403553009, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.270737959, "state": "IDLE", "sequence": 2, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.279435589, "state": "IDLE", "stamp": 10.38, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.298860262, "state": "IDLE", "sequence": 3, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730132.299268453, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.5253630224615335, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.299677945, "state": "IDLE", "stamp": 10.4, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.303604526, "state": "IDLE", "sequence": 3, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.318845832, "state": "IDLE", "stamp": 10.42, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.332107397, "state": "IDLE", "sequence": 4, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730132.332505097, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5468400195240974, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.337352603, "state": "IDLE", "sequence": 4, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.338901082, "state": "IDLE", "stamp": 10.44, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.358367638, "state": "IDLE", "stamp": 10.46, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.365367426, "state": "IDLE", "sequence": 5, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730132.36571818, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4315408878028393, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.370408541, "state": "IDLE", "sequence": 5, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.378090335, "state": "IDLE", "stamp": 10.48, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.398256232, "state": "IDLE", "stamp": 10.5, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.398784019, "state": "IDLE", "sequence": 6, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730132.399190959, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5049509927630424, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.406724573, "state": "IDLE", "sequence": 6, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.418033729, "state": "IDLE", "stamp": 10.52, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.432250642, "state": "IDLE", "sequence": 7, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730132.432761342, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6472989916801453, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.437668383, "state": "IDLE", "stamp": 10.54, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.438272134, "state": "IDLE", "sequence": 7, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.457356886, "state": "IDLE", "stamp": 10.56, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.46536798, "state": "IDLE", "sequence": 8, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730132.465736901, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4640559200197458, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.470436212, "state": "IDLE", "sequence": 8, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.477315658, "state": "IDLE", "stamp": 10.58, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.497124592, "state": "IDLE", "stamp": 10.6, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.498644187, "state": "IDLE", "sequence": 9, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730132.49898268, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4133020993322134, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.503179018, "state": "IDLE", "sequence": 9, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.51725403, "state": "IDLE", "stamp": 10.62, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.532107106, "state": "IDLE", "sequence": 10, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730132.532488165, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.515140825882554, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.536681275, "state": "IDLE", "stamp": 10.64, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.537832721, "state": "IDLE", "sequence": 10, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.556414641, "state": "IDLE", "stamp": 10.66, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.565321614, "state": "IDLE", "sequence": 11, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730132.56571056, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4724350292235613, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.570337228, "state": "IDLE", "sequence": 11, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.576152524, "state": "IDLE", "stamp": 10.68, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.596216403, "state": "IDLE", "stamp": 10.7, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.598675165, "state": "IDLE", "sequence": 12, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730132.599024282, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.43671391904354095, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.60563053, "state": "IDLE", "sequence": 12, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.616119561, "state": "IDLE", "stamp": 10.72, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.632050137, "state": "IDLE", "sequence": 13, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730132.632465032, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.5496679805219173, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.635769028, "state": "IDLE", "stamp": 10.74, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.637780681, "state": "IDLE", "sequence": 13, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.655499244, "state": "IDLE", "stamp": 10.76, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.665404321, "state": "IDLE", "sequence": 14, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730132.665847329, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5506610032171011, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.670650633, "state": "IDLE", "sequence": 14, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.675458036, "state": "IDLE", "stamp": 10.78, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.695960796, "state": "IDLE", "stamp": 10.8, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.698694205, "state": "IDLE", "sequence": 15, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730132.699050498, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.43752603232860565, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.703143797, "state": "IDLE", "sequence": 15, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.715260094, "state": "IDLE", "stamp": 10.82, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.732143186, "state": "IDLE", "sequence": 16, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730132.732602761, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.623395899310708, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.734977901, "state": "IDLE", "stamp": 10.84, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.738051429, "state": "IDLE", "sequence": 16, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.754920088, "state": "IDLE", "stamp": 10.86, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.765366773, "state": "IDLE", "sequence": 17, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730132.765807567, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5436649080365896, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.772862928, "state": "IDLE", "sequence": 17, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.774814766, "state": "IDLE", "stamp": 10.88, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.794967244, "state": "IDLE", "stamp": 10.9, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.798691789, "state": "IDLE", "sequence": 18, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730132.799037017, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4315730184316635, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.803967078, "state": "IDLE", "sequence": 18, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.814853693, "state": "IDLE", "stamp": 10.92, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.832215883, "state": "IDLE", "sequence": 19, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730132.832641783, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.560784013941884, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.834579411, "state": "IDLE", "stamp": 10.94, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.837966023, "state": "IDLE", "sequence": 19, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.854381782, "state": "IDLE", "stamp": 10.96, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.86556653, "state": "IDLE", "sequence": 20, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730132.866024101, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5994609091430902, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.870981925, "state": "IDLE", "sequence": 20, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.875249843, "state": "IDLE", "stamp": 10.98, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.894600856, "state": "IDLE", "stamp": 11.0, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.898710387, "state": "IDLE", "sequence": 21, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730132.899152002, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5470018368214369, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.905726571, "state": "IDLE", "sequence": 21, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.914500977, "state": "IDLE", "stamp": 11.02, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.932055774, "state": "IDLE", "sequence": 22, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730132.932454583, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5457501392811537, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.934321406, "state": "IDLE", "stamp": 11.04, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.938599781, "state": "IDLE", "sequence": 22, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.954263244, "state": "IDLE", "stamp": 11.06, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.965378544, "state": "IDLE", "sequence": 23, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730132.965830573, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5588990170508623, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730132.971857627, "state": "IDLE", "sequence": 23, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730132.974171341, "state": "IDLE", "stamp": 11.08, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730132.994192054, "state": "IDLE", "stamp": 11.1, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730132.998709295, "state": "IDLE", "sequence": 24, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730132.999075851, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4672438371926546, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.005011879, "state": "IDLE", "sequence": 24, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.014215813, "state": "IDLE", "stamp": 11.12, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.032025342, "state": "IDLE", "sequence": 25, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730133.032373277, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.4751000087708235, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.033819835, "state": "IDLE", "stamp": 11.14, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.036833216, "state": "IDLE", "sequence": 25, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.054239895, "state": "IDLE", "stamp": 11.16, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.065564278, "state": "IDLE", "sequence": 26, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.066119369, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.7118938956409693, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.072088943, "state": "IDLE", "sequence": 26, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.073785467, "state": "IDLE", "stamp": 11.18, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.093791179, "state": "IDLE", "stamp": 11.2, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.098651122, "state": "IDLE", "sequence": 27, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.099013539, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.43767597526311874, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.103725048, "state": "IDLE", "sequence": 27, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.113683327, "state": "IDLE", "stamp": 11.22, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.132200574, "state": "IDLE", "sequence": 28, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730133.132685477, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.6249281577765942, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.133647988, "state": "IDLE", "stamp": 11.24, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.138753724, "state": "IDLE", "sequence": 28, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.153558301, "state": "IDLE", "stamp": 11.26, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.165371183, "state": "IDLE", "sequence": 29, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.165793415, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5200819578021765, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.170563134, "state": "IDLE", "sequence": 29, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.173499302, "state": "IDLE", "stamp": 11.28, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.19367706, "state": "IDLE", "stamp": 11.3, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.198677738, "state": "IDLE", "sequence": 30, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.199037389, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.44433213770389557, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.203910242, "state": "IDLE", "sequence": 30, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.213653433, "state": "IDLE", "stamp": 11.32, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.232049322, "state": "IDLE", "sequence": 31, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730133.232424848, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.502993818372488, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.233786516, "state": "IDLE", "stamp": 11.34, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.236583701, "state": "IDLE", "sequence": 31, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.253352513, "state": "IDLE", "stamp": 11.36, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.265650874, "state": "IDLE", "sequence": 32, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.266274409, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.780909787863493, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.272656621, "state": "IDLE", "sequence": 32, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.273420603, "state": "IDLE", "stamp": 11.38, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.293886589, "state": "IDLE", "stamp": 11.4, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.298661987, "state": "IDLE", "sequence": 33, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.299007045, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4228029865771532, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.306445841, "state": "IDLE", "sequence": 33, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.313576487, "state": "IDLE", "stamp": 11.42, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.33205457, "state": "IDLE", "sequence": 34, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730133.332412828, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5003879778087139, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.333370717, "state": "IDLE", "stamp": 11.44, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.337136626, "state": "IDLE", "sequence": 34, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.357793809, "state": "IDLE", "stamp": 11.46, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.36547257, "state": "IDLE", "sequence": 35, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.365901579, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5628929939121008, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.370353298, "state": "IDLE", "sequence": 35, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.377291356, "state": "IDLE", "stamp": 11.48, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.397436774, "state": "IDLE", "stamp": 11.5, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.398653712, "state": "IDLE", "sequence": 36, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.398986231, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4040380008518696, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.402370718, "state": "IDLE", "sequence": 36, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.417845263, "state": "IDLE", "stamp": 11.52, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.432057869, "state": "IDLE", "sequence": 37, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730133.432490438, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5727778188884258, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.436451975, "state": "IDLE", "sequence": 37, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.437288134, "state": "IDLE", "stamp": 11.54, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.457220852, "state": "IDLE", "stamp": 11.56, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.46533057, "state": "IDLE", "sequence": 38, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.465695178, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.43991697020828724, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.468891627, "state": "IDLE", "sequence": 38, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.477482061, "state": "IDLE", "stamp": 11.58, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.497567242, "state": "IDLE", "stamp": 11.6, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.498648823, "state": "IDLE", "sequence": 39, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.499051336, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.47720898874104023, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.50323851, "state": "IDLE", "sequence": 39, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.51739391, "state": "IDLE", "stamp": 11.62, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.532070794, "state": "IDLE", "sequence": 40, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730133.532491834, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5665519274771214, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.53727167, "state": "IDLE", "stamp": 11.64, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.538403176, "state": "IDLE", "sequence": 40, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.557308362, "state": "IDLE", "stamp": 11.66, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.565306231, "state": "IDLE", "sequence": 41, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.565623933, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.3930300008505583, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.569315114, "state": "IDLE", "sequence": 41, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.577104344, "state": "IDLE", "stamp": 11.68, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.597496973, "state": "IDLE", "stamp": 11.7, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.598641396, "state": "IDLE", "sequence": 42, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.598948081, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.3729090094566345, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.602259367, "state": "IDLE", "sequence": 42, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.617299536, "state": "IDLE", "stamp": 11.72, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.63199203, "state": "IDLE", "sequence": 43, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730133.632437281, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.5412499886006117, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.636526941, "state": "IDLE", "sequence": 43, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.637092801, "state": "IDLE", "stamp": 11.74, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.6572485, "state": "IDLE", "stamp": 11.76, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.665463275, "state": "IDLE", "sequence": 44, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.665959051, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6130679976195097, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.673272022, "state": "IDLE", "sequence": 44, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.677398689, "state": "IDLE", "stamp": 11.78, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.697460382, "state": "IDLE", "stamp": 11.8, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.698633055, "state": "IDLE", "sequence": 45, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.699066316, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.509349862113595, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.703194137, "state": "IDLE", "sequence": 45, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.717388593, "state": "IDLE", "stamp": 11.82, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.732244872, "state": "IDLE", "sequence": 46, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730133.732766813, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.718571012839675, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.737533324, "state": "IDLE", "stamp": 11.84, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.740205569, "state": "IDLE", "sequence": 46, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.757313384, "state": "IDLE", "stamp": 11.86, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.765343304, "state": "IDLE", "sequence": 47, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.765706991, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4591040778905153, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.769647439, "state": "IDLE", "sequence": 47, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.777510406, "state": "IDLE", "stamp": 11.88, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.797350961, "state": "IDLE", "stamp": 11.9, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.798658153, "state": "IDLE", "sequence": 48, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.798999544, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4158469382673502, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.803707342, "state": "IDLE", "sequence": 48, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.817386501, "state": "IDLE", "stamp": 11.92, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.832028947, "state": "IDLE", "sequence": 49, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730133.832492353, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5960860289633274, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.837143198, "state": "IDLE", "stamp": 11.94, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.83746892, "state": "IDLE", "sequence": 49, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.857013858, "state": "IDLE", "stamp": 11.96, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.865316006, "state": "IDLE", "sequence": 50, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.865652064, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4152259789407253, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.869721849, "state": "IDLE", "sequence": 50, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.877362934, "state": "IDLE", "stamp": 11.98, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.897422485, "state": "IDLE", "stamp": 12.0, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.898654568, "state": "IDLE", "sequence": 51, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.899059147, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4791340325027704, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.903799451, "state": "IDLE", "sequence": 51, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.917393003, "state": "IDLE", "stamp": 12.02, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.932076471, "state": "IDLE", "sequence": 52, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730133.932467205, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5335411988198757, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.9373588, "state": "IDLE", "stamp": 12.04, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.940069352, "state": "IDLE", "sequence": 52, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.957617856, "state": "IDLE", "stamp": 12.06, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.965376058, "state": "IDLE", "sequence": 53, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730133.965747534, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4721670411527157, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730133.969783536, "state": "IDLE", "sequence": 53, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730133.977044863, "state": "IDLE", "stamp": 12.08, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730133.997395831, "state": "IDLE", "stamp": 12.1, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730133.998650722, "state": "IDLE", "sequence": 54, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730133.998981897, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.40635303594172, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.005268611, "state": "IDLE", "sequence": 54, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.017384431, "state": "IDLE", "stamp": 12.12, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.03202736, "state": "IDLE", "sequence": 55, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730134.032409273, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5226028151810169, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.037164203, "state": "IDLE", "stamp": 12.14, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.03753631, "state": "IDLE", "sequence": 55, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.057117942, "state": "IDLE", "stamp": 12.16, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.065352431, "state": "IDLE", "sequence": 56, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.065711225, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4394249990582466, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.070253234, "state": "IDLE", "sequence": 56, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.077166283, "state": "IDLE", "stamp": 12.18, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.097214489, "state": "IDLE", "stamp": 12.2, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.098676729, "state": "IDLE", "sequence": 57, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.099012095, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.41645788587629795, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.102969236, "state": "IDLE", "sequence": 57, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.117186034, "state": "IDLE", "stamp": 12.22, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.132078411, "state": "IDLE", "sequence": 58, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730134.132486649, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.5389938596636057, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.136800162, "state": "IDLE", "sequence": 58, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.137325091, "state": "IDLE", "stamp": 12.24, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.157184015, "state": "IDLE", "stamp": 12.26, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.165556551, "state": "IDLE", "sequence": 59, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.166062462, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6399648264050484, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.174040804, "state": "IDLE", "sequence": 59, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.177191073, "state": "IDLE", "stamp": 12.28, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.197315133, "state": "IDLE", "stamp": 12.3, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.198691749, "state": "IDLE", "sequence": 60, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.19911713, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5133901722729206, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.203943182, "state": "IDLE", "sequence": 60, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.217325562, "state": "IDLE", "stamp": 12.32, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.232102762, "state": "IDLE", "sequence": 61, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730134.232639059, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.7096198387444019, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.23733591, "state": "IDLE", "stamp": 12.34, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.23884101, "state": "IDLE", "sequence": 61, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.257343919, "state": "IDLE", "stamp": 12.36, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.265371171, "state": "IDLE", "sequence": 62, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.265787408, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5116050597280264, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.27100651, "state": "IDLE", "sequence": 62, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.277245345, "state": "IDLE", "stamp": 12.38, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.297303506, "state": "IDLE", "stamp": 12.4, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.298671328, "state": "IDLE", "sequence": 63, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.29901319, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4258111584931612, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.302938527, "state": "IDLE", "sequence": 63, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.317933953, "state": "IDLE", "stamp": 12.42, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.332069642, "state": "IDLE", "sequence": 64, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730134.332433679, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5126979667693377, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.337309345, "state": "IDLE", "stamp": 12.44, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.337842915, "state": "IDLE", "sequence": 64, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.357165432, "state": "IDLE", "stamp": 12.46, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.365342594, "state": "IDLE", "sequence": 65, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.365695758, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4406010266393423, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.369840697, "state": "IDLE", "sequence": 65, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.377139802, "state": "IDLE", "stamp": 12.48, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.397378278, "state": "IDLE", "stamp": 12.5, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.398640142, "state": "IDLE", "sequence": 66, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.398965912, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.40077301673591137, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.404142497, "state": "IDLE", "sequence": 66, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.417441085, "state": "IDLE", "stamp": 12.52, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.432095878, "state": "IDLE", "sequence": 67, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730134.432485712, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5622289609164, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.437389431, "state": "IDLE", "stamp": 12.54, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.438805559, "state": "IDLE", "sequence": 67, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.457551666, "state": "IDLE", "stamp": 12.56, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.465388744, "state": "IDLE", "sequence": 68, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.465786859, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5016559734940529, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.47068824, "state": "IDLE", "sequence": 68, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.477726013, "state": "IDLE", "stamp": 12.58, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.498006795, "state": "IDLE", "stamp": 12.6, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.498823525, "state": "IDLE", "sequence": 69, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.499195179, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.45273290015757084, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.504332627, "state": "IDLE", "sequence": 69, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.517526845, "state": "IDLE", "stamp": 12.62, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.532125946, "state": "IDLE", "sequence": 70, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730134.532526178, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.537242041900754, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.537394834, "state": "IDLE", "stamp": 12.64, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.537938323, "state": "IDLE", "sequence": 70, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.557309265, "state": "IDLE", "stamp": 12.66, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.565312314, "state": "IDLE", "sequence": 71, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.565670231, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.44342782348394394, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.57144268, "state": "IDLE", "sequence": 71, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.577236001, "state": "IDLE", "stamp": 12.68, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.597327244, "state": "IDLE", "stamp": 12.7, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.598643545, "state": "IDLE", "sequence": 72, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.599024053, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4572358448058367, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.603565145, "state": "IDLE", "sequence": 72, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.617542755, "state": "IDLE", "stamp": 12.72, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.632092001, "state": "IDLE", "sequence": 73, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730134.632507333, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.5816919729113579, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.637504252, "state": "IDLE", "stamp": 12.74, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.638283882, "state": "IDLE", "sequence": 73, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.657425789, "state": "IDLE", "stamp": 12.76, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.66559314, "state": "IDLE", "sequence": 74, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.666188799, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.7991599850356579, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.673268729, "state": "IDLE", "sequence": 74, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.678270343, "state": "IDLE", "stamp": 12.78, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.697722268, "state": "IDLE", "stamp": 12.8, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.698648706, "state": "IDLE", "sequence": 75, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.698996115, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4219808615744114, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.703656589, "state": "IDLE", "sequence": 75, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.71766854, "state": "IDLE", "stamp": 12.82, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.732117567, "state": "IDLE", "sequence": 76, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730134.732578232, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6276860367506742, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.737859965, "state": "IDLE", "stamp": 12.84, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.740324765, "state": "IDLE", "sequence": 76, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.757731274, "state": "IDLE", "stamp": 12.86, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.765349199, "state": "IDLE", "sequence": 77, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.765781306, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5284079816192389, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.770128388, "state": "IDLE", "sequence": 77, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.777658882, "state": "IDLE", "stamp": 12.88, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.797779159, "state": "IDLE", "stamp": 12.9, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.798680658, "state": "IDLE", "sequence": 78, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.799038525, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4368009977042675, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.804963685, "state": "IDLE", "sequence": 78, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.818016699, "state": "IDLE", "stamp": 12.92, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.83201359, "state": "IDLE", "sequence": 79, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730134.832469041, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5704108625650406, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.837003867, "state": "IDLE", "sequence": 79, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.837496889, "state": "IDLE", "stamp": 12.94, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.858062293, "state": "IDLE", "stamp": 12.96, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.865356644, "state": "IDLE", "sequence": 80, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.865718371, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4521920345723629, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.870956595, "state": "IDLE", "sequence": 80, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.877699095, "state": "IDLE", "stamp": 12.98, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.897902171, "state": "IDLE", "stamp": 13.0, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.898662846, "state": "IDLE", "sequence": 81, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.898988887, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.41720690205693245, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.903002674, "state": "IDLE", "sequence": 81, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.917711732, "state": "IDLE", "stamp": 13.02, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.932074532, "state": "IDLE", "sequence": 82, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730134.932477361, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5393470637500286, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.936956646, "state": "IDLE", "sequence": 82, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.937476159, "state": "IDLE", "stamp": 13.04, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.957695359, "state": "IDLE", "stamp": 13.06, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.965493061, "state": "IDLE", "sequence": 83, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730134.966058159, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.7171779870986938, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730134.972296924, "state": "IDLE", "sequence": 83, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730134.977565191, "state": "IDLE", "stamp": 13.08, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730134.997709929, "state": "IDLE", "stamp": 13.1, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730134.998675528, "state": "IDLE", "sequence": 84, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730134.999063587, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.46375393867492676, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.005776888, "state": "IDLE", "sequence": 84, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.017709913, "state": "IDLE", "stamp": 13.12, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.032226751, "state": "IDLE", "sequence": 85, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730135.032663391, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6242769304662943, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.037953697, "state": "IDLE", "stamp": 13.14, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.038319746, "state": "IDLE", "sequence": 85, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.05740087, "state": "IDLE", "stamp": 13.16, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.065376211, "state": "IDLE", "sequence": 86, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.065747073, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4978058859705925, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.070849469, "state": "IDLE", "sequence": 86, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.077896221, "state": "IDLE", "stamp": 13.18, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.097647936, "state": "IDLE", "stamp": 13.2, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.098683816, "state": "IDLE", "sequence": 87, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.09903315, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.46772416681051254, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.102697252, "state": "IDLE", "sequence": 87, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.117545608, "state": "IDLE", "stamp": 13.22, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.132080904, "state": "IDLE", "sequence": 88, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730135.132487242, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.5714448634535074, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.136570426, "state": "IDLE", "sequence": 88, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.137472294, "state": "IDLE", "stamp": 13.24, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.157623297, "state": "IDLE", "stamp": 13.26, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.165455232, "state": "IDLE", "sequence": 89, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.16586503, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6138391327112913, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.171845708, "state": "IDLE", "sequence": 89, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.177606356, "state": "IDLE", "stamp": 13.28, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.19766873, "state": "IDLE", "stamp": 13.3, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.198691334, "state": "IDLE", "sequence": 90, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.199101302, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5333512090146542, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.204168838, "state": "IDLE", "sequence": 90, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.218297216, "state": "IDLE", "stamp": 13.32, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.232104114, "state": "IDLE", "sequence": 91, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730135.232583238, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.674030976369977, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.237094749, "state": "IDLE", "sequence": 91, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.237474927, "state": "IDLE", "stamp": 13.34, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.257398278, "state": "IDLE", "stamp": 13.36, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.265372906, "state": "IDLE", "sequence": 92, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.26572596, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4751740489155054, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.269111639, "state": "IDLE", "sequence": 92, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.277677656, "state": "IDLE", "stamp": 13.38, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.297789645, "state": "IDLE", "stamp": 13.4, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.298700525, "state": "IDLE", "sequence": 93, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.299067136, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.49024494364857674, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.30285076, "state": "IDLE", "sequence": 93, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.317554725, "state": "IDLE", "stamp": 13.42, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.332120464, "state": "IDLE", "sequence": 94, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730135.332608313, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6822440773248672, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.337483437, "state": "IDLE", "stamp": 13.44, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.338846942, "state": "IDLE", "sequence": 94, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.357531123, "state": "IDLE", "stamp": 13.46, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.36535786, "state": "IDLE", "sequence": 95, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.365733674, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5051679909229279, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.369808542, "state": "IDLE", "sequence": 95, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.377462305, "state": "IDLE", "stamp": 13.48, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.398194283, "state": "IDLE", "stamp": 13.5, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.398708316, "state": "IDLE", "sequence": 96, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.399120314, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5520230624824762, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.403355443, "state": "IDLE", "sequence": 96, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.417670018, "state": "IDLE", "stamp": 13.52, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.432086301, "state": "IDLE", "sequence": 97, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730135.432500356, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5913160275667906, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.436502754, "state": "IDLE", "sequence": 97, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.437461721, "state": "IDLE", "stamp": 13.54, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.457680397, "state": "IDLE", "stamp": 13.56, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.46536503, "state": "IDLE", "sequence": 98, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.465748797, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5252361297607422, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.470086502, "state": "IDLE", "sequence": 98, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.477678286, "state": "IDLE", "stamp": 13.58, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.497592253, "state": "IDLE", "stamp": 13.6, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.498684304, "state": "IDLE", "sequence": 99, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.49906422, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.49659283831715584, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.502650458, "state": "IDLE", "sequence": 99, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.517538977, "state": "IDLE", "stamp": 13.62, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.532079279, "state": "IDLE", "sequence": 100, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730135.532479785, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5732439458370209, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.537217644, "state": "IDLE", "sequence": 100, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.537744996, "state": "IDLE", "stamp": 13.64, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.55760608, "state": "IDLE", "stamp": 13.66, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.565347569, "state": "IDLE", "sequence": 101, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.565728739, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5044960416853428, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.569885462, "state": "IDLE", "sequence": 101, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.577744447, "state": "IDLE", "stamp": 13.68, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.597470363, "state": "IDLE", "stamp": 13.7, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.598668057, "state": "IDLE", "sequence": 102, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.5990084, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.44804299250245094, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.602164577, "state": "IDLE", "sequence": 102, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.617620563, "state": "IDLE", "stamp": 13.72, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.632092898, "state": "IDLE", "sequence": 103, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730135.632495158, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.577365979552269, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.637184669, "state": "IDLE", "sequence": 103, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.637576951, "state": "IDLE", "stamp": 13.74, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.657631283, "state": "IDLE", "stamp": 13.76, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.665508091, "state": "IDLE", "sequence": 104, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.66609004, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.8008908480405807, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.671742869, "state": "IDLE", "sequence": 104, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.677740775, "state": "IDLE", "stamp": 13.78, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.697818154, "state": "IDLE", "stamp": 13.8, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.69869011, "state": "IDLE", "sequence": 105, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.699040461, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.47462014481425285, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.702792868, "state": "IDLE", "sequence": 105, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.717766301, "state": "IDLE", "stamp": 13.82, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.732150121, "state": "IDLE", "sequence": 106, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730135.732586119, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6261169910430908, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.737754973, "state": "IDLE", "stamp": 13.84, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.738271714, "state": "IDLE", "sequence": 106, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.758121618, "state": "IDLE", "stamp": 13.86, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.765356843, "state": "IDLE", "sequence": 107, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.765739015, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5147748161107302, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.76979955, "state": "IDLE", "sequence": 107, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.777636736, "state": "IDLE", "stamp": 13.88, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.797718045, "state": "IDLE", "stamp": 13.9, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.798741668, "state": "IDLE", "sequence": 108, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.799107964, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.48967311158776283, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.80293619, "state": "IDLE", "sequence": 108, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.81786651, "state": "IDLE", "stamp": 13.92, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.832086516, "state": "IDLE", "sequence": 109, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730135.832581956, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6776859518140554, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.836650807, "state": "IDLE", "sequence": 109, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.837640312, "state": "IDLE", "stamp": 13.94, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.857587977, "state": "IDLE", "stamp": 13.96, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.865375164, "state": "IDLE", "sequence": 110, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.865739646, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4992701578885317, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.869430474, "state": "IDLE", "sequence": 110, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.877880667, "state": "IDLE", "stamp": 13.98, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.897821812, "state": "IDLE", "stamp": 14.0, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.898686608, "state": "IDLE", "sequence": 111, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.899023339, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.45395991764962673, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.902917484, "state": "IDLE", "sequence": 111, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.91787767, "state": "IDLE", "stamp": 14.02, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.932128858, "state": "IDLE", "sequence": 112, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730135.932541649, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6170398555696011, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.937085429, "state": "IDLE", "sequence": 112, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.937957225, "state": "IDLE", "stamp": 14.04, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.957634029, "state": "IDLE", "stamp": 14.06, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.965341305, "state": "IDLE", "sequence": 113, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730135.965713027, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.483023002743721, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730135.970537217, "state": "IDLE", "sequence": 113, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730135.977731496, "state": "IDLE", "stamp": 14.08, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730135.998008149, "state": "IDLE", "stamp": 14.1, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730135.998845814, "state": "IDLE", "sequence": 114, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730135.999238287, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5424648988991976, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.005084946, "state": "IDLE", "sequence": 114, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.017974599, "state": "IDLE", "stamp": 14.12, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.032062568, "state": "IDLE", "sequence": 115, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730136.032449544, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5490640178322792, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.03683326, "state": "IDLE", "sequence": 115, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.037696813, "state": "IDLE", "stamp": 14.14, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.057714959, "state": "IDLE", "stamp": 14.16, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.065355995, "state": "IDLE", "sequence": 116, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.065711672, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.4787910729646683, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.069852861, "state": "IDLE", "sequence": 116, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.078039764, "state": "IDLE", "stamp": 14.18, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.097790047, "state": "IDLE", "stamp": 14.2, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.098680828, "state": "IDLE", "sequence": 117, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.099095905, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5351640284061432, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.102736862, "state": "IDLE", "sequence": 117, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.118166481, "state": "IDLE", "stamp": 14.22, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.13211302, "state": "IDLE", "sequence": 118, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730136.132584259, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.6618599873036146, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.137392452, "state": "IDLE", "sequence": 118, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.137942689, "state": "IDLE", "stamp": 14.24, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.157703836, "state": "IDLE", "stamp": 14.26, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.16559016, "state": "IDLE", "sequence": 119, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.166166543, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.7626910228282213, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.172558967, "state": "IDLE", "sequence": 119, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.17788314, "state": "IDLE", "stamp": 14.28, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.197932668, "state": "IDLE", "stamp": 14.3, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.198710933, "state": "IDLE", "sequence": 120, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.199101299, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5314939189702272, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.203678164, "state": "IDLE", "sequence": 120, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.218130924, "state": "IDLE", "stamp": 14.32, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.232146524, "state": "IDLE", "sequence": 121, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730136.232632737, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6899910513311625, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.237831597, "state": "IDLE", "stamp": 14.34, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.238235482, "state": "IDLE", "sequence": 121, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.257838244, "state": "IDLE", "stamp": 14.36, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.265389149, "state": "IDLE", "sequence": 122, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.265778091, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5343710072338581, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.270480078, "state": "IDLE", "sequence": 122, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.278134796, "state": "IDLE", "stamp": 14.38, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.298468522, "state": "IDLE", "stamp": 14.4, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.298956951, "state": "IDLE", "sequence": 123, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.299377765, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5574480164796114, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.303924495, "state": "IDLE", "sequence": 123, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.317922664, "state": "IDLE", "stamp": 14.42, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.332106127, "state": "IDLE", "sequence": 124, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730136.332543869, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6269279401749372, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.337959763, "state": "IDLE", "stamp": 14.44, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.338340742, "state": "IDLE", "sequence": 124, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.357893211, "state": "IDLE", "stamp": 14.46, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.365404757, "state": "IDLE", "sequence": 125, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.36581643, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.555381178855896, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.370760085, "state": "IDLE", "sequence": 125, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.377805903, "state": "IDLE", "stamp": 14.48, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.39795397, "state": "IDLE", "stamp": 14.5, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.398716531, "state": "IDLE", "sequence": 126, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.399066768, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.46967994421720505, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.403802952, "state": "IDLE", "sequence": 126, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.418062069, "state": "IDLE", "stamp": 14.52, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.432082384, "state": "IDLE", "sequence": 127, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730136.432508842, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6119431927800179, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.437996566, "state": "IDLE", "stamp": 14.54, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.43855611, "state": "IDLE", "sequence": 127, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.457879124, "state": "IDLE", "stamp": 14.56, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.465540817, "state": "IDLE", "sequence": 128, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.46598823, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.6540508475154638, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.471513003, "state": "IDLE", "sequence": 128, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.478715801, "state": "IDLE", "stamp": 14.58, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.498239838, "state": "IDLE", "stamp": 14.6, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.498853807, "state": "IDLE", "sequence": 129, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.499220123, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5002028774470091, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.503405249, "state": "IDLE", "sequence": 129, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.518089859, "state": "IDLE", "stamp": 14.62, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.532143839, "state": "IDLE", "sequence": 130, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730136.532583457, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6356858648359776, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.538074088, "state": "IDLE", "stamp": 14.64, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.538436341, "state": "IDLE", "sequence": 130, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.558163087, "state": "IDLE", "stamp": 14.66, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.565466026, "state": "IDLE", "sequence": 131, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.565905745, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.6124950014054775, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.571728278, "state": "IDLE", "sequence": 131, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.578123434, "state": "IDLE", "stamp": 14.68, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.598375791, "state": "IDLE", "stamp": 14.7, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.598884701, "state": "IDLE", "sequence": 132, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.599240465, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4878861363977194, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.605188717, "state": "IDLE", "sequence": 132, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.618291481, "state": "IDLE", "stamp": 14.72, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.632106663, "state": "IDLE", "sequence": 133, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730136.632633106, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.7318691350519657, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.638126296, "state": "IDLE", "stamp": 14.74, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.639135469, "state": "IDLE", "sequence": 133, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.658480617, "state": "IDLE", "stamp": 14.76, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.665614968, "state": "IDLE", "sequence": 134, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.666248868, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.8890768513083458, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.67213119, "state": "IDLE", "sequence": 134, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.678259515, "state": "IDLE", "stamp": 14.78, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.698512543, "state": "IDLE", "stamp": 14.8, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.699136954, "state": "IDLE", "sequence": 135, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.69956237, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5557429976761341, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.705338992, "state": "IDLE", "sequence": 135, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.718156438, "state": "IDLE", "stamp": 14.82, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.732116299, "state": "IDLE", "sequence": 136, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730136.732571154, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6404200103133917, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.738312588, "state": "IDLE", "stamp": 14.84, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.738910117, "state": "IDLE", "sequence": 136, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.75823464, "state": "IDLE", "stamp": 14.86, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.765386277, "state": "IDLE", "sequence": 137, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.765776315, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5321099888533354, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.770396807, "state": "IDLE", "sequence": 137, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.77812715, "state": "IDLE", "stamp": 14.88, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.798228565, "state": "IDLE", "stamp": 14.9, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.79870964, "state": "IDLE", "sequence": 138, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.799204417, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.6453951355069876, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.805089719, "state": "IDLE", "sequence": 138, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.818325766, "state": "IDLE", "stamp": 14.92, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.832107799, "state": "IDLE", "sequence": 139, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730136.832658557, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.745279947295785, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.838541884, "state": "IDLE", "stamp": 14.94, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.839083634, "state": "IDLE", "sequence": 139, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.858209901, "state": "IDLE", "stamp": 14.96, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.865477002, "state": "IDLE", "sequence": 140, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.865967145, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.6487849168479443, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.871213451, "state": "IDLE", "sequence": 140, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.878138762, "state": "IDLE", "stamp": 14.98, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.898240258, "state": "IDLE", "stamp": 15.0, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.898706107, "state": "IDLE", "sequence": 141, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.899060014, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.46830601058900356, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.903280698, "state": "IDLE", "sequence": 141, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.918135077, "state": "IDLE", "stamp": 15.02, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.932114768, "state": "IDLE", "sequence": 142, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730136.932547466, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6181730423122644, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.938168726, "state": "IDLE", "stamp": 15.04, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.939080633, "state": "IDLE", "sequence": 142, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.958175694, "state": "IDLE", "stamp": 15.06, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.965393355, "state": "IDLE", "sequence": 143, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730136.96580882, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5519511178135872, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730136.970199822, "state": "IDLE", "sequence": 143, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730136.977920656, "state": "IDLE", "stamp": 15.08, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730136.998067539, "state": "IDLE", "stamp": 15.1, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730136.998780169, "state": "IDLE", "sequence": 144, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730136.999146254, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4903338849544525, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.003424223, "state": "IDLE", "sequence": 144, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.018654877, "state": "IDLE", "stamp": 15.12, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.032094503, "state": "IDLE", "sequence": 145, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730137.032570623, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6621559150516987, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.037215248, "state": "IDLE", "sequence": 145, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.037915922, "state": "IDLE", "stamp": 15.14, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.057981035, "state": "IDLE", "stamp": 15.16, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.065380743, "state": "IDLE", "sequence": 146, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730137.065808305, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5733862053602934, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.06997377, "state": "IDLE", "sequence": 146, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.078525182, "state": "IDLE", "stamp": 15.18, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.098117761, "state": "IDLE", "stamp": 15.2, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.098807138, "state": "IDLE", "sequence": 147, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730137.09915269, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.45836600475013256, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.10311895, "state": "IDLE", "sequence": 147, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.118129232, "state": "IDLE", "stamp": 15.22, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.132062193, "state": "IDLE", "sequence": 148, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.02000000000000135}
+{"event": "TICK", "wall": 1730137.132483376, "state": "IDLE", "dt": 0.02000000000000135, "elapsed_ms": 0.5779301282018423, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.138210137, "state": "IDLE", "stamp": 15.24, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.138746169, "state": "IDLE", "sequence": 148, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.15829119, "state": "IDLE", "stamp": 15.26, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.165800952, "state": "IDLE", "sequence": 149, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730137.1664799, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.9869150817394257, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.175222041, "state": "IDLE", "sequence": 149, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.178269288, "state": "IDLE", "stamp": 15.28, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.198928857, "state": "IDLE", "sequence": 150, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730137.199521291, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.8255140855908394, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.199751051, "state": "IDLE", "stamp": 15.3, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.203931141, "state": "IDLE", "sequence": 150, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.218153272, "state": "IDLE", "stamp": 15.32, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.232610751, "state": "IDLE", "sequence": 151, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730137.233100743, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.6919067818671465, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.238334973, "state": "IDLE", "stamp": 15.34, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.239845484, "state": "IDLE", "sequence": 151, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.258143779, "state": "IDLE", "stamp": 15.36, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.265375251, "state": "IDLE", "sequence": 152, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730137.265813485, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5696648731827736, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.270529107, "state": "IDLE", "sequence": 152, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.278257453, "state": "IDLE", "stamp": 15.38, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.298431049, "state": "IDLE", "stamp": 15.4, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.298908774, "state": "IDLE", "sequence": 153, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730137.299286203, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5114679224789143, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.303584381, "state": "IDLE", "sequence": 153, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.318436925, "state": "IDLE", "stamp": 15.42, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.33212221, "state": "IDLE", "sequence": 154, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730137.332586554, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6678139325231314, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.338405623, "state": "IDLE", "stamp": 15.44, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.339199385, "state": "IDLE", "sequence": 154, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.358440199, "state": "IDLE", "stamp": 15.46, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.365421746, "state": "IDLE", "sequence": 155, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730137.365889014, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.6247689016163349, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.370212155, "state": "IDLE", "sequence": 155, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.378484311, "state": "IDLE", "stamp": 15.48, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.398509434, "state": "IDLE", "stamp": 15.5, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.401311801, "state": "IDLE", "sequence": 156, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730137.401745282, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6105348002165556, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.407388196, "state": "IDLE", "sequence": 156, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.418394541, "state": "IDLE", "stamp": 15.52, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.432171883, "state": "IDLE", "sequence": 157, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730137.432642863, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6631829310208559, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.438180346, "state": "IDLE", "stamp": 15.54, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.438556705, "state": "IDLE", "sequence": 157, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.458116541, "state": "IDLE", "stamp": 15.56, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.465409227, "state": "IDLE", "sequence": 158, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730137.465836518, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5743899382650852, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.469972949, "state": "IDLE", "sequence": 158, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.482383608, "state": "IDLE", "stamp": 15.58, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.498766674, "state": "IDLE", "sequence": 159, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730137.499134154, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5099850241094828, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.502227726, "state": "IDLE", "stamp": 15.6, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.50324555, "state": "IDLE", "sequence": 159, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.522265785, "state": "IDLE", "stamp": 15.62, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.532105802, "state": "IDLE", "sequence": 160, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730137.532476884, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.559814041480422, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.537132264, "state": "IDLE", "sequence": 160, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.54224253, "state": "IDLE", "stamp": 15.64, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.562650304, "state": "IDLE", "stamp": 15.66, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.565377185, "state": "IDLE", "sequence": 161, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730137.565790692, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.5458490923047066, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.569476152, "state": "IDLE", "sequence": 161, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.582223376, "state": "IDLE", "stamp": 15.68, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.598726014, "state": "IDLE", "sequence": 162, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730137.599068335, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.4669469781219959, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.602238051, "state": "IDLE", "stamp": 15.7, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.602569417, "state": "IDLE", "sequence": 162, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.622396665, "state": "IDLE", "stamp": 15.72, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.632214338, "state": "IDLE", "sequence": 163, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730137.632637406, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.6080567836761475, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.639526981, "state": "IDLE", "sequence": 163, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.642186242, "state": "IDLE", "stamp": 15.74, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.662309251, "state": "IDLE", "stamp": 15.76, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.665505372, "state": "IDLE", "sequence": 164, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730137.666263437, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.9629679843783379, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.671252407, "state": "IDLE", "sequence": 164, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.6824925, "state": "IDLE", "stamp": 15.78, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.698868507, "state": "IDLE", "sequence": 165, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730137.699312331, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6137550808489323, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.702268799, "state": "IDLE", "stamp": 15.8, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.70327685, "state": "IDLE", "sequence": 165, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.722762751, "state": "IDLE", "stamp": 15.82, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.805240487, "state": "IDLE", "sequence": 166, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730137.805712039, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.6446430925279856, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.806445092, "state": "IDLE", "stamp": 15.84, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.80681499, "state": "IDLE", "stamp": 15.86, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.807112598, "state": "IDLE", "stamp": 15.88, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.807396823, "state": "IDLE", "stamp": 15.9, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.810314548, "state": "IDLE", "sequence": 166, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.822472435, "state": "IDLE", "stamp": 15.92, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.832173618, "state": "IDLE", "sequence": 167, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.09999999999999964}
+{"event": "TICK", "wall": 1730137.832583654, "state": "IDLE", "dt": 0.09999999999999964, "elapsed_ms": 0.6047768983989954, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.837819946, "state": "IDLE", "sequence": 167, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.842210752, "state": "IDLE", "stamp": 15.94, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.862377215, "state": "IDLE", "stamp": 15.96, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.865408405, "state": "IDLE", "sequence": 168, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1730137.865862165, "state": "IDLE", "dt": 0.040000000000000924, "elapsed_ms": 0.6026399787515402, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.870755222, "state": "IDLE", "sequence": 168, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.882506468, "state": "IDLE", "stamp": 15.98, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.898926196, "state": "IDLE", "sequence": 169, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730137.89932261, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5943540018051863, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.902453036, "state": "IDLE", "stamp": 16.0, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.904250326, "state": "IDLE", "sequence": 169, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.923006189, "state": "IDLE", "stamp": 16.02, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.932220641, "state": "IDLE", "sequence": 170, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730137.93261136, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5694471765309572, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.938927032, "state": "IDLE", "sequence": 170, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.942489404, "state": "IDLE", "stamp": 16.04, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730137.962529664, "state": "IDLE", "stamp": 16.06, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.965351149, "state": "IDLE", "sequence": 171, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730137.965771947, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5398301873356104, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730137.969576622, "state": "IDLE", "sequence": 171, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730137.982481615, "state": "IDLE", "stamp": 16.08, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730137.998894744, "state": "IDLE", "sequence": 172, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730137.999347611, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6281591486185789, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.002624373, "state": "IDLE", "stamp": 16.1, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.005090109, "state": "IDLE", "sequence": 172, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.022883885, "state": "IDLE", "stamp": 16.12, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.032270125, "state": "IDLE", "sequence": 173, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730138.032708459, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.6180470809340477, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.039607882, "state": "IDLE", "sequence": 173, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.042754927, "state": "IDLE", "stamp": 16.14, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.062625217, "state": "IDLE", "stamp": 16.16, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.065397672, "state": "IDLE", "sequence": 174, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.06585088, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5974681116640568, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.069765224, "state": "IDLE", "sequence": 174, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.08274788, "state": "IDLE", "stamp": 16.18, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.098999796, "state": "IDLE", "sequence": 175, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.099456057, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6717781070619822, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.103036627, "state": "IDLE", "stamp": 16.2, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.105062362, "state": "IDLE", "sequence": 175, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.122738974, "state": "IDLE", "stamp": 16.22, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.132071746, "state": "IDLE", "sequence": 176, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.132462756, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5699801258742809, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.138048402, "state": "IDLE", "sequence": 176, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.142576603, "state": "IDLE", "stamp": 16.24, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.162840574, "state": "IDLE", "stamp": 16.26, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.165387743, "state": "IDLE", "sequence": 177, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730138.165774204, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.5286119412630796, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.171940021, "state": "IDLE", "sequence": 177, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.182539488, "state": "IDLE", "stamp": 16.28, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.199024357, "state": "IDLE", "sequence": 178, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.199572232, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.7897140458226204, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.202937727, "state": "IDLE", "stamp": 16.3, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.205140595, "state": "IDLE", "sequence": 178, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.22307104, "state": "IDLE", "stamp": 16.32, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.232117033, "state": "IDLE", "sequence": 179, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.232499838, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5583898164331913, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.23680043, "state": "IDLE", "sequence": 179, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.242553749, "state": "IDLE", "stamp": 16.34, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.262873879, "state": "IDLE", "stamp": 16.36, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.265439901, "state": "IDLE", "sequence": 180, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.26589806, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6246541161090136, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.270181951, "state": "IDLE", "sequence": 180, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.283464927, "state": "IDLE", "stamp": 16.38, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.298926278, "state": "IDLE", "sequence": 181, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.299364792, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.629686051979661, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.302734571, "state": "IDLE", "stamp": 16.4, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.303349142, "state": "IDLE", "sequence": 181, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.322916723, "state": "IDLE", "stamp": 16.42, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.332204684, "state": "IDLE", "sequence": 182, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730138.332661477, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.6344059947878122, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.339339427, "state": "IDLE", "sequence": 182, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.342854525, "state": "IDLE", "stamp": 16.44, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.36279042, "state": "IDLE", "stamp": 16.46, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.365390327, "state": "IDLE", "sequence": 183, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.365900432, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6521330215036869, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.37153142, "state": "IDLE", "sequence": 183, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.382776286, "state": "IDLE", "stamp": 16.48, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.398743691, "state": "IDLE", "sequence": 184, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.399108815, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5053430795669556, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.402742466, "state": "IDLE", "stamp": 16.5, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.403121973, "state": "IDLE", "sequence": 184, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.422803388, "state": "IDLE", "stamp": 16.52, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.432164755, "state": "IDLE", "sequence": 185, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.432558194, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5463650450110435, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.436746275, "state": "IDLE", "sequence": 185, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.442778617, "state": "IDLE", "stamp": 16.54, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.463205816, "state": "IDLE", "stamp": 16.56, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.465348809, "state": "IDLE", "sequence": 186, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.465702161, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.47435611486434937, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.469495096, "state": "IDLE", "sequence": 186, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.482813875, "state": "IDLE", "stamp": 16.58, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.498881535, "state": "IDLE", "sequence": 187, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.499320646, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.608640955761075, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.502848899, "state": "IDLE", "stamp": 16.6, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.503317118, "state": "IDLE", "sequence": 187, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.523089746, "state": "IDLE", "stamp": 16.62, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.532105095, "state": "IDLE", "sequence": 188, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730138.53250214, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.559984939172864, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.538821763, "state": "IDLE", "sequence": 188, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.543030515, "state": "IDLE", "stamp": 16.64, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.563055031, "state": "IDLE", "stamp": 16.66, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.565367477, "state": "IDLE", "sequence": 189, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.565874036, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6300339009612799, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.571276118, "state": "IDLE", "sequence": 189, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.582965783, "state": "IDLE", "stamp": 16.68, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.598919428, "state": "IDLE", "sequence": 190, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.599372149, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6414649542421103, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.602985967, "state": "IDLE", "stamp": 16.7, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.603853938, "state": "IDLE", "sequence": 190, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.623068788, "state": "IDLE", "stamp": 16.72, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.63221366, "state": "IDLE", "sequence": 191, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.632624646, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5777939222753048, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.637153815, "state": "IDLE", "sequence": 191, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.643686326, "state": "IDLE", "stamp": 16.74, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.66321658, "state": "IDLE", "stamp": 16.76, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.665366658, "state": "IDLE", "sequence": 192, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730138.665775645, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.5367430858314037, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.672076555, "state": "IDLE", "sequence": 192, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.683008572, "state": "IDLE", "stamp": 16.78, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.698810782, "state": "IDLE", "sequence": 193, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.699208872, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5615318659693003, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.703088008, "state": "IDLE", "stamp": 16.8, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.704870757, "state": "IDLE", "sequence": 193, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.723142686, "state": "IDLE", "stamp": 16.82, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.732286024, "state": "IDLE", "sequence": 194, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.732721409, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6162838544696569, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.737490156, "state": "IDLE", "sequence": 194, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.742904615, "state": "IDLE", "stamp": 16.84, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.763125727, "state": "IDLE", "stamp": 16.86, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.765405865, "state": "IDLE", "sequence": 195, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.765858124, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6026029586791992, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.773209217, "state": "IDLE", "sequence": 195, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.783265286, "state": "IDLE", "stamp": 16.88, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.798938662, "state": "IDLE", "sequence": 196, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.799410809, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6845449097454548, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.803001199, "state": "IDLE", "stamp": 16.9, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.804364073, "state": "IDLE", "sequence": 196, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.823655699, "state": "IDLE", "stamp": 16.92, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.832229077, "state": "IDLE", "sequence": 197, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730138.832662784, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.6133918650448322, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.837986596, "state": "IDLE", "sequence": 197, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.843280511, "state": "IDLE", "stamp": 16.94, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.863076801, "state": "IDLE", "stamp": 16.96, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.865305899, "state": "IDLE", "sequence": 198, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.865659492, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.47764088958501816, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.869845001, "state": "IDLE", "sequence": 198, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.882850262, "state": "IDLE", "stamp": 16.98, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.899105726, "state": "IDLE", "sequence": 199, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.899810059, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.9949470404535532, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.904149688, "state": "IDLE", "stamp": 17.0, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.909544596, "state": "IDLE", "sequence": 199, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.923482119, "state": "IDLE", "stamp": 17.02, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.932190632, "state": "IDLE", "sequence": 200, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.932700455, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.7101590745151043, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.94149105, "state": "IDLE", "sequence": 200, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.943419906, "state": "IDLE", "stamp": 17.04, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730138.963647361, "state": "IDLE", "stamp": 17.06, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.965402529, "state": "IDLE", "sequence": 201, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730138.965875379, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6284269038587809, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730138.975819082, "state": "IDLE", "sequence": 201, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730138.983404479, "state": "IDLE", "stamp": 17.08, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730138.999092993, "state": "IDLE", "sequence": 202, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730138.999661737, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.8020550012588501, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.003918668, "state": "IDLE", "stamp": 17.1, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.007509134, "state": "IDLE", "sequence": 202, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.023572113, "state": "IDLE", "stamp": 17.12, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.032332875, "state": "IDLE", "sequence": 203, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730139.032891886, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.8072378113865852, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.038738527, "state": "IDLE", "sequence": 203, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.043305343, "state": "IDLE", "stamp": 17.14, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.063547775, "state": "IDLE", "stamp": 17.16, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.065379042, "state": "IDLE", "sequence": 204, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.065756249, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5170560907572508, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.071996942, "state": "IDLE", "sequence": 204, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.08398291, "state": "IDLE", "stamp": 17.18, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.099006918, "state": "IDLE", "sequence": 205, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.09953001, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.7417991291731596, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.103634128, "state": "IDLE", "stamp": 17.2, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.106250531, "state": "IDLE", "sequence": 205, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.124052446, "state": "IDLE", "stamp": 17.22, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.132424651, "state": "IDLE", "sequence": 206, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.133200179, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 1.0548620484769344, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.144113441, "state": "IDLE", "stamp": 17.24, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.144746971, "state": "IDLE", "sequence": 206, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.164326864, "state": "IDLE", "stamp": 17.26, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.165446148, "state": "IDLE", "sequence": 207, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730139.166003532, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.7630020845681429, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.172503667, "state": "IDLE", "sequence": 207, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.184341653, "state": "IDLE", "stamp": 17.28, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.198896443, "state": "IDLE", "sequence": 208, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.199583751, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.8639190346002579, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.203846268, "state": "IDLE", "stamp": 17.3, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.20562942, "state": "IDLE", "sequence": 208, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.223863671, "state": "IDLE", "stamp": 17.32, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.232420289, "state": "IDLE", "sequence": 209, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.233034936, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.8782618679106236, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.242572804, "state": "IDLE", "sequence": 209, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.244502515, "state": "IDLE", "stamp": 17.34, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.263874621, "state": "IDLE", "stamp": 17.36, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.265485037, "state": "IDLE", "sequence": 210, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.266136616, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.8506299927830696, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.275730004, "state": "IDLE", "sequence": 210, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.283955871, "state": "IDLE", "stamp": 17.38, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.298911514, "state": "IDLE", "sequence": 211, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.299335166, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6078069563955069, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.3041456, "state": "IDLE", "stamp": 17.4, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.306629138, "state": "IDLE", "sequence": 211, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.323914165, "state": "IDLE", "stamp": 17.42, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.332398209, "state": "IDLE", "sequence": 212, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730139.333022408, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.8605129551142454, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.34211117, "state": "IDLE", "sequence": 212, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.344063607, "state": "IDLE", "stamp": 17.44, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.3646324, "state": "IDLE", "stamp": 17.46, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.365407941, "state": "IDLE", "sequence": 213, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.365876603, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6913389079272747, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.372638806, "state": "IDLE", "sequence": 213, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.384166159, "state": "IDLE", "stamp": 17.48, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.399104445, "state": "IDLE", "sequence": 214, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.399553056, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6747450679540634, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.404361962, "state": "IDLE", "stamp": 17.5, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.40723721, "state": "IDLE", "sequence": 214, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.424107422, "state": "IDLE", "stamp": 17.52, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.432282809, "state": "IDLE", "sequence": 215, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.432901128, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.881450017914176, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.442605563, "state": "IDLE", "sequence": 215, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.443821538, "state": "IDLE", "stamp": 17.54, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.463971163, "state": "IDLE", "stamp": 17.56, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.465415866, "state": "IDLE", "sequence": 216, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.465811537, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5469662137329578, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.471290695, "state": "IDLE", "sequence": 216, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.483949365, "state": "IDLE", "stamp": 17.58, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.498923382, "state": "IDLE", "sequence": 217, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.499426861, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6873109377920628, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.50394628, "state": "IDLE", "stamp": 17.6, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.504373594, "state": "IDLE", "sequence": 217, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.523896741, "state": "IDLE", "stamp": 17.62, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.532236521, "state": "IDLE", "sequence": 218, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730139.532687, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.6288159638643265, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.538543883, "state": "IDLE", "sequence": 218, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.544293762, "state": "IDLE", "stamp": 17.64, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.563701632, "state": "IDLE", "stamp": 17.66, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.56535789, "state": "IDLE", "sequence": 219, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.565734083, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5067337770015001, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.569648091, "state": "IDLE", "sequence": 219, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.583710489, "state": "IDLE", "stamp": 17.68, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.598762862, "state": "IDLE", "sequence": 220, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.599152375, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5292161367833614, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.602763202, "state": "IDLE", "sequence": 220, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.603718808, "state": "IDLE", "stamp": 17.7, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.623778292, "state": "IDLE", "stamp": 17.72, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.632138412, "state": "IDLE", "sequence": 221, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.632528698, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5564889870584011, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.637489899, "state": "IDLE", "sequence": 221, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.64374619, "state": "IDLE", "stamp": 17.74, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.663637579, "state": "IDLE", "stamp": 17.76, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.665503775, "state": "IDLE", "sequence": 222, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730139.666189388, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.8807771373540163, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.672417775, "state": "IDLE", "sequence": 222, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.684024434, "state": "IDLE", "stamp": 17.78, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.698913913, "state": "IDLE", "sequence": 223, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.699388541, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6581190973520279, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.703760297, "state": "IDLE", "stamp": 17.8, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.704175045, "state": "IDLE", "sequence": 223, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.724385922, "state": "IDLE", "stamp": 17.82, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.732274031, "state": "IDLE", "sequence": 224, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.73279064, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.7169460877776146, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.739397629, "state": "IDLE", "sequence": 224, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.743798182, "state": "IDLE", "stamp": 17.84, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.763765585, "state": "IDLE", "stamp": 17.86, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.765413784, "state": "IDLE", "sequence": 225, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.765904104, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6515700370073318, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.770129914, "state": "IDLE", "sequence": 225, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.783754161, "state": "IDLE", "stamp": 17.88, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.798934071, "state": "IDLE", "sequence": 226, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.799365273, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.628334004431963, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.804067389, "state": "IDLE", "stamp": 17.9, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.80762391, "state": "IDLE", "sequence": 226, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.82430713, "state": "IDLE", "stamp": 17.92, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.832354404, "state": "IDLE", "sequence": 227, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730139.832958389, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.8344878442585468, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.840448114, "state": "IDLE", "sequence": 227, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.844139483, "state": "IDLE", "stamp": 17.94, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.864094065, "state": "IDLE", "stamp": 17.96, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.865370665, "state": "IDLE", "sequence": 228, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.865831672, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5929949693381786, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.870756005, "state": "IDLE", "sequence": 228, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.884112119, "state": "IDLE", "stamp": 17.98, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.898856726, "state": "IDLE", "sequence": 229, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.899331445, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6881349254399538, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.904394907, "state": "IDLE", "stamp": 18.0, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.90475345, "state": "IDLE", "sequence": 229, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.924102424, "state": "IDLE", "stamp": 18.02, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.932349778, "state": "IDLE", "sequence": 230, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.932907302, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.7711909711360931, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.938858714, "state": "IDLE", "sequence": 230, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.943962991, "state": "IDLE", "stamp": 18.04, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730139.964099779, "state": "IDLE", "stamp": 18.06, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.965364324, "state": "IDLE", "sequence": 231, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730139.965740155, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5039609968662262, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730139.970767172, "state": "IDLE", "sequence": 231, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730139.983900399, "state": "IDLE", "stamp": 18.08, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730139.99882078, "state": "IDLE", "sequence": 232, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730139.999274022, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6193940062075853, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.003437238, "state": "IDLE", "sequence": 232, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.003845436, "state": "IDLE", "stamp": 18.1, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730140.024077929, "state": "IDLE", "stamp": 18.12, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.032195646, "state": "IDLE", "sequence": 233, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730140.032766249, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.8039590902626514, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.037203728, "state": "IDLE", "sequence": 233, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.043927639, "state": "IDLE", "stamp": 18.14, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730140.063783424, "state": "IDLE", "stamp": 18.16, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.065320984, "state": "IDLE", "sequence": 234, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730140.065689473, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.4798830486834049, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.0691111, "state": "IDLE", "sequence": 234, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.084892736, "state": "IDLE", "stamp": 18.18, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.098919805, "state": "IDLE", "sequence": 235, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730140.099370998, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6392039358615875, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730140.104071147, "state": "IDLE", "stamp": 18.2, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.105110801, "state": "IDLE", "sequence": 235, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.123967265, "state": "IDLE", "stamp": 18.22, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.132136214, "state": "IDLE", "sequence": 236, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730140.132656399, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6912890821695328, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.137462567, "state": "IDLE", "sequence": 236, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.144319829, "state": "IDLE", "stamp": 18.24, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730140.164054587, "state": "IDLE", "stamp": 18.26, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.165346325, "state": "IDLE", "sequence": 237, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730140.165687118, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.45837508514523506, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.171509971, "state": "IDLE", "sequence": 237, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.184367093, "state": "IDLE", "stamp": 18.28, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.198955434, "state": "IDLE", "sequence": 238, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730140.199414532, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6474910769611597, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730140.204383688, "state": "IDLE", "stamp": 18.3, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.207314453, "state": "IDLE", "sequence": 238, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.224734973, "state": "IDLE", "stamp": 18.32, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.232442305, "state": "IDLE", "sequence": 239, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730140.233174881, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 1.0150850284844637, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.24317854, "state": "IDLE", "sequence": 239, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.262913399, "state": "IDLE", "stamp": 18.34, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.265400045, "state": "IDLE", "sequence": 240, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730140.265833246, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5825271364301443, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.269239979, "state": "IDLE", "sequence": 240, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.283071936, "state": "IDLE", "stamp": 18.36, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.298946741, "state": "IDLE", "sequence": 241, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730140.299423298, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.6964430212974548, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730140.30261847, "state": "IDLE", "stamp": 18.38, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.305364434, "state": "IDLE", "sequence": 241, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.322850773, "state": "IDLE", "stamp": 18.4, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.332236322, "state": "IDLE", "sequence": 242, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730140.332712899, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.6724039558321238, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.337767742, "state": "IDLE", "sequence": 242, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.342695812, "state": "IDLE", "stamp": 18.42, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730140.362870663, "state": "IDLE", "stamp": 18.44, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.365409043, "state": "IDLE", "sequence": 243, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.0400000000000027}
+{"event": "TICK", "wall": 1730140.365811694, "state": "IDLE", "dt": 0.0400000000000027, "elapsed_ms": 0.5553760565817356, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.371125727, "state": "IDLE", "sequence": 243, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.382543872, "state": "IDLE", "stamp": 18.46, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.398836525, "state": "IDLE", "sequence": 244, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1730140.399220721, "state": "IDLE", "dt": 0.019999999999999574, "elapsed_ms": 0.5385491531342268, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730140.402505699, "state": "IDLE", "stamp": 18.48, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.40465092, "state": "IDLE", "sequence": 244, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.422626046, "state": "IDLE", "stamp": 18.5, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.432367847, "state": "IDLE", "sequence": 245, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730140.433046884, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.9444837924093008, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.437812283, "state": "IDLE", "sequence": 245, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.442573431, "state": "IDLE", "stamp": 18.52, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1730140.462957968, "state": "IDLE", "stamp": 18.54, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1730140.465354702, "state": "IDLE", "sequence": 246, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1730140.465740163, "state": "IDLE", "dt": 0.03999999999999915, "elapsed_ms": 0.5058369133621454, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1730140.470292708, "state": "IDLE", "sequence": 246, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1730140.482512078, "state": "IDLE", "stamp": 18.56, "pose": [-210.0, -88.0, 7.0, 0.0]}

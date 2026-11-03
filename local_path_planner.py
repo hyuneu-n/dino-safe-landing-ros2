@@ -70,6 +70,8 @@ class LocalCostmap:
     max_range_m: float
     raw_obstacles_xy: np.ndarray = field(
         default_factory=lambda: np.empty((0, 2), dtype=np.float32))
+    observed_obstacles_xy: np.ndarray = field(
+        default_factory=lambda: np.empty((0, 2), dtype=np.float32))
     valid_depth_fraction: float = 0.0
 
     @property
@@ -100,6 +102,7 @@ class CandidatePath:
     steering_deg: tuple[float, ...]
     total_cost: float
     goal_cost: float
+    goal_progress_m: float
     clearance_cost: float
     turn_cost: float
     unknown_cost: float
@@ -120,12 +123,13 @@ def _finite_depth_values(depth: np.ndarray, cfg: PlannerConfig) -> np.ndarray:
     return np.isfinite(depth) & (depth >= cfg.min_depth_m) & (depth <= cfg.max_range_m)
 
 
-def build_local_costmap(depth: np.ndarray, cfg: PlannerConfig) -> LocalCostmap:
+def build_local_costmap(depth: np.ndarray, cfg: PlannerConfig,
+                        extra_obstacles_xy: np.ndarray | None = None) -> LocalCostmap:
     """Depth 한 장을 local occupancy costmap으로 변환한다.
 
     각 영상 열의 중앙 높이 구간에서 가까운 5 percentile을 대표 거리로 사용한다.
     광선의 관측 구간은 FREE, 유한한 반환점은 OCCUPIED로 기록한 뒤 기체 안전 반경만큼
-    팽창한다. 반환값이 없는 열은 far clip까지 장애물이 없는 관측으로 취급한다.
+    팽창한다. 누락/근접 무효 데이터는 안전 대기하며, +Inf만 있는 열은 미관측이다.
     """
     depth = np.asarray(depth, dtype=np.float32)
     if depth.ndim != 2 or min(depth.shape) < 8:
@@ -134,6 +138,14 @@ def build_local_costmap(depth: np.ndarray, cfg: PlannerConfig) -> LocalCostmap:
     v1 = max(0, min(h - 1, int(round(h * cfg.vertical_min_fraction))))
     v2 = max(v1 + 1, min(h, int(round(h * cfg.vertical_max_fraction))))
     band = depth[v1:v2]
+    if np.any(np.isnan(band) | (band < cfg.min_depth_m)):
+        raise ValueError("Depth crop에 NaN/0/음수/near-clip이 있어 안전 대기")
+    # Positive finite far returns corroborate free rays. +Inf alone does not:
+    # Gazebo can encode both out-of-range and invalid underlying pixels as +Inf.
+    if not np.any(np.isfinite(band) & (band >= cfg.min_depth_m)):
+        raise ValueError("유한한 Depth 관측이 없어 안전 대기")
+    if not np.all(np.any(np.isfinite(band)&(band>=cfg.min_depth_m),axis=0)):
+        raise ValueError("유한한 관측이 없는 영상 열이 있어 안전 대기")
     valid_all = _finite_depth_values(band, cfg)
     valid_fraction = float(valid_all.mean())
 
@@ -149,9 +161,12 @@ def build_local_costmap(depth: np.ndarray, cfg: PlannerConfig) -> LocalCostmap:
 
     for u in range(0, w, max(1, cfg.ray_column_stride)):
         col = band[:, u]
-        valid = col[np.isfinite(col) & (col >= cfg.min_depth_m) & (col <= cfg.max_range_m)]
-        hit = valid.size > 0
-        distance = float(np.percentile(valid, cfg.depth_percentile)) if hit else cfg.max_range_m
+        valid = col[np.isfinite(col) & (col >= cfg.min_depth_m)]
+        if not len(valid):
+            continue  # never ray-carve an unsupported +Inf-only column
+        near=valid[valid<=cfg.max_range_m]
+        distance=float(np.percentile(near,cfg.depth_percentile)) if len(near) else cfg.max_range_m
+        hit=bool(len(near)) and distance < cfg.max_range_m * .995
         distance = max(cfg.min_depth_m, min(cfg.max_range_m, distance))
         # optical u 오른쪽은 body -y, 따라서 local +y(왼쪽)로 부호를 뒤집는다.
         bearing = -math.atan2((u - cx), fx)
@@ -169,7 +184,14 @@ def build_local_costmap(depth: np.ndarray, cfg: PlannerConfig) -> LocalCostmap:
     for iy, ix in free_cells:
         grid[iy, ix] = FREE
 
-    raw = np.asarray(obstacle_points, dtype=np.float32).reshape(-1, 2)
+    observed = np.asarray(obstacle_points, dtype=np.float32).reshape(-1, 2)
+    extra = np.asarray(extra_obstacles_xy if extra_obstacles_xy is not None else [],
+                       dtype=np.float32).reshape(-1, 2)
+    if len(extra):
+        keep = ((extra[:, 0] >= 0.0) & (extra[:, 0] <= cfg.max_range_m) &
+                (np.abs(extra[:, 1]) <= cfg.lateral_half_width_m))
+        extra = extra[keep]
+    raw = np.concatenate([observed, extra], axis=0) if len(extra) else observed
     if len(raw):
         radius_cells = int(math.ceil(cfg.safety_radius_m / cfg.resolution_m))
         for x, y in raw:
@@ -183,7 +205,8 @@ def build_local_costmap(depth: np.ndarray, cfg: PlannerConfig) -> LocalCostmap:
                     if 0 <= ix < width and 0 <= iy < height:
                         grid[iy, ix] = OCCUPIED
 
-    return LocalCostmap(grid, cfg.resolution_m, y_min, cfg.max_range_m, raw, valid_fraction)
+    return LocalCostmap(grid, cfg.resolution_m, y_min, cfg.max_range_m, raw,
+                        observed, valid_fraction)
 
 
 def _path_points_from_steering(sequence: Iterable[float], step_m: float,
@@ -210,24 +233,35 @@ def _sample_polyline(points: np.ndarray, spacing_m: float) -> np.ndarray:
 
 
 def _candidate_cost(points: np.ndarray, sequence: tuple[float, ...], goal_xy: np.ndarray,
-                    costmap: LocalCostmap, cfg: PlannerConfig) -> CandidatePath:
-    samples = _sample_polyline(points, cfg.path_sample_spacing_m)
+                    costmap: LocalCostmap, cfg: PlannerConfig, samples_override=None) -> CandidatePath:
+    samples = _sample_polyline(points, cfg.path_sample_spacing_m) if samples_override is None else samples_override
     # 기체 중심점은 모든 광선의 원점이라 점유 팽창이 겹칠 수 있으므로 첫 0.3m는 제외한다.
     samples_eval = samples[np.linalg.norm(samples, axis=1) >= 0.3]
     states = costmap.states_at(samples_eval)
-    collision = bool(np.any(states == OCCUPIED))
+    # Unknown is not proven traversable. Stop/reobserve rather than trade safety
+    # against a low soft unknown-cost weight.
+    collision = bool(np.any((states == OCCUPIED) | (states == UNKNOWN)))
     unknown_cost = float(np.mean(states == UNKNOWN)) if len(states) else 1.0
 
     if len(costmap.raw_obstacles_xy):
-        diff = samples_eval[:, None, :] - costmap.raw_obstacles_xy[None, :, :]
+        clearance_samples=samples_eval if len(samples_eval) else samples[:1]
+        diff = clearance_samples[:, None, :] - costmap.raw_obstacles_xy[None, :, :]
         min_clearance = float(np.sqrt(np.sum(diff * diff, axis=2)).min())
     else:
         min_clearance = cfg.max_range_m
     clearance_cost = max(0.0, (cfg.desired_clearance_m - min_clearance) /
                          max(cfg.desired_clearance_m, 1e-6))
 
-    start_goal_dist = max(float(np.linalg.norm(goal_xy)), cfg.step_length_m)
-    goal_cost = float(np.linalg.norm(points[-1] - goal_xy)) / start_goal_dist
+    start_goal_dist = float(np.linalg.norm(goal_xy))
+    end_goal_dist = float(np.linalg.norm(points[-1] - goal_xy))
+    goal_progress = start_goal_dist - end_goal_dist
+    path_length = float(np.linalg.norm(np.diff(points, axis=0), axis=1).sum())
+    # Absolute remaining-distance ratios lose discrimination when the goal is
+    # hundreds of metres away: all short candidates become ~0.97. Normalize by
+    # progress physically achievable inside this candidate horizon instead.
+    # full forward progress -> 0, lateral/no progress -> 0.5, moving away -> 1.
+    goal_cost = float(np.clip((path_length - goal_progress) /
+                              max(2.0 * path_length, 1e-6), 0.0, 1.0))
     max_turn = max(abs(v) for v in cfg.steering_deg) * max(1, len(sequence))
     turn_cost = sum(abs(v) for v in sequence) / max(max_turn, 1e-6)
     total = (cfg.weight_goal * goal_cost +
@@ -236,16 +270,17 @@ def _candidate_cost(points: np.ndarray, sequence: tuple[float, ...], goal_xy: np
              cfg.weight_unknown * unknown_cost)
     if collision:
         total = math.inf
-    return CandidatePath(points, sequence, total, goal_cost, clearance_cost,
+    return CandidatePath(points, sequence, total, goal_cost, goal_progress, clearance_cost,
                          turn_cost, unknown_cost, min_clearance, collision)
 
 
 def plan_local_path(depth: np.ndarray, goal_xy_local: tuple[float, float] | np.ndarray,
-                    cfg: PlannerConfig | None = None) -> PlanResult:
+                    cfg: PlannerConfig | None = None,
+                    extra_obstacles_xy: np.ndarray | None = None) -> PlanResult:
     """현재 depth와 local-frame 최종/경유 목표로 짧은 후보 경로를 선택한다."""
     cfg = cfg or PlannerConfig()
     try:
-        costmap = build_local_costmap(depth, cfg)
+        costmap = build_local_costmap(depth, cfg, extra_obstacles_xy)
     except (TypeError, ValueError) as exc:
         return PlanResult("NO_SENSOR", None, [], None, str(exc))
 

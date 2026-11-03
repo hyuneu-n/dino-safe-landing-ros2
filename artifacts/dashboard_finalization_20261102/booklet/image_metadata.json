@@ -1,0 +1,139 @@
+{
+  "run": "campus_record_v2",
+  "world_sha256": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09",
+  "panel_size": [
+    3160,
+    1000
+  ],
+  "aspect_ratio": 3.16,
+  "scope": "Layout composition of actual captured images only. Spatial resizing/cropping disclosed; no generated objects or reconstructed trajectories.",
+  "panels": [
+    {
+      "file": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/booklet/booklet_01_flight_and_paths.png",
+      "caption": "실제 도시의 전체 경로와 주변 예측",
+      "frame_key": "flight_paths",
+      "wall": 1793616006.3281531,
+      "position": [
+        -85.8682277250845,
+        -17.87436153848855,
+        22.0
+      ],
+      "components": [
+        {
+          "source": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/flight_paths_chase.png",
+          "source_sha256": "f386d7b1ee91c0dfae4c618603e10f2d2ac52ff6e64d94ea9839c6a2d26c8c91",
+          "source_size": [
+            640,
+            400
+          ],
+          "crop": null,
+          "placed_box": [
+            91,
+            75,
+            1499,
+            955
+          ],
+          "spatial_scale": 2.2
+        },
+        {
+          "source": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/flight_paths.png",
+          "source_sha256": "1afa8bbc713f42860f5d46d88f1c851d2c6afbc57d0375d543061dd405d61253",
+          "source_size": [
+            1920,
+            1080
+          ],
+          "crop": [
+            15,
+            80,
+            953,
+            515
+          ],
+          "placed_box": [
+            1977,
+            65,
+            2753,
+            425
+          ],
+          "spatial_scale": 0.8275862068965517
+        },
+        {
+          "source": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/flight_paths.png",
+          "source_sha256": "1afa8bbc713f42860f5d46d88f1c851d2c6afbc57d0375d543061dd405d61253",
+          "source_size": [
+            1920,
+            1080
+          ],
+          "crop": [
+            15,
+            515,
+            953,
+            985
+          ],
+          "placed_box": [
+            1851,
+            440,
+            2879,
+            955
+          ],
+          "spatial_scale": 1.0957446808510638
+        }
+      ],
+      "sha256": "492b8fe483db9edc6b3e05d916fd3a2ad51bf7eb1aa856b382b0d911661b48db"
+    },
+    {
+      "file": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/booklet/booklet_02_campus_approach_landed.png",
+      "caption": "서경대학교 접근 및 착륙 완료",
+      "components": [
+        {
+          "frame_key": "campus_approach",
+          "wall": 1793616129.1351533,
+          "position": [
+            284.9084911951349,
+            297.1339952290309,
+            22.0
+          ],
+          "mission": "CRUISE H2 wp56/61 cost=0.05",
+          "source": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/campus_approach_chase.png",
+          "source_sha256": "0c8a644c43336c8bd1ea4797d8fc99777aa46beefddbc3b142181bf44351d2cf",
+          "source_size": [
+            640,
+            400
+          ],
+          "crop": null,
+          "placed_box": [
+            86,
+            75,
+            1494,
+            955
+          ],
+          "spatial_scale": 2.2
+        },
+        {
+          "frame_key": "campus_landed",
+          "wall": 1793616183.8926907,
+          "position": [
+            340.3080687083265,
+            330.0703355055218,
+            12.410002212524413
+          ],
+          "mission": "LANDED",
+          "source": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/campus_landed_chase.png",
+          "source_sha256": "38c7e3f134b8f5b6acd0eb3c93ab6341a84b64772e4f2ff7b136ba441e161c88",
+          "source_size": [
+            640,
+            400
+          ],
+          "crop": null,
+          "placed_box": [
+            1666,
+            75,
+            3074,
+            955
+          ],
+          "spatial_scale": 2.2
+        }
+      ],
+      "sha256": "db50b1e8b3480330875a9c10c4b0fb7588571142bf2c8b4591280ef84ff4c9e8"
+    }
+  ]
+}

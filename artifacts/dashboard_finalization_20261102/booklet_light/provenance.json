@@ -1,0 +1,15 @@
+{
+  "source_run": "campus_record_v2",
+  "state_sample_wall": 1793616005.7988505,
+  "actual_sample_wall": 1793616005.8831367,
+  "rendering": "Original recorded map screenshot crops recolored by an SVG color filter; geometry, trajectory and camera pixels unchanged. No telemetry reconstruction, new flight or generated imagery.",
+  "source_camera_sha256": {
+    "flight_paths_chase.png": "f386d7b1ee91c0dfae4c618603e10f2d2ac52ff6e64d94ea9839c6a2d26c8c91",
+    "campus_approach_chase.png": "0c8a644c43336c8bd1ea4797d8fc99777aa46beefddbc3b142181bf44351d2cf",
+    "campus_landed_chase.png": "38c7e3f134b8f5b6acd0eb3c93ab6341a84b64772e4f2ff7b136ba441e161c88"
+  },
+  "size": [
+    3160,
+    1000
+  ]
+}

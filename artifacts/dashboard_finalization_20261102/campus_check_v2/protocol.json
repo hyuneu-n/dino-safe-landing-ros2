@@ -1,0 +1,38 @@
+{
+  "name": "campus_check_v2",
+  "started_wall": 1793615251.1885955,
+  "world_sha256": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09",
+  "sources_sha256": {
+    "mission_goal.py": "81938f337480c5d8db919f98d2f7168da0c8e73e79e4572c3c4c9b2f646163a6",
+    "mission_controller.py": "3b5be257b83a62f45798e5ae78224db22c61de3198232ab3067324e6d757d628",
+    "motion_feedback.py": "916e517a83cb1339cf12583b59c5980c1e18eb000ad7a33a3264431b7b95c176",
+    "geometric_rollout_planner.py": "e4a595d5d4ade9a6fd1524038442cc013c2bfca8ec0118f216cae1578661b1f9",
+    "local_path_planner.py": "ea448ada4db8c623b31d9c6339db7cf2659169003234b6652f6b9b740340587c",
+    "geometric_global_planner.py": "9aa9c9786da2fd909a3daefa00ae54e3a13b93bf7ab703f8a85d50858a00e7b7",
+    "landing_detector.py": "f7c26ebaeb199672a3df7e62f4e8b479d92adf15de33aa5c44e01b76a98c4534",
+    "landing_geometry.py": "ff4deca7b72d0843b2fef5df6246406d55b70680ffcc2b0e8c43cbc751037ed3",
+    "landing_policy.py": "75a2579b718fc420f8dc47335eff9d33bb62dcb2d89453731aaf67ec5c713ac8",
+    "landing_surface_policy.py": "e68ccba98200ac1bac092f5f3e02612bc17ff14e2d5cc77dbc3e979bf13a91cf",
+    "dashboard/dashboard_server.py": "e4edf3058dbc8bf806af81ba8d4e66872cbf12386b191a00ee767c33267a85ec",
+    "dashboard/telemetry.py": "f9d3bdfc0ed6cc6c9d8c8666f080d1c3b612e850eca0e327f4f4af1b5bfc7648",
+    "dashboard/city_map.py": "891c701be3f3409d586812af8c064db6cb60aa992061407e0f665fff1b4fcb74",
+    "dashboard/app.js": "05240e11079cd3cd2719f8c2203284434dd23fef78dfaa1795d3ffe8c498ee79",
+    "dashboard/map.js": "15c2012c6685aa5ef10eb95c5df6e8a994ab004213ee34b6f9f2966b79cd36a4",
+    "dashboard/styles.css": "09d9f7624f1f45187f8fccea6f4008d4763da41b55b22bec1765b2ffcf8ae5c8",
+    "dashboard/index.html": "b75c851724367048e25988934ee80847b89438b4abccfb52182a89e4849a10a6",
+    "eval/run_metropolis_obstacle.sh": "731fb91c3356b4ace0696e8e9f4c386d674eaf1a4d1226a7805701d93dde5ef0",
+    "eval/capture_dashboard_browser.py": "9e3486860c269a83885a84056c638d79718b5e9790376c8d233c7cd72717d8a8"
+  },
+  "horizon": 2,
+  "segment_sec": 0.5,
+  "prediction_sec": 1.0,
+  "arrival_tolerance_m": 2.0,
+  "surface_z_m": 12.0,
+  "expected_target_xy": [
+    340,
+    330
+  ],
+  "scope": "One original-city campus run, same start and a spawned static obstacle; no physics/real-aircraft guarantee",
+  "record": false,
+  "previous_validation": null
+}

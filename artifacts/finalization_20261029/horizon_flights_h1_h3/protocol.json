@@ -1,0 +1,104 @@
+{
+  "frozen_sha256": {
+    "mission_controller.py": "845f7a567ac87004c7eab66be03316396a9f0755f334dac45e6c7d5e649576ab",
+    "motion_feedback.py": "916e517a83cb1339cf12583b59c5980c1e18eb000ad7a33a3264431b7b95c176",
+    "geometric_rollout_planner.py": "e4a595d5d4ade9a6fd1524038442cc013c2bfca8ec0118f216cae1578661b1f9",
+    "local_path_planner.py": "ea448ada4db8c623b31d9c6339db7cf2659169003234b6652f6b9b740340587c",
+    "geometric_global_planner.py": "9aa9c9786da2fd909a3daefa00ae54e3a13b93bf7ab703f8a85d50858a00e7b7",
+    "landing_detector.py": "f7c26ebaeb199672a3df7e62f4e8b479d92adf15de33aa5c44e01b76a98c4534",
+    "landing_geometry.py": "ff4deca7b72d0843b2fef5df6246406d55b70680ffcc2b0e8c43cbc751037ed3",
+    "landing_policy.py": "75a2579b718fc420f8dc47335eff9d33bb62dcb2d89453731aaf67ec5c713ac8",
+    "landing_surface_policy.py": "e68ccba98200ac1bac092f5f3e02612bc17ff14e2d5cc77dbc3e979bf13a91cf",
+    "eval/run_metropolis_obstacle.sh": "2da550d773d877afe021c3e6bef445083031bb1c3ab660fc46f135ac8bf92abd",
+    "eval/check_dynamic_obstacle.py": "d5d9bdf9b5a403b398fb6b2711a419d63c50bfe18d2c5cd9317505010ba6bd03",
+    "worlds/generated/metropolis_seed0.world": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09"
+  },
+  "world": "worlds/generated/metropolis_seed0.world",
+  "destination_specs": [
+    [
+      "subway",
+      "subway_delivery"
+    ],
+    [
+      "mcdonalds",
+      "mcdonalds_delivery"
+    ],
+    [
+      "civic",
+      "civic_plaza"
+    ],
+    [
+      "campus",
+      "campus_delivery"
+    ]
+  ],
+  "trials": [
+    {
+      "label": "subway_h1",
+      "destination": "subway_delivery",
+      "horizon": 1,
+      "kind": "horizon_screen",
+      "ahead": 22
+    },
+    {
+      "label": "mcdonalds_h1",
+      "destination": "mcdonalds_delivery",
+      "horizon": 1,
+      "kind": "horizon_screen",
+      "ahead": 22
+    },
+    {
+      "label": "civic_h1",
+      "destination": "civic_plaza",
+      "horizon": 1,
+      "kind": "horizon_screen",
+      "ahead": 22
+    },
+    {
+      "label": "campus_h1",
+      "destination": "campus_delivery",
+      "horizon": 1,
+      "kind": "horizon_screen",
+      "ahead": 22
+    },
+    {
+      "label": "subway_h3",
+      "destination": "subway_delivery",
+      "horizon": 3,
+      "kind": "horizon_screen",
+      "ahead": 22
+    },
+    {
+      "label": "mcdonalds_h3",
+      "destination": "mcdonalds_delivery",
+      "horizon": 3,
+      "kind": "horizon_screen",
+      "ahead": 22
+    },
+    {
+      "label": "civic_h3",
+      "destination": "civic_plaza",
+      "horizon": 3,
+      "kind": "horizon_screen",
+      "ahead": 22
+    },
+    {
+      "label": "campus_h3",
+      "destination": "campus_delivery",
+      "horizon": 3,
+      "kind": "horizon_screen",
+      "ahead": 22
+    }
+  ],
+  "fixed": {
+    "algorithm": "velocity_rollout",
+    "obstacle_ahead_m": 22,
+    "obstacle_lateral_m": 0,
+    "arrival_tolerance_m": 2,
+    "segment_sec": 0.5,
+    "control_hz": 30,
+    "motion_config_json": "{}",
+    "local_planner_config_json": "{}"
+  },
+  "comparison": "H1 and H3 each receive one flight per existing destination. H2 reference is final_v2 with three repeats per destination. Screening only; not randomized, repeated H1/H3, or proof of an optimal horizon."
+}

@@ -1,0 +1,1139 @@
+{"t": 1791269250.8596187, "status": "OK", "horizon": 2, "plan_ms": 24.086, "candidate_count": 15, "valid_count": 15, "position": [-150.0, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.438, "goal_cost": 0.97333, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269251.125539, "status": "OK", "horizon": 2, "plan_ms": 26.753, "candidate_count": 15, "valid_count": 15, "position": [-147.867, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43791, "goal_cost": 0.97314, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269251.3921971, "status": "OK", "horizon": 2, "plan_ms": 24.789, "candidate_count": 15, "valid_count": 15, "position": [-145.733, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43783, "goal_cost": 0.97295, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269251.6588492, "status": "OK", "horizon": 2, "plan_ms": 23.811, "candidate_count": 15, "valid_count": 15, "position": [-143.6, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43774, "goal_cost": 0.97275, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269251.9256163, "status": "OK", "horizon": 2, "plan_ms": 19.855, "candidate_count": 15, "valid_count": 15, "position": [-141.467, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43765, "goal_cost": 0.97255, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269252.1921937, "status": "OK", "horizon": 2, "plan_ms": 23.88, "candidate_count": 15, "valid_count": 15, "position": [-139.333, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43756, "goal_cost": 0.97235, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269252.4589875, "status": "OK", "horizon": 2, "plan_ms": 29.193, "candidate_count": 15, "valid_count": 15, "position": [-137.2, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43747, "goal_cost": 0.97214, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269252.7255173, "status": "OK", "horizon": 2, "plan_ms": 22.82, "candidate_count": 15, "valid_count": 15, "position": [-135.067, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43737, "goal_cost": 0.97194, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269252.9921079, "status": "OK", "horizon": 2, "plan_ms": 19.66, "candidate_count": 15, "valid_count": 15, "position": [-132.933, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43728, "goal_cost": 0.97172, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269253.2589304, "status": "OK", "horizon": 2, "plan_ms": 25.403, "candidate_count": 15, "valid_count": 15, "position": [-130.8, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43718, "goal_cost": 0.97151, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269253.5255296, "status": "OK", "horizon": 2, "plan_ms": 29.287, "candidate_count": 15, "valid_count": 15, "position": [-128.667, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43708, "goal_cost": 0.97129, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269253.7924695, "status": "OK", "horizon": 2, "plan_ms": 24.334, "candidate_count": 15, "valid_count": 15, "position": [-126.533, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43698, "goal_cost": 0.97107, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269254.058817, "status": "OK", "horizon": 2, "plan_ms": 20.808, "candidate_count": 15, "valid_count": 15, "position": [-124.4, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43688, "goal_cost": 0.97085, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269254.325543, "status": "OK", "horizon": 2, "plan_ms": 24.222, "candidate_count": 15, "valid_count": 15, "position": [-122.267, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43678, "goal_cost": 0.97062, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269254.5922217, "status": "OK", "horizon": 2, "plan_ms": 27.055, "candidate_count": 15, "valid_count": 15, "position": [-120.133, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43667, "goal_cost": 0.97038, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269254.8596425, "status": "OK", "horizon": 2, "plan_ms": 30.06, "candidate_count": 15, "valid_count": 15, "position": [-118.0, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43657, "goal_cost": 0.97015, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269255.125577, "status": "OK", "horizon": 2, "plan_ms": 22.025, "candidate_count": 15, "valid_count": 15, "position": [-115.867, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43646, "goal_cost": 0.96991, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269255.3922017, "status": "OK", "horizon": 2, "plan_ms": 24.129, "candidate_count": 15, "valid_count": 15, "position": [-113.733, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43635, "goal_cost": 0.96967, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269255.6587744, "status": "OK", "horizon": 2, "plan_ms": 21.358, "candidate_count": 15, "valid_count": 15, "position": [-111.6, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43624, "goal_cost": 0.96942, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269255.925469, "status": "OK", "horizon": 2, "plan_ms": 20.668, "candidate_count": 15, "valid_count": 15, "position": [-109.467, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43613, "goal_cost": 0.96917, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269256.1921544, "status": "OK", "horizon": 2, "plan_ms": 27.327, "candidate_count": 15, "valid_count": 15, "position": [-107.333, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43601, "goal_cost": 0.96891, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269256.4588733, "status": "OK", "horizon": 2, "plan_ms": 25.599, "candidate_count": 15, "valid_count": 15, "position": [-105.2, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43589, "goal_cost": 0.96865, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269256.725442, "status": "OK", "horizon": 2, "plan_ms": 20.678, "candidate_count": 15, "valid_count": 15, "position": [-103.067, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43577, "goal_cost": 0.96839, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269256.9921367, "status": "OK", "horizon": 2, "plan_ms": 28.477, "candidate_count": 15, "valid_count": 15, "position": [-100.933, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43565, "goal_cost": 0.96812, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269257.2587824, "status": "OK", "horizon": 2, "plan_ms": 23.076, "candidate_count": 15, "valid_count": 15, "position": [-98.8, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43553, "goal_cost": 0.96785, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269257.525475, "status": "OK", "horizon": 2, "plan_ms": 26.169, "candidate_count": 15, "valid_count": 15, "position": [-96.667, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43541, "goal_cost": 0.96757, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269257.7922976, "status": "OK", "horizon": 2, "plan_ms": 21.3, "candidate_count": 15, "valid_count": 15, "position": [-94.533, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43528, "goal_cost": 0.96728, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269258.0588143, "status": "OK", "horizon": 2, "plan_ms": 24.191, "candidate_count": 15, "valid_count": 15, "position": [-92.4, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43515, "goal_cost": 0.967, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269258.326197, "status": "OK", "horizon": 2, "plan_ms": 30.392, "candidate_count": 15, "valid_count": 15, "position": [-90.267, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43502, "goal_cost": 0.9667, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269258.5923388, "status": "OK", "horizon": 2, "plan_ms": 27.962, "candidate_count": 15, "valid_count": 15, "position": [-88.133, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43488, "goal_cost": 0.96641, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 16.267, "valid_depth_fraction": 0.00927}
+{"t": 1791269258.8589182, "status": "OK", "horizon": 2, "plan_ms": 30.65, "candidate_count": 15, "valid_count": 15, "position": [-86.0, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43475, "goal_cost": 0.9661, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 15.957, "valid_depth_fraction": 0.00937}
+{"t": 1791269259.1257641, "status": "OK", "horizon": 2, "plan_ms": 35.34, "candidate_count": 15, "valid_count": 15, "position": [-83.867, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43461, "goal_cost": 0.96579, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 15.957, "valid_depth_fraction": 0.00937}
+{"t": 1791269259.3922384, "status": "OK", "horizon": 2, "plan_ms": 35.387, "candidate_count": 15, "valid_count": 15, "position": [-81.733, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43446, "goal_cost": 0.96548, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 15.956, "valid_depth_fraction": 0.00937}
+{"t": 1791269259.659574, "status": "OK", "horizon": 2, "plan_ms": 35.65, "candidate_count": 15, "valid_count": 15, "position": [-79.6, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43432, "goal_cost": 0.96516, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 15.957, "valid_depth_fraction": 0.00937}
+{"t": 1791269259.925512, "status": "OK", "horizon": 2, "plan_ms": 22.751, "candidate_count": 15, "valid_count": 15, "position": [-77.467, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43417, "goal_cost": 0.96483, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269260.1922483, "status": "OK", "horizon": 2, "plan_ms": 26.137, "candidate_count": 15, "valid_count": 15, "position": [-75.333, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43402, "goal_cost": 0.9645, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269260.4588284, "status": "OK", "horizon": 2, "plan_ms": 24.325, "candidate_count": 15, "valid_count": 15, "position": [-73.2, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43387, "goal_cost": 0.96416, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269260.7254946, "status": "OK", "horizon": 2, "plan_ms": 23.519, "candidate_count": 15, "valid_count": 15, "position": [-71.067, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43372, "goal_cost": 0.96381, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269260.992223, "status": "OK", "horizon": 2, "plan_ms": 41.833, "candidate_count": 15, "valid_count": 15, "position": [-68.933, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43356, "goal_cost": 0.96346, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 16.457, "valid_depth_fraction": 0.10495}
+{"t": 1791269261.2588193, "status": "OK", "horizon": 2, "plan_ms": 41.261, "candidate_count": 15, "valid_count": 15, "position": [-66.8, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43339, "goal_cost": 0.9631, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 14.248, "valid_depth_fraction": 0.12797}
+{"t": 1791269261.5258996, "status": "OK", "horizon": 2, "plan_ms": 31.577, "candidate_count": 15, "valid_count": 15, "position": [-64.667, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43323, "goal_cost": 0.96273, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 12.829, "valid_depth_fraction": 0.14318}
+{"t": 1791269261.7922158, "status": "OK", "horizon": 2, "plan_ms": 34.813, "candidate_count": 15, "valid_count": 15, "position": [-62.533, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43306, "goal_cost": 0.96236, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 10.783, "valid_depth_fraction": 0.15333}
+{"t": 1791269262.058763, "status": "OK", "horizon": 2, "plan_ms": 35.601, "candidate_count": 15, "valid_count": 15, "position": [-60.4, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43289, "goal_cost": 0.96198, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 8.936, "valid_depth_fraction": 0.15333}
+{"t": 1791269262.3256867, "status": "OK", "horizon": 2, "plan_ms": 43.53, "candidate_count": 15, "valid_count": 15, "position": [-58.267, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43271, "goal_cost": 0.96159, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.895, "valid_depth_fraction": 0.15333}
+{"t": 1791269262.592176, "status": "OK", "horizon": 2, "plan_ms": 31.922, "candidate_count": 15, "valid_count": 15, "position": [-56.133, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43254, "goal_cost": 0.96119, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.117, "valid_depth_fraction": 0.13849}
+{"t": 1791269262.8589704, "status": "OK", "horizon": 2, "plan_ms": 26.522, "candidate_count": 15, "valid_count": 15, "position": [-54.0, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43235, "goal_cost": 0.96078, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.086, "valid_depth_fraction": 0.11042}
+{"t": 1791269263.1254463, "status": "OK", "horizon": 2, "plan_ms": 32.488, "candidate_count": 15, "valid_count": 15, "position": [-51.867, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43217, "goal_cost": 0.96037, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.063, "valid_depth_fraction": 0.09052}
+{"t": 1791269263.3920949, "status": "OK", "horizon": 2, "plan_ms": 24.667, "candidate_count": 15, "valid_count": 15, "position": [-49.733, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43198, "goal_cost": 0.95995, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.052, "valid_depth_fraction": 0.055}
+{"t": 1791269263.6588867, "status": "OK", "horizon": 2, "plan_ms": 26.983, "candidate_count": 15, "valid_count": 15, "position": [-47.6, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43178, "goal_cost": 0.95951, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.02, "valid_depth_fraction": 0.02042}
+{"t": 1791269263.9255528, "status": "OK", "horizon": 2, "plan_ms": 30.681, "candidate_count": 15, "valid_count": 15, "position": [-45.467, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43158, "goal_cost": 0.95907, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 6.969, "valid_depth_fraction": 0.00177}
+{"t": 1791269264.1921408, "status": "OK", "horizon": 2, "plan_ms": 21.509, "candidate_count": 15, "valid_count": 15, "position": [-43.333, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43138, "goal_cost": 0.95862, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269264.4588017, "status": "OK", "horizon": 2, "plan_ms": 22.829, "candidate_count": 15, "valid_count": 15, "position": [-41.2, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43117, "goal_cost": 0.95816, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269264.7255683, "status": "OK", "horizon": 2, "plan_ms": 27.326, "candidate_count": 15, "valid_count": 15, "position": [-39.067, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43096, "goal_cost": 0.95769, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269264.992104, "status": "OK", "horizon": 2, "plan_ms": 32.54, "candidate_count": 15, "valid_count": 15, "position": [-36.933, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43074, "goal_cost": 0.9572, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 15.332, "valid_depth_fraction": 0.26167}
+{"t": 1791269265.2588663, "status": "OK", "horizon": 2, "plan_ms": 42.596, "candidate_count": 15, "valid_count": 15, "position": [-34.8, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43052, "goal_cost": 0.95671, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 13.221, "valid_depth_fraction": 0.33594}
+{"t": 1791269265.525516, "status": "OK", "horizon": 2, "plan_ms": 33.092, "candidate_count": 15, "valid_count": 15, "position": [-32.667, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43029, "goal_cost": 0.9562, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 11.9, "valid_depth_fraction": 0.35935}
+{"t": 1791269265.7921717, "status": "OK", "horizon": 2, "plan_ms": 29.439, "candidate_count": 15, "valid_count": 15, "position": [-30.533, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.43006, "goal_cost": 0.95569, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 10.056, "valid_depth_fraction": 0.36839}
+{"t": 1791269266.0587537, "status": "OK", "horizon": 2, "plan_ms": 29.739, "candidate_count": 15, "valid_count": 15, "position": [-28.4, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42982, "goal_cost": 0.95516, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 8.509, "valid_depth_fraction": 0.37281}
+{"t": 1791269266.3254852, "status": "OK", "horizon": 2, "plan_ms": 26.699, "candidate_count": 15, "valid_count": 15, "position": [-26.267, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42958, "goal_cost": 0.95461, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.73, "valid_depth_fraction": 0.35245}
+{"t": 1791269266.592196, "status": "OK", "horizon": 2, "plan_ms": 35.614, "candidate_count": 15, "valid_count": 15, "position": [-24.133, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42933, "goal_cost": 0.95406, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.328, "valid_depth_fraction": 0.31359}
+{"t": 1791269266.8588626, "status": "OK", "horizon": 2, "plan_ms": 29.317, "candidate_count": 15, "valid_count": 15, "position": [-22.0, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42907, "goal_cost": 0.95349, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.328, "valid_depth_fraction": 0.26021}
+{"t": 1791269267.1255507, "status": "OK", "horizon": 2, "plan_ms": 35.156, "candidate_count": 15, "valid_count": 15, "position": [-19.867, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42881, "goal_cost": 0.9529, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.328, "valid_depth_fraction": 0.22203}
+{"t": 1791269267.3921967, "status": "OK", "horizon": 2, "plan_ms": 28.137, "candidate_count": 15, "valid_count": 15, "position": [-17.733, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42854, "goal_cost": 0.95231, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.328, "valid_depth_fraction": 0.13474}
+{"t": 1791269267.6588304, "status": "OK", "horizon": 2, "plan_ms": 22.813, "candidate_count": 15, "valid_count": 15, "position": [-15.6, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42826, "goal_cost": 0.95169, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269267.9255052, "status": "OK", "horizon": 2, "plan_ms": 27.974, "candidate_count": 15, "valid_count": 15, "position": [-13.467, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42798, "goal_cost": 0.95106, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269268.1921237, "status": "OK", "horizon": 2, "plan_ms": 26.168, "candidate_count": 15, "valid_count": 15, "position": [-11.333, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42769, "goal_cost": 0.95041, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269268.4587598, "status": "OK", "horizon": 2, "plan_ms": 21.736, "candidate_count": 15, "valid_count": 15, "position": [-9.2, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42739, "goal_cost": 0.94975, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269268.7265608, "status": "OK", "horizon": 2, "plan_ms": 40.257, "candidate_count": 15, "valid_count": 15, "position": [-7.067, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42708, "goal_cost": 0.94907, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 15.642, "valid_depth_fraction": 0.56875}
+{"t": 1791269268.9921234, "status": "OK", "horizon": 2, "plan_ms": 42.98, "candidate_count": 15, "valid_count": 15, "position": [-4.933, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42676, "goal_cost": 0.94836, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 13.0, "valid_depth_fraction": 0.66875}
+{"t": 1791269269.2587779, "status": "OK", "horizon": 2, "plan_ms": 38.907, "candidate_count": 15, "valid_count": 15, "position": [-2.8, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42644, "goal_cost": 0.94764, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 10.599, "valid_depth_fraction": 0.69375}
+{"t": 1791269269.5255322, "status": "OK", "horizon": 2, "plan_ms": 44.565, "candidate_count": 15, "valid_count": 15, "position": [-0.667, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42611, "goal_cost": 0.9469, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 8.999, "valid_depth_fraction": 0.71281}
+{"t": 1791269269.7921286, "status": "OK", "horizon": 2, "plan_ms": 36.04, "candidate_count": 15, "valid_count": 15, "position": [1.467, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42576, "goal_cost": 0.94614, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 6.575, "valid_depth_fraction": 0.7375}
+{"t": 1791269270.0588348, "status": "OK", "horizon": 2, "plan_ms": 36.993, "candidate_count": 15, "valid_count": 15, "position": [3.6, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42541, "goal_cost": 0.94536, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 4.175, "valid_depth_fraction": 0.72542}
+{"t": 1791269270.325815, "status": "OK", "horizon": 2, "plan_ms": 33.369, "candidate_count": 15, "valid_count": 15, "position": [5.733, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46753, "goal_cost": 0.94455, "clearance_cost": 0.14162, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 2.575, "valid_depth_fraction": 0.73125}
+{"t": 1791269270.5922463, "status": "OK", "horizon": 2, "plan_ms": 46.574, "candidate_count": 15, "valid_count": 6, "position": [7.867, 0.0, 22.0], "yaw_deg": 0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-40.0, -20.0], "total_cost": 0.57592, "goal_cost": 0.9653, "clearance_cost": 0.0, "turn_cost": 0.75, "unknown_cost": 0.29032, "min_clearance_m": 3.18, "valid_depth_fraction": 1.0}
+{"t": 1791269270.8587358, "status": "OK", "horizon": 2, "plan_ms": 34.883, "candidate_count": 15, "valid_count": 8, "position": [9.501, -1.371, 22.0], "yaw_deg": -40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-20.0, 0.0], "total_cost": 0.47548, "goal_cost": 0.97328, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.286, "valid_depth_fraction": 0.81563}
+{"t": 1791269271.1254916, "status": "OK", "horizon": 2, "plan_ms": 22.636, "candidate_count": 15, "valid_count": 15, "position": [10.568, -3.219, 22.0], "yaw_deg": -60.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.46845, "goal_cost": 0.95767, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.898, "valid_depth_fraction": 0.62813}
+{"t": 1791269271.392291, "status": "OK", "horizon": 2, "plan_ms": 36.597, "candidate_count": 15, "valid_count": 6, "position": [12.202, -4.59, 22.0], "yaw_deg": -40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 20.0], "total_cost": 0.46589, "goal_cost": 0.95197, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.445, "valid_depth_fraction": 0.82531}
+{"t": 1791269271.658805, "status": "OK", "horizon": 2, "plan_ms": 40.982, "candidate_count": 15, "valid_count": 7, "position": [13.836, -5.961, 22.0], "yaw_deg": -40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.46322, "goal_cost": 0.94604, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.171, "valid_depth_fraction": 0.95937}
+{"t": 1791269271.9254704, "status": "OK", "horizon": 2, "plan_ms": 39.679, "candidate_count": 15, "valid_count": 4, "position": [15.841, -6.691, 22.0], "yaw_deg": -20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 20.0], "total_cost": 0.46181, "goal_cost": 0.94291, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.042, "valid_depth_fraction": 0.81599}
+{"t": 1791269272.1921618, "status": "OK", "horizon": 2, "plan_ms": 43.141, "candidate_count": 15, "valid_count": 8, "position": [17.845, -7.421, 22.0], "yaw_deg": -20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.46035, "goal_cost": 0.93966, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.188, "valid_depth_fraction": 0.93125}
+{"t": 1791269272.4588313, "status": "OK", "horizon": 2, "plan_ms": 38.568, "candidate_count": 15, "valid_count": 7, "position": [19.979, -7.421, 22.0], "yaw_deg": -0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 40.0], "total_cost": 0.55127, "goal_cost": 0.94487, "clearance_cost": 0.17028, "turn_cost": 0.5, "unknown_cost": 0.0, "min_clearance_m": 2.489, "valid_depth_fraction": 0.68437}
+{"t": 1791269272.7254605, "status": "OK", "horizon": 2, "plan_ms": 57.256, "candidate_count": 15, "valid_count": 6, "position": [22.112, -7.421, 22.0], "yaw_deg": -0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [40.0, 0.0], "total_cost": 0.50279, "goal_cost": 0.95065, "clearance_cost": 0.0, "turn_cost": 0.5, "unknown_cost": 0.0, "min_clearance_m": 4.143, "valid_depth_fraction": 0.87833}
+{"t": 1791269272.9926155, "status": "NO_PATH", "horizon": 2, "plan_ms": 52.382, "candidate_count": 15, "valid_count": 0, "position": [23.746, -6.049, 22.0], "yaw_deg": 40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 0.75375}
+{"t": 1791269273.0489786, "status": "RECOVERY_YAW", "attempt": 1, "direction": -1, "yaw_deg": 20.0, "position": [23.746, -6.049, 22.0]}
+{"t": 1791269273.0568595, "position": [23.74626689765447, -6.04937114092318, 22.0], "status": "NO_SENSOR", "age_s": null}
+{"t": 1791269273.3259604, "status": "OK", "horizon": 2, "plan_ms": 31.507, "candidate_count": 15, "valid_count": 8, "position": [23.746, -6.049, 22.0], "yaw_deg": 20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.46518, "goal_cost": 0.9504, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.695, "valid_depth_fraction": 0.85625}
+{"t": 1791269273.5920966, "status": "OK", "horizon": 2, "plan_ms": 23.529, "candidate_count": 15, "valid_count": 15, "position": [25.38, -4.678, 22.0], "yaw_deg": 40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42757, "goal_cost": 0.95016, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 4.843, "valid_depth_fraction": 0.74375}
+{"t": 1791269273.8587344, "status": "OK", "horizon": 2, "plan_ms": 30.196, "candidate_count": 15, "valid_count": 10, "position": [27.015, -3.307, 22.0], "yaw_deg": 40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.42747, "goal_cost": 0.94994, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.649, "valid_depth_fraction": 0.875}
+{"t": 1791269274.1254485, "status": "OK", "horizon": 2, "plan_ms": 24.515, "candidate_count": 15, "valid_count": 9, "position": [28.649, -1.936, 22.0], "yaw_deg": 40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.4482, "goal_cost": 0.94975, "clearance_cost": 0.06939, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 2.792, "valid_depth_fraction": 0.91563}
+{"t": 1791269274.3921103, "status": "OK", "horizon": 2, "plan_ms": 33.484, "candidate_count": 15, "valid_count": 7, "position": [30.283, -0.564, 22.0], "yaw_deg": 40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-20.0, 0.0], "total_cost": 0.45932, "goal_cost": 0.93737, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.87, "valid_depth_fraction": 0.92849}
+{"t": 1791269274.6592302, "status": "OK", "horizon": 2, "plan_ms": 34.651, "candidate_count": 15, "valid_count": 8, "position": [32.288, 0.165, 22.0], "yaw_deg": 20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.44233, "goal_cost": 0.93646, "clearance_cost": 0.06975, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 2.791, "valid_depth_fraction": 0.94414}
+{"t": 1791269274.9259808, "status": "OK", "horizon": 2, "plan_ms": 29.205, "candidate_count": 15, "valid_count": 6, "position": [34.293, 0.895, 22.0], "yaw_deg": 20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.45251, "goal_cost": 0.93553, "clearance_cost": 0.10506, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 2.685, "valid_depth_fraction": 0.94688}
+{"t": 1791269275.1921887, "status": "OK", "horizon": 2, "plan_ms": 33.72, "candidate_count": 15, "valid_count": 1, "position": [36.297, 1.625, 22.0], "yaw_deg": 20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 20.0], "total_cost": 0.54051, "goal_cost": 0.94117, "clearance_cost": 0.26496, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 2.205, "valid_depth_fraction": 0.93779}
+{"t": 1791269275.4586875, "status": "OK", "horizon": 2, "plan_ms": 33.815, "candidate_count": 15, "valid_count": 3, "position": [38.302, 2.354, 22.0], "yaw_deg": 20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 40.0], "total_cost": 0.62365, "goal_cost": 0.95041, "clearance_cost": 0.40322, "turn_cost": 0.5, "unknown_cost": 0.0, "min_clearance_m": 1.79, "valid_depth_fraction": 1.0}
+{"t": 1791269275.7254722, "status": "NO_PATH", "horizon": 2, "plan_ms": 37.617, "candidate_count": 15, "valid_count": 0, "position": [40.307, 3.084, 22.0], "yaw_deg": 20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 1.0}
+{"t": 1791269275.7655845, "status": "RECOVERY_YAW", "attempt": 1, "direction": -1, "yaw_deg": -0.0, "position": [40.307, 3.084, 22.0]}
+{"t": 1791269275.768854, "position": [40.30657069998219, 3.0839584209157094, 22.0], "status": "NO_SENSOR", "age_s": null}
+{"t": 1791269276.0256474, "status": "NO_PATH", "horizon": 2, "plan_ms": 38.33, "candidate_count": 15, "valid_count": 0, "position": [40.307, 3.084, 22.0], "yaw_deg": -0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 1.0}
+{"t": 1791269276.2921221, "status": "NO_PATH", "horizon": 2, "plan_ms": 26.517, "candidate_count": 15, "valid_count": 0, "position": [40.307, 3.084, 22.0], "yaw_deg": -0.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 1.0}
+{"t": 1791269276.320654, "status": "RECOVERY_YAW", "attempt": 2, "direction": -1, "yaw_deg": -20.0, "position": [40.307, 3.084, 22.0]}
+{"t": 1791269276.325322, "position": [40.30657069998219, 3.0839584209157094, 22.0], "status": "NO_SENSOR", "age_s": null}
+{"t": 1791269276.5924845, "status": "NO_PATH", "horizon": 2, "plan_ms": 28.017, "candidate_count": 15, "valid_count": 0, "position": [40.307, 3.084, 22.0], "yaw_deg": -20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 1.0}
+{"t": 1791269276.8254776, "status": "RECOVERY_YAW", "attempt": 3, "direction": -1, "yaw_deg": -40.0, "position": [40.307, 3.084, 22.0]}
+{"t": 1791269276.8586712, "status": "OK", "horizon": 2, "plan_ms": 33.151, "candidate_count": 15, "valid_count": 4, "position": [40.307, 3.084, 22.0], "yaw_deg": -40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-40.0, 0.0], "total_cost": 0.51956, "goal_cost": 0.98791, "clearance_cost": 0.0, "turn_cost": 0.5, "unknown_cost": 0.0, "min_clearance_m": 3.54, "valid_depth_fraction": 0.9125}
+{"t": 1791269277.1256387, "status": "OK", "horizon": 2, "plan_ms": 48.352, "candidate_count": 15, "valid_count": 2, "position": [40.677, 0.983, 22.0], "yaw_deg": -80.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 20.0], "total_cost": 0.52547, "goal_cost": 0.97708, "clearance_cost": 0.16096, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 2.517, "valid_depth_fraction": 0.85625}
+{"t": 1791269277.3922112, "status": "OK", "horizon": 2, "plan_ms": 34.441, "candidate_count": 15, "valid_count": 3, "position": [41.047, -1.118, 22.0], "yaw_deg": -80.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.57032, "goal_cost": 0.99064, "clearance_cost": 0.41511, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 1.755, "valid_depth_fraction": 0.78438}
+{"t": 1791269277.658697, "status": "OK", "horizon": 2, "plan_ms": 30.733, "candidate_count": 15, "valid_count": 5, "position": [41.418, -3.219, 22.0], "yaw_deg": -80.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.57501, "goal_cost": 0.96726, "clearance_cost": 0.3408, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 1.978, "valid_depth_fraction": 0.76875}
+{"t": 1791269277.9255133, "status": "OK", "horizon": 2, "plan_ms": 33.078, "candidate_count": 15, "valid_count": 12, "position": [42.485, -5.066, 22.0], "yaw_deg": -60.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.46352, "goal_cost": 0.94672, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 4.056, "valid_depth_fraction": 0.675}
+{"t": 1791269278.1921792, "status": "OK", "horizon": 2, "plan_ms": 42.127, "candidate_count": 15, "valid_count": 8, "position": [44.119, -6.438, 22.0], "yaw_deg": -40.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.45659, "goal_cost": 0.93131, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 4.832, "valid_depth_fraction": 0.93125}
+{"t": 1791269278.4586651, "status": "OK", "horizon": 2, "plan_ms": 36.979, "candidate_count": 15, "valid_count": 5, "position": [46.123, -7.167, 22.0], "yaw_deg": -20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.41864, "goal_cost": 0.9303, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.508, "valid_depth_fraction": 0.76875}
+{"t": 1791269278.7255323, "status": "OK", "horizon": 2, "plan_ms": 35.751, "candidate_count": 15, "valid_count": 9, "position": [48.128, -7.897, 22.0], "yaw_deg": -20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.41818, "goal_cost": 0.92928, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.394, "valid_depth_fraction": 0.83172}
+{"t": 1791269278.9921324, "status": "OK", "horizon": 2, "plan_ms": 27.742, "candidate_count": 15, "valid_count": 3, "position": [50.133, -8.627, 22.0], "yaw_deg": -20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, -20.0], "total_cost": 0.49961, "goal_cost": 0.93665, "clearance_cost": 0.1354, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 2.594, "valid_depth_fraction": 0.86875}
+{"t": 1791269279.2597811, "status": "OK", "horizon": 2, "plan_ms": 32.564, "candidate_count": 15, "valid_count": 3, "position": [52.138, -9.356, 22.0], "yaw_deg": -20.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-40.0, 0.0], "total_cost": 0.57883, "goal_cost": 0.96904, "clearance_cost": 0.22587, "turn_cost": 0.5, "unknown_cost": 0.0, "min_clearance_m": 2.322, "valid_depth_fraction": 0.79063}
+{"t": 1791269279.525636, "status": "NO_PATH", "horizon": 2, "plan_ms": 22.365, "candidate_count": 15, "valid_count": 0, "position": [53.204, -11.204, 22.0], "yaw_deg": -60.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 0.74062}
+{"t": 1791269279.5497353, "status": "RECOVERY_YAW", "attempt": 1, "direction": -1, "yaw_deg": -80.0, "position": [53.204, -11.204, 22.0]}
+{"t": 1791269279.5586565, "position": [53.20419100318722, -11.203703674244952, 22.0], "status": "NO_SENSOR", "age_s": null}
+{"t": 1791269279.8254666, "status": "NO_PATH", "horizon": 2, "plan_ms": 22.379, "candidate_count": 15, "valid_count": 0, "position": [53.204, -11.204, 22.0], "yaw_deg": -80.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 0.67188}
+{"t": 1791269280.0586762, "status": "RECOVERY_YAW", "attempt": 2, "direction": -1, "yaw_deg": -100.0, "position": [53.204, -11.204, 22.0]}
+{"t": 1791269280.0924425, "position": [53.20419100318722, -11.203703674244952, 22.0], "status": "NO_SENSOR", "age_s": null}
+{"t": 1791269280.358652, "status": "NO_PATH", "horizon": 2, "plan_ms": 16.562, "candidate_count": 15, "valid_count": 0, "position": [53.204, -11.204, 22.0], "yaw_deg": -100.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 0.78125}
+{"t": 1791269280.558678, "status": "RECOVERY_YAW", "attempt": 3, "direction": -1, "yaw_deg": -120.0, "position": [53.204, -11.204, 22.0]}
+{"t": 1791269280.5920885, "position": [53.20419100318722, -11.203703674244952, 22.0], "status": "NO_SENSOR", "age_s": null}
+{"t": 1791269280.8586457, "status": "NO_PATH", "horizon": 2, "plan_ms": 16.498, "candidate_count": 15, "valid_count": 0, "position": [53.204, -11.204, 22.0], "yaw_deg": -120.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 0.9875}
+{"t": 1791269281.058684, "status": "RECOVERY_YAW", "attempt": 4, "direction": -1, "yaw_deg": -140.0, "position": [53.204, -11.204, 22.0]}
+{"t": 1791269281.0920997, "position": [53.20419100318722, -11.203703674244952, 22.0], "status": "NO_SENSOR", "age_s": null}
+{"t": 1791269281.3586853, "status": "OK", "horizon": 2, "plan_ms": 17.685, "candidate_count": 15, "valid_count": 1, "position": [53.204, -11.204, 22.0], "yaw_deg": -140.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-40.0, -20.0], "total_cost": 0.72936, "goal_cost": 1.07773, "clearance_cost": 0.34284, "turn_cost": 0.75, "unknown_cost": 0.29032, "min_clearance_m": 1.971, "valid_depth_fraction": 0.9875}
+{"t": 1791269281.625414, "status": "OK", "horizon": 2, "plan_ms": 19.731, "candidate_count": 15, "valid_count": 9, "position": [51.071, -11.204, 22.0], "yaw_deg": 180.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-40.0, 0.0], "total_cost": 0.55158, "goal_cost": 1.05696, "clearance_cost": 0.00316, "turn_cost": 0.5, "unknown_cost": 0.0, "min_clearance_m": 2.991, "valid_depth_fraction": 0.75938}
+{"t": 1791269281.892092, "status": "OK", "horizon": 2, "plan_ms": 18.985, "candidate_count": 15, "valid_count": 2, "position": [49.437, -9.832, 22.0], "yaw_deg": 140.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 20.0], "total_cost": 0.59618, "goal_cost": 1.06438, "clearance_cost": 0.2657, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 2.203, "valid_depth_fraction": 0.81563}
+{"t": 1791269282.1586266, "status": "NO_PATH", "horizon": 2, "plan_ms": 19.122, "candidate_count": 15, "valid_count": 0, "position": [47.802, -8.461, 22.0], "yaw_deg": 140.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 0.82531}
+{"t": 1791269282.1792564, "status": "RECOVERY_YAW", "attempt": 1, "direction": -1, "yaw_deg": 120.0, "position": [47.802, -8.461, 22.0]}
+{"t": 1791269282.1919808, "position": [47.80240147839558, -8.461142689323104, 22.0], "status": "NO_SENSOR", "age_s": null}
+{"t": 1791269282.4586585, "status": "OK", "horizon": 2, "plan_ms": 19.567, "candidate_count": 15, "valid_count": 5, "position": [47.802, -8.461, 22.0], "yaw_deg": 120.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [40.0, 0.0], "total_cost": 0.57532, "goal_cost": 1.07135, "clearance_cost": 0.06071, "turn_cost": 0.5, "unknown_cost": 0.0, "min_clearance_m": 2.818, "valid_depth_fraction": 0.8625}
+{"t": 1791269282.7253923, "status": "OK", "horizon": 2, "plan_ms": 19.474, "candidate_count": 15, "valid_count": 5, "position": [45.798, -7.731, 22.0], "yaw_deg": 160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-40.0, 0.0], "total_cost": 0.54101, "goal_cost": 1.03557, "clearance_cost": 0.0, "turn_cost": 0.5, "unknown_cost": 0.0, "min_clearance_m": 3.479, "valid_depth_fraction": 0.82531}
+{"t": 1791269282.99212, "status": "OK", "horizon": 2, "plan_ms": 20.503, "candidate_count": 15, "valid_count": 10, "position": [44.731, -5.884, 22.0], "yaw_deg": 120.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.59416, "goal_cost": 1.05659, "clearance_cost": 0.27064, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 2.188, "valid_depth_fraction": 0.69391}
+{"t": 1791269283.2586231, "status": "OK", "horizon": 2, "plan_ms": 20.629, "candidate_count": 15, "valid_count": 12, "position": [43.097, -4.513, 22.0], "yaw_deg": 140.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47538, "goal_cost": 1.0564, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 4.592, "valid_depth_fraction": 0.77203}
+{"t": 1791269283.525414, "status": "OK", "horizon": 2, "plan_ms": 20.436, "candidate_count": 15, "valid_count": 9, "position": [41.463, -3.141, 22.0], "yaw_deg": 140.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47528, "goal_cost": 1.05618, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.792, "valid_depth_fraction": 0.82833}
+{"t": 1791269283.792108, "status": "OK", "horizon": 2, "plan_ms": 19.902, "candidate_count": 15, "valid_count": 8, "position": [39.828, -1.77, 22.0], "yaw_deg": 140.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 20.0], "total_cost": 0.51539, "goal_cost": 1.06198, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.773, "valid_depth_fraction": 0.85313}
+{"t": 1791269284.0587666, "status": "OK", "horizon": 2, "plan_ms": 19.052, "candidate_count": 15, "valid_count": 7, "position": [38.194, -0.399, 22.0], "yaw_deg": 140.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.51785, "goal_cost": 1.06744, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.535, "valid_depth_fraction": 0.8625}
+{"t": 1791269284.3254013, "status": "OK", "horizon": 2, "plan_ms": 19.979, "candidate_count": 15, "valid_count": 8, "position": [36.189, 0.331, 22.0], "yaw_deg": 160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.48099, "goal_cost": 1.06639, "clearance_cost": 0.0037, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 2.989, "valid_depth_fraction": 0.81276}
+{"t": 1791269284.5921643, "status": "OK", "horizon": 2, "plan_ms": 19.995, "candidate_count": 15, "valid_count": 3, "position": [34.185, 1.06, 22.0], "yaw_deg": 160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.51382, "goal_cost": 1.06537, "clearance_cost": 0.11469, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 2.656, "valid_depth_fraction": 0.86589}
+{"t": 1791269284.8587198, "status": "OK", "horizon": 2, "plan_ms": 20.21, "candidate_count": 15, "valid_count": 7, "position": [32.18, 1.79, 22.0], "yaw_deg": 160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-20.0, 0.0], "total_cost": 0.51159, "goal_cost": 1.05354, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.343, "valid_depth_fraction": 0.84406}
+{"t": 1791269285.1254392, "status": "NO_PATH", "horizon": 2, "plan_ms": 18.391, "candidate_count": 15, "valid_count": 0, "position": [30.546, 3.161, 22.0], "yaw_deg": 140.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 0.68797}
+{"t": 1791269285.1453083, "status": "RECOVERY_YAW", "attempt": 1, "direction": -1, "yaw_deg": 120.0, "position": [30.546, 3.161, 22.0]}
+{"t": 1791269285.1586742, "status": "NO_PATH", "horizon": 2, "plan_ms": 18.391, "candidate_count": 15, "valid_count": 0, "position": [30.546, 3.161, 22.0], "yaw_deg": 120.0, "goal_world": [150.0, 0.0], "selected_steering_deg": null, "total_cost": null, "goal_cost": null, "clearance_cost": null, "turn_cost": null, "unknown_cost": null, "min_clearance_m": null, "valid_depth_fraction": 0.5724}
+{"t": 1791269285.4254339, "status": "OK", "horizon": 2, "plan_ms": 18.081, "candidate_count": 15, "valid_count": 2, "position": [30.546, 3.161, 22.0], "yaw_deg": 120.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [40.0, 0.0], "total_cost": 0.653, "goal_cost": 1.06371, "clearance_cost": 0.33111, "turn_cost": 0.5, "unknown_cost": 0.0, "min_clearance_m": 2.007, "valid_depth_fraction": 0.70625}
+{"t": 1791269285.692081, "status": "OK", "horizon": 2, "plan_ms": 17.5, "candidate_count": 15, "valid_count": 1, "position": [28.541, 3.891, 22.0], "yaw_deg": 160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [-20.0, 0.0], "total_cost": 0.622, "goal_cost": 1.05255, "clearance_cost": 0.36952, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 1.891, "valid_depth_fraction": 0.71}
+{"t": 1791269285.9586632, "status": "OK", "horizon": 2, "plan_ms": 17.844, "candidate_count": 15, "valid_count": 7, "position": [26.907, 5.262, 22.0], "yaw_deg": 140.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.51544, "goal_cost": 1.06209, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.871, "valid_depth_fraction": 0.5625}
+{"t": 1791269286.2254426, "status": "OK", "horizon": 2, "plan_ms": 18.142, "candidate_count": 15, "valid_count": 3, "position": [24.902, 5.992, 22.0], "yaw_deg": 160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.53984, "goal_cost": 1.06117, "clearance_cost": 0.20773, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 2.377, "valid_depth_fraction": 0.55625}
+{"t": 1791269286.4921021, "status": "OK", "horizon": 2, "plan_ms": 16.442, "candidate_count": 15, "valid_count": 4, "position": [22.898, 6.722, 22.0], "yaw_deg": 160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 20.0], "total_cost": 0.51783, "goal_cost": 1.06147, "clearance_cost": 0.0089, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 2.973, "valid_depth_fraction": 0.38484}
+{"t": 1791269286.7586553, "status": "OK", "horizon": 2, "plan_ms": 16.096, "candidate_count": 15, "valid_count": 8, "position": [20.893, 7.451, 22.0], "yaw_deg": 160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.51529, "goal_cost": 1.06176, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 3.293, "valid_depth_fraction": 0.29688}
+{"t": 1791269287.0254393, "status": "OK", "horizon": 2, "plan_ms": 14.726, "candidate_count": 15, "valid_count": 15, "position": [18.76, 7.451, 22.0], "yaw_deg": 180.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47735, "goal_cost": 1.06077, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269287.2920802, "status": "OK", "horizon": 2, "plan_ms": 18.551, "candidate_count": 15, "valid_count": 15, "position": [16.626, 7.451, 22.0], "yaw_deg": 180.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47691, "goal_cost": 1.0598, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 13.782, "valid_depth_fraction": 0.19953}
+{"t": 1791269287.5586622, "status": "OK", "horizon": 2, "plan_ms": 18.8, "candidate_count": 15, "valid_count": 15, "position": [14.493, 7.451, 22.0], "yaw_deg": 180.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47649, "goal_cost": 1.05886, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 11.429, "valid_depth_fraction": 0.2237}
+{"t": 1791269287.8254373, "status": "OK", "horizon": 2, "plan_ms": 19.365, "candidate_count": 15, "valid_count": 15, "position": [12.36, 7.451, 22.0], "yaw_deg": 180.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47608, "goal_cost": 1.05796, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 9.862, "valid_depth_fraction": 0.24198}
+{"t": 1791269288.092072, "status": "OK", "horizon": 2, "plan_ms": 18.726, "candidate_count": 15, "valid_count": 15, "position": [10.226, 7.451, 22.0], "yaw_deg": 180.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47568, "goal_cost": 1.05708, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.547, "valid_depth_fraction": 0.28208}
+{"t": 1791269288.358745, "status": "OK", "horizon": 2, "plan_ms": 18.859, "candidate_count": 15, "valid_count": 15, "position": [8.093, 7.451, 22.0], "yaw_deg": 180.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.4753, "goal_cost": 1.05622, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 5.29, "valid_depth_fraction": 0.33187}
+{"t": 1791269288.6254232, "status": "OK", "horizon": 2, "plan_ms": 18.926, "candidate_count": 15, "valid_count": 15, "position": [5.96, 7.451, 22.0], "yaw_deg": 180.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47493, "goal_cost": 1.0554, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.958, "valid_depth_fraction": 0.36096}
+{"t": 1791269288.8920908, "status": "OK", "horizon": 2, "plan_ms": 17.28, "candidate_count": 15, "valid_count": 8, "position": [3.826, 7.451, 22.0], "yaw_deg": 180.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [20.0, 0.0], "total_cost": 0.51025, "goal_cost": 1.05056, "clearance_cost": 0.0, "turn_cost": 0.25, "unknown_cost": 0.0, "min_clearance_m": 5.276, "valid_depth_fraction": 0.34794}
+{"t": 1791269289.1586807, "status": "OK", "horizon": 2, "plan_ms": 18.82, "candidate_count": 15, "valid_count": 11, "position": [1.822, 6.722, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.4725, "goal_cost": 1.05, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 4.322, "valid_depth_fraction": 0.3101}
+{"t": 1791269289.4254296, "status": "OK", "horizon": 2, "plan_ms": 18.603, "candidate_count": 15, "valid_count": 11, "position": [-0.183, 5.992, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47225, "goal_cost": 1.04944, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 5.029, "valid_depth_fraction": 0.26135}
+{"t": 1791269289.692096, "status": "OK", "horizon": 2, "plan_ms": 17.03, "candidate_count": 15, "valid_count": 13, "position": [-2.188, 5.262, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47201, "goal_cost": 1.0489, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 6.089, "valid_depth_fraction": 0.17023}
+{"t": 1791269289.958764, "status": "OK", "horizon": 2, "plan_ms": 16.75, "candidate_count": 15, "valid_count": 15, "position": [-4.192, 4.533, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47176, "goal_cost": 1.04837, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 8.136, "valid_depth_fraction": 0.1024}
+{"t": 1791269290.2254212, "status": "OK", "horizon": 2, "plan_ms": 17.691, "candidate_count": 15, "valid_count": 15, "position": [-6.197, 3.803, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47153, "goal_cost": 1.04784, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.807, "valid_depth_fraction": 0.09987}
+{"t": 1791269290.4921155, "status": "OK", "horizon": 2, "plan_ms": 18.089, "candidate_count": 15, "valid_count": 15, "position": [-8.202, 3.073, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.4713, "goal_cost": 1.04732, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 7.337, "valid_depth_fraction": 0.0524}
+{"t": 1791269290.7586777, "status": "OK", "horizon": 2, "plan_ms": 18.641, "candidate_count": 15, "valid_count": 15, "position": [-10.206, 2.344, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47107, "goal_cost": 1.04682, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 14.386, "valid_depth_fraction": 0.04036}
+{"t": 1791269291.0255606, "status": "OK", "horizon": 2, "plan_ms": 78.307, "candidate_count": 15, "valid_count": 15, "position": [-12.211, 1.614, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47084, "goal_cost": 1.04632, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 13.284, "valid_depth_fraction": 0.03714}
+{"t": 1791269291.2922, "status": "OK", "horizon": 2, "plan_ms": 21.426, "candidate_count": 15, "valid_count": 15, "position": [-13.965, 0.976, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47065, "goal_cost": 1.04589, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 11.838, "valid_depth_fraction": 0.05732}
+{"t": 1791269291.55877, "status": "OK", "horizon": 2, "plan_ms": 21.499, "candidate_count": 15, "valid_count": 15, "position": [-15.97, 0.246, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47043, "goal_cost": 1.0454, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 10.894, "valid_depth_fraction": 0.08234}
+{"t": 1791269291.8254344, "status": "OK", "horizon": 2, "plan_ms": 19.679, "candidate_count": 15, "valid_count": 15, "position": [-17.975, -0.484, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47022, "goal_cost": 1.04493, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 10.682, "valid_depth_fraction": 0.08737}
+{"t": 1791269292.0920901, "status": "OK", "horizon": 2, "plan_ms": 18.228, "candidate_count": 15, "valid_count": 15, "position": [-19.979, -1.213, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.47001, "goal_cost": 1.04446, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 8.381, "valid_depth_fraction": 0.08578}
+{"t": 1791269292.358773, "status": "OK", "horizon": 2, "plan_ms": 18.181, "candidate_count": 15, "valid_count": 15, "position": [-21.984, -1.943, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.4698, "goal_cost": 1.044, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 6.81, "valid_depth_fraction": 0.08443}
+{"t": 1791269292.6254532, "status": "OK", "horizon": 2, "plan_ms": 18.921, "candidate_count": 15, "valid_count": 15, "position": [-23.989, -2.673, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.4696, "goal_cost": 1.04355, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 4.514, "valid_depth_fraction": 0.09151}
+{"t": 1791269292.8921056, "status": "OK", "horizon": 2, "plan_ms": 17.967, "candidate_count": 15, "valid_count": 15, "position": [-25.993, -3.402, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.4694, "goal_cost": 1.0431, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.941, "valid_depth_fraction": 0.09068}
+{"t": 1791269293.1587262, "status": "OK", "horizon": 2, "plan_ms": 17.969, "candidate_count": 15, "valid_count": 15, "position": [-27.998, -4.132, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.4692, "goal_cost": 1.04267, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.822, "valid_depth_fraction": 0.08359}
+{"t": 1791269293.4254081, "status": "OK", "horizon": 2, "plan_ms": 17.728, "candidate_count": 15, "valid_count": 15, "position": [-30.003, -4.861, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46901, "goal_cost": 1.04224, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.724, "valid_depth_fraction": 0.06878}
+{"t": 1791269293.6921155, "status": "OK", "horizon": 2, "plan_ms": 18.449, "candidate_count": 15, "valid_count": 15, "position": [-32.007, -5.591, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46882, "goal_cost": 1.04182, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.655, "valid_depth_fraction": 0.05063}
+{"t": 1791269293.9587672, "status": "OK", "horizon": 2, "plan_ms": 18.07, "candidate_count": 15, "valid_count": 15, "position": [-34.012, -6.321, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46863, "goal_cost": 1.0414, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 3.595, "valid_depth_fraction": 0.03385}
+{"t": 1791269294.2254286, "status": "OK", "horizon": 2, "plan_ms": 18.271, "candidate_count": 15, "valid_count": 15, "position": [-36.017, -7.05, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46845, "goal_cost": 1.041, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 4.388, "valid_depth_fraction": 0.01021}
+{"t": 1791269294.492087, "status": "OK", "horizon": 2, "plan_ms": 17.106, "candidate_count": 15, "valid_count": 15, "position": [-38.021, -7.78, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46827, "goal_cost": 1.04059, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 15.111, "valid_depth_fraction": 0.00487}
+{"t": 1791269294.7586193, "status": "OK", "horizon": 2, "plan_ms": 17.304, "candidate_count": 15, "valid_count": 15, "position": [-40.026, -8.51, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46809, "goal_cost": 1.0402, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 15.095, "valid_depth_fraction": 0.00456}
+{"t": 1791269295.0254185, "status": "OK", "horizon": 2, "plan_ms": 15.961, "candidate_count": 15, "valid_count": 15, "position": [-42.031, -9.239, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46792, "goal_cost": 1.03981, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 15.092, "valid_depth_fraction": 0.00193}
+{"t": 1791269295.292138, "status": "OK", "horizon": 2, "plan_ms": 14.625, "candidate_count": 15, "valid_count": 15, "position": [-44.035, -9.969, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46775, "goal_cost": 1.03943, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269295.558627, "status": "OK", "horizon": 2, "plan_ms": 14.87, "candidate_count": 15, "valid_count": 15, "position": [-46.04, -10.699, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46758, "goal_cost": 1.03906, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269295.82545, "status": "OK", "horizon": 2, "plan_ms": 15.001, "candidate_count": 15, "valid_count": 15, "position": [-48.045, -11.428, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46741, "goal_cost": 1.03869, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269296.0920565, "status": "OK", "horizon": 2, "plan_ms": 14.699, "candidate_count": 15, "valid_count": 15, "position": [-50.049, -12.158, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46725, "goal_cost": 1.03833, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269296.3587465, "status": "OK", "horizon": 2, "plan_ms": 14.663, "candidate_count": 15, "valid_count": 15, "position": [-52.054, -12.887, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46709, "goal_cost": 1.03797, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269296.625422, "status": "OK", "horizon": 2, "plan_ms": 14.692, "candidate_count": 15, "valid_count": 15, "position": [-54.059, -13.617, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46693, "goal_cost": 1.03762, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269296.8921144, "status": "OK", "horizon": 2, "plan_ms": 14.728, "candidate_count": 15, "valid_count": 15, "position": [-56.063, -14.347, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46678, "goal_cost": 1.03728, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269297.1587327, "status": "OK", "horizon": 2, "plan_ms": 14.498, "candidate_count": 15, "valid_count": 15, "position": [-58.068, -15.076, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46662, "goal_cost": 1.03694, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269297.4254243, "status": "OK", "horizon": 2, "plan_ms": 14.596, "candidate_count": 15, "valid_count": 15, "position": [-60.073, -15.806, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46647, "goal_cost": 1.03661, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269297.6920807, "status": "OK", "horizon": 2, "plan_ms": 15.916, "candidate_count": 15, "valid_count": 15, "position": [-62.078, -16.536, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46633, "goal_cost": 1.03628, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269297.958823, "status": "OK", "horizon": 2, "plan_ms": 18.235, "candidate_count": 15, "valid_count": 15, "position": [-64.082, -17.265, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46618, "goal_cost": 1.03596, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269298.2254932, "status": "OK", "horizon": 2, "plan_ms": 18.49, "candidate_count": 15, "valid_count": 15, "position": [-66.087, -17.995, 22.0], "yaw_deg": -160.0, "goal_world": [150.0, 0.0], "selected_steering_deg": [0.0, 0.0], "total_cost": 0.46604, "goal_cost": 1.03564, "clearance_cost": 0.0, "turn_cost": 0.0, "unknown_cost": 0.0, "min_clearance_m": 24.0, "valid_depth_fraction": 0.0}
+{"t": 1791269298.4920912, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 0.915}
+{"t": 1791269298.7587788, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 1.182}
+{"t": 1791269299.025443, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 1.448}
+{"t": 1791269299.292113, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 1.715}
+{"t": 1791269299.5587654, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 1.982}
+{"t": 1791269299.8254364, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 2.248}
+{"t": 1791269300.0920897, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 2.515}
+{"t": 1791269300.3587666, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 2.782}
+{"t": 1791269300.6254535, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 3.048}
+{"t": 1791269300.892089, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 3.315}
+{"t": 1791269301.1587596, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 3.582}
+{"t": 1791269301.4254546, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 3.848}
+{"t": 1791269301.6920633, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 4.115}
+{"t": 1791269301.9587345, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 4.382}
+{"t": 1791269302.225495, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 4.649}
+{"t": 1791269302.4921021, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 4.915}
+{"t": 1791269302.7587583, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 5.182}
+{"t": 1791269303.0254107, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 5.448}
+{"t": 1791269303.2920287, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 5.715}
+{"t": 1791269303.558799, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 5.982}
+{"t": 1791269303.8277404, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 6.251}
+{"t": 1791269304.092121, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 6.515}
+{"t": 1791269304.3588614, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 6.782}
+{"t": 1791269304.6254265, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 7.048}
+{"t": 1791269304.8921258, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 7.315}
+{"t": 1791269305.158871, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 7.582}
+{"t": 1791269305.425456, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 7.848}
+{"t": 1791269305.6921248, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 8.115}
+{"t": 1791269305.9588597, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 8.382}
+{"t": 1791269306.225432, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 8.648}
+{"t": 1791269306.4920554, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 8.915}
+{"t": 1791269306.7590566, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 9.182}
+{"t": 1791269307.025482, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 9.449}
+{"t": 1791269307.2920933, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 9.715}
+{"t": 1791269307.5637712, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 9.987}
+{"t": 1791269307.8255477, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 10.249}
+{"t": 1791269308.092098, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 10.515}
+{"t": 1791269308.3588102, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 10.782}
+{"t": 1791269308.6254313, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 11.048}
+{"t": 1791269308.8920977, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 11.315}
+{"t": 1791269309.1587608, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 11.582}
+{"t": 1791269309.4254107, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 11.848}
+{"t": 1791269309.6921191, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 12.115}
+{"t": 1791269309.9587886, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 12.382}
+{"t": 1791269310.2254448, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 12.648}
+{"t": 1791269310.492118, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 12.915}
+{"t": 1791269310.7587805, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 13.182}
+{"t": 1791269311.0254302, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 13.448}
+{"t": 1791269311.2920973, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 13.715}
+{"t": 1791269311.5587409, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 13.982}
+{"t": 1791269311.8254516, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 14.248}
+{"t": 1791269312.0920856, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 14.515}
+{"t": 1791269312.3587666, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 14.782}
+{"t": 1791269312.625422, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 15.048}
+{"t": 1791269312.8920765, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 15.315}
+{"t": 1791269313.158758, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 15.582}
+{"t": 1791269313.4254246, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 15.848}
+{"t": 1791269313.6920974, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 16.115}
+{"t": 1791269313.958762, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 16.382}
+{"t": 1791269314.2254443, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 16.648}
+{"t": 1791269314.4921124, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 16.915}
+{"t": 1791269314.7587802, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 17.182}
+{"t": 1791269315.0254154, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 17.448}
+{"t": 1791269315.2920883, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 17.715}
+{"t": 1791269315.55887, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 17.982}
+{"t": 1791269315.8254492, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 18.248}
+{"t": 1791269316.0920815, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 18.515}
+{"t": 1791269316.3587787, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 18.782}
+{"t": 1791269316.6254056, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 19.048}
+{"t": 1791269316.8920817, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 19.315}
+{"t": 1791269317.158986, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 19.582}
+{"t": 1791269317.425422, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 19.848}
+{"t": 1791269317.692108, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 20.115}
+{"t": 1791269317.9587848, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 20.382}
+{"t": 1791269318.225433, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 20.648}
+{"t": 1791269318.4921694, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 20.915}
+{"t": 1791269318.7587907, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 21.182}
+{"t": 1791269319.0254931, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 21.449}
+{"t": 1791269319.292092, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 21.715}
+{"t": 1791269319.5587993, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 21.982}
+{"t": 1791269319.8254614, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 22.248}
+{"t": 1791269320.0920944, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 22.515}
+{"t": 1791269320.3587446, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 22.782}
+{"t": 1791269320.6254423, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 23.048}
+{"t": 1791269320.8920677, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 23.315}
+{"t": 1791269321.1588166, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 23.582}
+{"t": 1791269321.4254634, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 23.848}
+{"t": 1791269321.6921053, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 24.115}
+{"t": 1791269321.9587746, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 24.382}
+{"t": 1791269322.2254357, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 24.648}
+{"t": 1791269322.492081, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 24.915}
+{"t": 1791269322.7587821, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 25.182}
+{"t": 1791269323.0254292, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 25.448}
+{"t": 1791269323.2920787, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 25.715}
+{"t": 1791269323.5587595, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 25.982}
+{"t": 1791269323.8254406, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 26.248}
+{"t": 1791269324.0920815, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 26.515}
+{"t": 1791269324.3587472, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 26.782}
+{"t": 1791269324.6254215, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 27.048}
+{"t": 1791269324.892144, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 27.315}
+{"t": 1791269325.158772, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 27.582}
+{"t": 1791269325.425441, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 27.848}
+{"t": 1791269325.6920986, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 28.115}
+{"t": 1791269325.9587662, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 28.382}
+{"t": 1791269326.2254243, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 28.648}
+{"t": 1791269326.4921243, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 28.915}
+{"t": 1791269326.7587452, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 29.182}
+{"t": 1791269327.0254385, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 29.448}
+{"t": 1791269327.2920802, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 29.715}
+{"t": 1791269327.558755, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 29.982}
+{"t": 1791269327.8255217, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 30.249}
+{"t": 1791269328.0920887, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 30.515}
+{"t": 1791269328.3587613, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 30.782}
+{"t": 1791269328.625422, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 31.048}
+{"t": 1791269328.892089, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 31.315}
+{"t": 1791269329.1587574, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 31.582}
+{"t": 1791269329.4254255, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 31.848}
+{"t": 1791269329.6921093, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 32.115}
+{"t": 1791269329.958794, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 32.382}
+{"t": 1791269330.2254548, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 32.648}
+{"t": 1791269330.4921057, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 32.915}
+{"t": 1791269330.7587688, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 33.182}
+{"t": 1791269331.0254595, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 33.448}
+{"t": 1791269331.2921047, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 33.715}
+{"t": 1791269331.5587416, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 33.982}
+{"t": 1791269331.8254187, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 34.248}
+{"t": 1791269332.0920966, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 34.515}
+{"t": 1791269332.3587544, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 34.782}
+{"t": 1791269332.62541, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 35.048}
+{"t": 1791269332.8920867, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 35.315}
+{"t": 1791269333.1587596, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 35.582}
+{"t": 1791269333.4254196, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 35.848}
+{"t": 1791269333.6921113, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 36.115}
+{"t": 1791269333.9587884, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 36.382}
+{"t": 1791269334.2254677, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 36.649}
+{"t": 1791269334.4921064, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 36.915}
+{"t": 1791269334.7587636, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 37.182}
+{"t": 1791269335.0254176, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 37.448}
+{"t": 1791269335.2920942, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 37.715}
+{"t": 1791269335.5587485, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 37.982}
+{"t": 1791269335.825428, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 38.248}
+{"t": 1791269336.0921052, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 38.515}
+{"t": 1791269336.358786, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 38.782}
+{"t": 1791269336.6255476, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 39.049}
+{"t": 1791269336.8920784, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 39.315}
+{"t": 1791269337.1587672, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 39.582}
+{"t": 1791269337.4254184, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 39.848}
+{"t": 1791269337.6920931, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 40.115}
+{"t": 1791269337.95877, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 40.382}
+{"t": 1791269338.225428, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 40.648}
+{"t": 1791269338.4921043, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 40.915}
+{"t": 1791269338.758755, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 41.182}
+{"t": 1791269339.0254304, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 41.448}
+{"t": 1791269339.2920961, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 41.715}
+{"t": 1791269339.5587552, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 41.982}
+{"t": 1791269339.8254244, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 42.248}
+{"t": 1791269340.0921118, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 42.515}
+{"t": 1791269340.358751, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 42.782}
+{"t": 1791269340.6254475, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 43.048}
+{"t": 1791269340.8920896, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 43.315}
+{"t": 1791269341.1587703, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 43.582}
+{"t": 1791269341.4254544, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 43.848}
+{"t": 1791269341.6921122, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 44.115}
+{"t": 1791269341.9587762, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 44.382}
+{"t": 1791269342.2254102, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 44.648}
+{"t": 1791269342.4921808, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 44.915}
+{"t": 1791269342.7587602, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 45.182}
+{"t": 1791269343.025424, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 45.448}
+{"t": 1791269343.2921083, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 45.715}
+{"t": 1791269343.5587578, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 45.982}
+{"t": 1791269343.8254395, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 46.248}
+{"t": 1791269344.0921137, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 46.515}
+{"t": 1791269344.358772, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 46.782}
+{"t": 1791269344.625459, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 47.048}
+{"t": 1791269344.8920918, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 47.315}
+{"t": 1791269345.158757, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 47.582}
+{"t": 1791269345.4254513, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 47.848}
+{"t": 1791269345.6921027, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 48.115}
+{"t": 1791269345.9587834, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 48.382}
+{"t": 1791269346.2254777, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 48.649}
+{"t": 1791269346.4920776, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 48.915}
+{"t": 1791269346.758764, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 49.182}
+{"t": 1791269347.0254953, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 49.449}
+{"t": 1791269347.292081, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 49.715}
+{"t": 1791269347.558773, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 49.982}
+{"t": 1791269347.8254151, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 50.248}
+{"t": 1791269348.0920815, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 50.515}
+{"t": 1791269348.3587646, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 50.782}
+{"t": 1791269348.6254373, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 51.048}
+{"t": 1791269348.8920915, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 51.315}
+{"t": 1791269349.1587667, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 51.582}
+{"t": 1791269349.425422, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 51.848}
+{"t": 1791269349.6920803, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 52.115}
+{"t": 1791269349.9588077, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 52.382}
+{"t": 1791269350.225429, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 52.648}
+{"t": 1791269350.4920807, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 52.915}
+{"t": 1791269350.7587612, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 53.182}
+{"t": 1791269351.025424, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 53.448}
+{"t": 1791269351.2920957, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 53.715}
+{"t": 1791269351.5587544, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 53.982}
+{"t": 1791269351.8254206, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 54.248}
+{"t": 1791269352.092095, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 54.515}
+{"t": 1791269352.358829, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 54.782}
+{"t": 1791269352.6254673, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 55.049}
+{"t": 1791269352.892094, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 55.315}
+{"t": 1791269353.1587553, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 55.582}
+{"t": 1791269353.425425, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 55.848}
+{"t": 1791269353.6920981, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 56.115}
+{"t": 1791269353.9587576, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 56.382}
+{"t": 1791269354.2254193, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 56.648}
+{"t": 1791269354.4920964, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 56.915}
+{"t": 1791269354.7588089, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 57.182}
+{"t": 1791269355.0254278, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 57.448}
+{"t": 1791269355.2922454, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 57.715}
+{"t": 1791269355.5587661, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 57.982}
+{"t": 1791269355.8254433, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 58.248}
+{"t": 1791269356.0920842, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 58.515}
+{"t": 1791269356.3587756, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 58.782}
+{"t": 1791269356.6254215, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 59.048}
+{"t": 1791269356.8921125, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 59.315}
+{"t": 1791269357.1587806, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 59.582}
+{"t": 1791269357.4254303, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 59.848}
+{"t": 1791269357.6921196, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 60.115}
+{"t": 1791269357.958756, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 60.382}
+{"t": 1791269358.2254107, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 60.648}
+{"t": 1791269358.492097, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 60.915}
+{"t": 1791269358.7588236, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 61.182}
+{"t": 1791269359.025442, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 61.448}
+{"t": 1791269359.2921197, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 61.715}
+{"t": 1791269359.5587645, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 61.982}
+{"t": 1791269359.8254695, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 62.249}
+{"t": 1791269360.0920799, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 62.515}
+{"t": 1791269360.3587759, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 62.782}
+{"t": 1791269360.6254888, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 63.049}
+{"t": 1791269360.8921223, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 63.315}
+{"t": 1791269361.1587577, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 63.582}
+{"t": 1791269361.4254556, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 63.848}
+{"t": 1791269361.6921499, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 64.115}
+{"t": 1791269361.9587793, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 64.382}
+{"t": 1791269362.2254355, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 64.648}
+{"t": 1791269362.492094, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 64.915}
+{"t": 1791269362.7588255, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 65.182}
+{"t": 1791269363.0255022, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 65.449}
+{"t": 1791269363.292103, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 65.715}
+{"t": 1791269363.558769, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 65.982}
+{"t": 1791269363.82543, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 66.248}
+{"t": 1791269364.092121, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 66.515}
+{"t": 1791269364.3587923, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 66.782}
+{"t": 1791269364.6254494, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 67.048}
+{"t": 1791269364.8921084, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 67.315}
+{"t": 1791269365.1588268, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 67.582}
+{"t": 1791269365.4254203, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 67.848}
+{"t": 1791269365.692113, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 68.115}
+{"t": 1791269365.9587042, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 68.382}
+{"t": 1791269366.2253897, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 68.648}
+{"t": 1791269366.4920897, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 68.915}
+{"t": 1791269366.7587974, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 69.182}
+{"t": 1791269367.0254426, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 69.448}
+{"t": 1791269367.2920833, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 69.715}
+{"t": 1791269367.5587692, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 69.982}
+{"t": 1791269367.8254204, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 70.248}
+{"t": 1791269368.0920994, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 70.515}
+{"t": 1791269368.3587854, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 70.782}
+{"t": 1791269368.6254592, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 71.048}
+{"t": 1791269368.8957458, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 71.319}
+{"t": 1791269369.158696, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 71.582}
+{"t": 1791269369.4253638, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 71.848}
+{"t": 1791269369.6921613, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 72.115}
+{"t": 1791269369.9587524, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 72.382}
+{"t": 1791269370.2254472, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 72.648}
+{"t": 1791269370.4956932, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 72.919}
+{"t": 1791269370.758768, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 73.182}
+{"t": 1791269371.0254176, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 73.448}
+{"t": 1791269371.2920933, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 73.715}
+{"t": 1791269371.5587502, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 73.982}
+{"t": 1791269371.8254209, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 74.248}
+{"t": 1791269372.092649, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 74.516}
+{"t": 1791269372.358751, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 74.782}
+{"t": 1791269372.62541, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 75.048}
+{"t": 1791269372.8920803, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 75.315}
+{"t": 1791269373.1587706, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 75.582}
+{"t": 1791269373.4254463, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 75.848}
+{"t": 1791269373.6920898, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 76.115}
+{"t": 1791269373.9587512, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 76.382}
+{"t": 1791269374.2254105, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 76.648}
+{"t": 1791269374.4921057, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 76.915}
+{"t": 1791269374.7587714, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 77.182}
+{"t": 1791269375.0254242, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 77.448}
+{"t": 1791269375.2920895, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 77.715}
+{"t": 1791269375.5587695, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 77.982}
+{"t": 1791269375.825433, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 78.248}
+{"t": 1791269376.092097, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 78.515}
+{"t": 1791269376.3588142, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 78.782}
+{"t": 1791269376.6254325, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 79.048}
+{"t": 1791269376.8920798, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 79.315}
+{"t": 1791269377.1587672, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 79.582}
+{"t": 1791269377.4254358, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 79.848}
+{"t": 1791269377.6920974, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 80.115}
+{"t": 1791269377.9587786, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 80.382}
+{"t": 1791269378.2254694, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 80.649}
+{"t": 1791269378.49208, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 80.915}
+{"t": 1791269378.7587636, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 81.182}
+{"t": 1791269379.0254335, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 81.448}
+{"t": 1791269379.2920787, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 81.715}
+{"t": 1791269379.5587883, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 81.982}
+{"t": 1791269379.8254263, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 82.248}
+{"t": 1791269380.0921035, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 82.515}
+{"t": 1791269380.3588457, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 82.782}
+{"t": 1791269380.625419, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 83.048}
+{"t": 1791269380.8920863, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 83.315}
+{"t": 1791269381.1587577, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 83.582}
+{"t": 1791269381.4254422, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 83.848}
+{"t": 1791269381.6920967, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 84.115}
+{"t": 1791269381.9587674, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 84.382}
+{"t": 1791269382.2254212, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 84.648}
+{"t": 1791269382.4920993, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 84.915}
+{"t": 1791269382.7588558, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 85.182}
+{"t": 1791269383.0254264, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 85.448}
+{"t": 1791269383.2920797, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 85.715}
+{"t": 1791269383.5587695, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 85.982}
+{"t": 1791269383.8254685, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 86.249}
+{"t": 1791269384.0921018, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 86.515}
+{"t": 1791269384.3587568, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 86.782}
+{"t": 1791269384.6254241, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 87.048}
+{"t": 1791269384.8920977, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 87.315}
+{"t": 1791269385.158788, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 87.582}
+{"t": 1791269385.4254591, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 87.848}
+{"t": 1791269385.692095, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 88.115}
+{"t": 1791269385.9587667, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 88.382}
+{"t": 1791269386.2256699, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 88.649}
+{"t": 1791269386.4920774, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 88.915}
+{"t": 1791269386.7587478, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 89.182}
+{"t": 1791269387.0254257, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 89.448}
+{"t": 1791269387.2920885, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 89.715}
+{"t": 1791269387.558769, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 89.982}
+{"t": 1791269387.8254166, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 90.248}
+{"t": 1791269388.0921104, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 90.515}
+{"t": 1791269388.3587987, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 90.782}
+{"t": 1791269388.6254535, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 91.048}
+{"t": 1791269388.8921113, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 91.315}
+{"t": 1791269389.1587548, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 91.582}
+{"t": 1791269389.4254775, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 91.849}
+{"t": 1791269389.6921163, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 92.115}
+{"t": 1791269389.9587607, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 92.382}
+{"t": 1791269390.2254558, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 92.648}
+{"t": 1791269390.4921126, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 92.915}
+{"t": 1791269390.758836, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 93.182}
+{"t": 1791269391.0254574, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 93.448}
+{"t": 1791269391.2921424, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 93.715}
+{"t": 1791269391.5587723, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 93.982}
+{"t": 1791269391.8254528, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 94.248}
+{"t": 1791269392.0921144, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 94.515}
+{"t": 1791269392.3588374, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 94.782}
+{"t": 1791269392.625463, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 95.048}
+{"t": 1791269392.8921232, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 95.315}
+{"t": 1791269393.1588297, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 95.582}
+{"t": 1791269393.4255154, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 95.849}
+{"t": 1791269393.6921456, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 96.115}
+{"t": 1791269393.9588072, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 96.382}
+{"t": 1791269394.2254498, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 96.648}
+{"t": 1791269394.49213, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 96.915}
+{"t": 1791269394.7588022, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 97.182}
+{"t": 1791269395.0254986, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 97.449}
+{"t": 1791269395.2921305, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 97.715}
+{"t": 1791269395.5587876, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 97.982}
+{"t": 1791269395.8254786, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 98.249}
+{"t": 1791269396.0921245, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 98.515}
+{"t": 1791269396.3587961, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 98.782}
+{"t": 1791269396.62546, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 99.048}
+{"t": 1791269396.8921087, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 99.315}
+{"t": 1791269397.1589224, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 99.582}
+{"t": 1791269397.42546, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 99.848}
+{"t": 1791269397.692141, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 100.115}
+{"t": 1791269397.958888, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 100.382}
+{"t": 1791269398.2254672, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 100.649}
+{"t": 1791269398.4921186, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 100.915}
+{"t": 1791269398.7587934, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 101.182}
+{"t": 1791269399.0254467, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 101.448}
+{"t": 1791269399.2921307, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 101.715}
+{"t": 1791269399.5587912, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 101.982}
+{"t": 1791269399.82545, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 102.248}
+{"t": 1791269400.092131, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 102.515}
+{"t": 1791269400.3587937, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 102.782}
+{"t": 1791269400.6254318, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 103.048}
+{"t": 1791269400.8921196, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 103.315}
+{"t": 1791269401.1587949, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 103.582}
+{"t": 1791269401.4254878, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 103.849}
+{"t": 1791269401.6921146, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 104.115}
+{"t": 1791269401.958856, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 104.382}
+{"t": 1791269402.2254877, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 104.649}
+{"t": 1791269402.492127, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 104.915}
+{"t": 1791269402.7588055, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 105.182}
+{"t": 1791269403.0254748, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 105.449}
+{"t": 1791269403.292108, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 105.715}
+{"t": 1791269403.55883, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 105.982}
+{"t": 1791269403.8254764, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 106.249}
+{"t": 1791269404.0921137, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 106.515}
+{"t": 1791269404.3588326, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 106.782}
+{"t": 1791269404.6254797, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 107.049}
+{"t": 1791269404.8921146, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 107.315}
+{"t": 1791269405.1588526, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 107.582}
+{"t": 1791269405.4254994, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 107.849}
+{"t": 1791269405.6921668, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 108.115}
+{"t": 1791269405.958831, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 108.382}
+{"t": 1791269406.2254665, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 108.649}
+{"t": 1791269406.4921575, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 108.915}
+{"t": 1791269406.7588048, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 109.182}
+{"t": 1791269407.0254755, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 109.449}
+{"t": 1791269407.2920825, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 109.715}
+{"t": 1791269407.5588024, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 109.982}
+{"t": 1791269407.8254502, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 110.248}
+{"t": 1791269408.0921228, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 110.515}
+{"t": 1791269408.3588512, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 110.782}
+{"t": 1791269408.6254652, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 111.048}
+{"t": 1791269408.8921258, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 111.315}
+{"t": 1791269409.1588097, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 111.582}
+{"t": 1791269409.4254563, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 111.848}
+{"t": 1791269409.6921937, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 112.115}
+{"t": 1791269409.9587889, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 112.382}
+{"t": 1791269410.225472, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 112.649}
+{"t": 1791269410.4921515, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 112.915}
+{"t": 1791269410.758816, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 113.182}
+{"t": 1791269411.025482, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 113.449}
+{"t": 1791269411.292114, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 113.715}
+{"t": 1791269411.5587826, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 113.982}
+{"t": 1791269411.8254888, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 114.249}
+{"t": 1791269412.092122, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 114.515}
+{"t": 1791269412.3588333, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 114.782}
+{"t": 1791269412.6255014, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 115.049}
+{"t": 1791269412.8921237, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 115.315}
+{"t": 1791269413.1588378, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 115.582}
+{"t": 1791269413.4254384, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 115.848}
+{"t": 1791269413.692111, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 116.115}
+{"t": 1791269413.9587913, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 116.382}
+{"t": 1791269414.225449, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 116.648}
+{"t": 1791269414.492084, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 116.915}
+{"t": 1791269414.7587912, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 117.182}
+{"t": 1791269415.025456, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 117.448}
+{"t": 1791269415.2921073, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 117.715}
+{"t": 1791269415.5588083, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 117.982}
+{"t": 1791269415.825467, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 118.249}
+{"t": 1791269416.0921133, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 118.515}
+{"t": 1791269416.3588164, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 118.782}
+{"t": 1791269416.625469, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 119.049}
+{"t": 1791269416.8920856, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 119.315}
+{"t": 1791269417.158814, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 119.582}
+{"t": 1791269417.4254248, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 119.848}
+{"t": 1791269417.692148, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 120.115}
+{"t": 1791269417.9587736, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 120.382}
+{"t": 1791269418.225423, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 120.648}
+{"t": 1791269418.4921067, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 120.915}
+{"t": 1791269418.758783, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 121.182}
+{"t": 1791269419.025445, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 121.448}
+{"t": 1791269419.2921395, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 121.715}
+{"t": 1791269419.5587945, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 121.982}
+{"t": 1791269419.8254309, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 122.248}
+{"t": 1791269420.0920944, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 122.515}
+{"t": 1791269420.358791, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 122.782}
+{"t": 1791269420.625445, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 123.048}
+{"t": 1791269420.8920965, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 123.315}
+{"t": 1791269421.1588116, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 123.582}
+{"t": 1791269421.4254124, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 123.848}
+{"t": 1791269421.6921282, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 124.115}
+{"t": 1791269421.9587975, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 124.382}
+{"t": 1791269422.2254665, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 124.649}
+{"t": 1791269422.4921613, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 124.915}
+{"t": 1791269422.7587924, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 125.182}
+{"t": 1791269423.0254774, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 125.449}
+{"t": 1791269423.2921855, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 125.715}
+{"t": 1791269423.5588381, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 125.982}
+{"t": 1791269423.8255925, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 126.249}
+{"t": 1791269424.0921516, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 126.515}
+{"t": 1791269424.3588223, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 126.782}
+{"t": 1791269424.6255517, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 127.049}
+{"t": 1791269424.8921213, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 127.315}
+{"t": 1791269425.1587803, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 127.582}
+{"t": 1791269425.4254427, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 127.848}
+{"t": 1791269425.6921027, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 128.115}
+{"t": 1791269425.9587262, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 128.382}
+{"t": 1791269426.2254262, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 128.648}
+{"t": 1791269426.4920578, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 128.915}
+{"t": 1791269426.758707, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 129.182}
+{"t": 1791269427.025595, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 129.449}
+{"t": 1791269427.2920775, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 129.715}
+{"t": 1791269427.5587823, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 129.982}
+{"t": 1791269427.8317337, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 130.255}
+{"t": 1791269428.09232, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 130.515}
+{"t": 1791269428.3587344, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 130.782}
+{"t": 1791269428.6254547, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 131.048}
+{"t": 1791269428.8921585, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 131.315}
+{"t": 1791269429.1588445, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 131.582}
+{"t": 1791269429.4256241, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 131.849}
+{"t": 1791269429.6922045, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 132.115}
+{"t": 1791269429.958786, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 132.382}
+{"t": 1791269430.2254832, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 132.649}
+{"t": 1791269430.4921706, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 132.915}
+{"t": 1791269430.7589798, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 133.182}
+{"t": 1791269431.0255415, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 133.449}
+{"t": 1791269431.2921739, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 133.715}
+{"t": 1791269431.5587673, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 133.982}
+{"t": 1791269431.8254108, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 134.248}
+{"t": 1791269432.092117, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 134.515}
+{"t": 1791269432.3598351, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 134.783}
+{"t": 1791269432.6254442, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 135.048}
+{"t": 1791269432.892098, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 135.315}
+{"t": 1791269433.1588032, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 135.582}
+{"t": 1791269433.4254212, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 135.848}
+{"t": 1791269433.69215, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 136.115}
+{"t": 1791269433.9588697, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 136.382}
+{"t": 1791269434.2254245, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 136.648}
+{"t": 1791269434.4921086, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 136.915}
+{"t": 1791269434.7587936, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 137.182}
+{"t": 1791269435.025444, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 137.448}
+{"t": 1791269435.2920842, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 137.715}
+{"t": 1791269435.5588293, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 137.982}
+{"t": 1791269435.8254344, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 138.248}
+{"t": 1791269436.09214, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 138.515}
+{"t": 1791269436.3587704, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 138.782}
+{"t": 1791269436.625415, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 139.048}
+{"t": 1791269436.8921015, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 139.315}
+{"t": 1791269437.1587884, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 139.582}
+{"t": 1791269437.4256048, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 139.849}
+{"t": 1791269437.692087, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 140.115}
+{"t": 1791269437.9588368, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 140.382}
+{"t": 1791269438.225428, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 140.648}
+{"t": 1791269438.4921193, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 140.915}
+{"t": 1791269438.7587702, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 141.182}
+{"t": 1791269439.0254214, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 141.448}
+{"t": 1791269439.2920969, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 141.715}
+{"t": 1791269439.5587544, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 141.982}
+{"t": 1791269439.8254216, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 142.248}
+{"t": 1791269440.0921092, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 142.515}
+{"t": 1791269440.3587658, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 142.782}
+{"t": 1791269440.625432, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 143.048}
+{"t": 1791269440.8921041, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 143.315}
+{"t": 1791269441.1587698, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 143.582}
+{"t": 1791269441.4254415, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 143.848}
+{"t": 1791269441.6920953, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 144.115}
+{"t": 1791269441.958815, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 144.382}
+{"t": 1791269442.2254057, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 144.648}
+{"t": 1791269442.492207, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 144.915}
+{"t": 1791269442.758758, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 145.182}
+{"t": 1791269443.0254488, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 145.448}
+{"t": 1791269443.2921114, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 145.715}
+{"t": 1791269443.558769, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 145.982}
+{"t": 1791269443.8254142, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 146.248}
+{"t": 1791269444.0921133, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 146.515}
+{"t": 1791269444.3587854, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 146.782}
+{"t": 1791269444.6254318, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 147.048}
+{"t": 1791269444.8922412, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 147.315}
+{"t": 1791269445.1588058, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 147.582}
+{"t": 1791269445.425428, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 147.848}
+{"t": 1791269445.6920907, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 148.115}
+{"t": 1791269445.9587848, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 148.382}
+{"t": 1791269446.225439, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 148.648}
+{"t": 1791269446.4921062, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 148.915}
+{"t": 1791269446.7587624, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 149.182}
+{"t": 1791269447.0254302, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 149.448}
+{"t": 1791269447.29209, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 149.715}
+{"t": 1791269447.5587661, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 149.982}
+{"t": 1791269447.825431, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 150.248}
+{"t": 1791269448.0921216, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 150.515}
+{"t": 1791269448.358757, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 150.782}
+{"t": 1791269448.6254146, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 151.048}
+{"t": 1791269448.892096, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 151.315}
+{"t": 1791269449.1587644, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 151.582}
+{"t": 1791269449.4254224, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 151.848}
+{"t": 1791269449.6921036, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 152.115}
+{"t": 1791269449.9587588, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 152.382}
+{"t": 1791269450.225431, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 152.648}
+{"t": 1791269450.4921112, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 152.915}
+{"t": 1791269450.7587705, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 153.182}
+{"t": 1791269451.025429, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 153.448}
+{"t": 1791269451.2921026, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 153.715}
+{"t": 1791269451.5587537, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 153.982}
+{"t": 1791269451.8254142, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 154.248}
+{"t": 1791269452.0921261, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 154.515}
+{"t": 1791269452.3587534, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 154.782}
+{"t": 1791269452.625422, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 155.048}
+{"t": 1791269452.8920872, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 155.315}
+{"t": 1791269453.1588306, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 155.582}
+{"t": 1791269453.4254272, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 155.848}
+{"t": 1791269453.6921055, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 156.115}
+{"t": 1791269453.9587543, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 156.382}
+{"t": 1791269454.2254705, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 156.649}
+{"t": 1791269454.4920914, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 156.915}
+{"t": 1791269454.7587485, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 157.182}
+{"t": 1791269455.0254288, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 157.448}
+{"t": 1791269455.2920926, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 157.715}
+{"t": 1791269455.5587444, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 157.982}
+{"t": 1791269455.8254273, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 158.248}
+{"t": 1791269456.0921109, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 158.515}
+{"t": 1791269456.3587549, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 158.782}
+{"t": 1791269456.625428, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 159.048}
+{"t": 1791269456.892141, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 159.315}
+{"t": 1791269457.1588001, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 159.582}
+{"t": 1791269457.4254785, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 159.849}
+{"t": 1791269457.6921353, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 160.115}
+{"t": 1791269457.9587777, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 160.382}
+{"t": 1791269458.2254364, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 160.648}
+{"t": 1791269458.492121, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 160.915}
+{"t": 1791269458.7587724, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 161.182}
+{"t": 1791269459.0254414, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 161.448}
+{"t": 1791269459.2921426, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 161.715}
+{"t": 1791269459.5587966, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 161.982}
+{"t": 1791269459.8254907, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 162.249}
+{"t": 1791269460.092355, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 162.515}
+{"t": 1791269460.3588932, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 162.782}
+{"t": 1791269460.6254625, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 163.048}
+{"t": 1791269460.8922553, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 163.315}
+{"t": 1791269461.158885, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 163.582}
+{"t": 1791269461.4258459, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 163.849}
+{"t": 1791269461.6925042, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 164.116}
+{"t": 1791269461.9589293, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 164.382}
+{"t": 1791269462.225663, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 164.649}
+{"t": 1791269462.4923093, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 164.915}
+{"t": 1791269462.7588387, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 165.182}
+{"t": 1791269463.0254345, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 165.448}
+{"t": 1791269463.292116, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 165.715}
+{"t": 1791269463.5587542, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 165.982}
+{"t": 1791269463.8254175, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 166.248}
+{"t": 1791269464.0920944, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 166.515}
+{"t": 1791269464.3587499, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 166.782}
+{"t": 1791269464.6254575, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 167.048}
+{"t": 1791269464.8921554, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 167.315}
+{"t": 1791269465.1587472, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 167.582}
+{"t": 1791269465.4254262, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 167.848}
+{"t": 1791269465.6920846, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 168.115}
+{"t": 1791269465.9587665, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 168.382}
+{"t": 1791269466.225441, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 168.648}
+{"t": 1791269466.492087, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 168.915}
+{"t": 1791269466.7587683, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 169.182}
+{"t": 1791269467.025454, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 169.448}
+{"t": 1791269467.2921863, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 169.715}
+{"t": 1791269467.5587826, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 169.982}
+{"t": 1791269467.82544, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 170.248}
+{"t": 1791269468.0921545, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 170.515}
+{"t": 1791269468.3587842, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 170.782}
+{"t": 1791269468.6254199, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 171.048}
+{"t": 1791269468.8920982, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 171.315}
+{"t": 1791269469.1587675, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 171.582}
+{"t": 1791269469.4254591, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 171.848}
+{"t": 1791269469.6921203, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 172.115}
+{"t": 1791269469.9588234, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 172.382}
+{"t": 1791269470.225432, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 172.648}
+{"t": 1791269470.4920948, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 172.915}
+{"t": 1791269470.758749, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 173.182}
+{"t": 1791269471.0254183, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 173.448}
+{"t": 1791269471.2921193, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 173.715}
+{"t": 1791269471.5587766, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 173.982}
+{"t": 1791269471.825431, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 174.248}
+{"t": 1791269472.0920985, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 174.515}
+{"t": 1791269472.3587914, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 174.782}
+{"t": 1791269472.6254232, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 175.048}
+{"t": 1791269472.8921173, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 175.315}
+{"t": 1791269473.158768, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 175.582}
+{"t": 1791269473.42542, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 175.848}
+{"t": 1791269473.6921175, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 176.115}
+{"t": 1791269473.958759, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 176.382}
+{"t": 1791269474.2254417, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 176.648}
+{"t": 1791269474.4921262, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 176.915}
+{"t": 1791269474.7587633, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 177.182}
+{"t": 1791269475.0254219, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 177.448}
+{"t": 1791269475.292088, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 177.715}
+{"t": 1791269475.5587592, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 177.982}
+{"t": 1791269475.8254244, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 178.248}
+{"t": 1791269476.0921054, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 178.515}
+{"t": 1791269476.358753, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 178.782}
+{"t": 1791269476.625423, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 179.048}
+{"t": 1791269476.8921132, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 179.315}
+{"t": 1791269477.1587822, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 179.582}
+{"t": 1791269477.4254396, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 179.848}
+{"t": 1791269477.6921148, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 180.115}
+{"t": 1791269477.9587457, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 180.382}
+{"t": 1791269478.2254357, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 180.648}
+{"t": 1791269478.4921181, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 180.915}
+{"t": 1791269478.7587528, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 181.182}
+{"t": 1791269479.0254173, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 181.448}
+{"t": 1791269479.292094, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 181.715}
+{"t": 1791269479.5587518, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 181.982}
+{"t": 1791269479.825443, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 182.248}
+{"t": 1791269480.0920935, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 182.515}
+{"t": 1791269480.358761, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 182.782}
+{"t": 1791269480.6254313, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 183.048}
+{"t": 1791269480.8921, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 183.315}
+{"t": 1791269481.158764, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 183.582}
+{"t": 1791269481.4256065, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 183.849}
+{"t": 1791269481.6920877, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 184.115}
+{"t": 1791269481.9587786, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 184.382}
+{"t": 1791269482.2254188, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 184.648}
+{"t": 1791269482.4934332, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 184.916}
+{"t": 1791269482.7587762, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 185.182}
+{"t": 1791269483.025477, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 185.449}
+{"t": 1791269483.2921162, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 185.715}
+{"t": 1791269483.5587974, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 185.982}
+{"t": 1791269483.8254712, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 186.249}
+{"t": 1791269484.0921102, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 186.515}
+{"t": 1791269484.3588097, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 186.782}
+{"t": 1791269484.6254854, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 187.049}
+{"t": 1791269484.8921244, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 187.315}
+{"t": 1791269485.1587946, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 187.582}
+{"t": 1791269485.425501, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 187.849}
+{"t": 1791269485.6921256, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 188.115}
+{"t": 1791269485.9587731, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 188.382}
+{"t": 1791269486.225486, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 188.649}
+{"t": 1791269486.492136, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 188.915}
+{"t": 1791269486.7588143, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 189.182}
+{"t": 1791269487.025476, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 189.449}
+{"t": 1791269487.2921176, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 189.715}
+{"t": 1791269487.5587924, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 189.982}
+{"t": 1791269487.8254418, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 190.248}
+{"t": 1791269488.0920947, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 190.515}
+{"t": 1791269488.3587067, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 190.782}
+{"t": 1791269488.6255167, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 191.049}
+{"t": 1791269488.8920858, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 191.315}
+{"t": 1791269489.1587856, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 191.582}
+{"t": 1791269489.4254458, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 191.848}
+{"t": 1791269489.6920884, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 192.115}
+{"t": 1791269489.9587414, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 192.382}
+{"t": 1791269490.225442, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 192.648}
+{"t": 1791269490.4921243, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 192.915}
+{"t": 1791269490.758781, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 193.182}
+{"t": 1791269491.0254235, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 193.448}
+{"t": 1791269491.292162, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 193.715}
+{"t": 1791269491.55872, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 193.982}
+{"t": 1791269491.8254876, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 194.249}
+{"t": 1791269492.092084, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 194.515}
+{"t": 1791269492.3587708, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 194.782}
+{"t": 1791269492.6254487, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 195.048}
+{"t": 1791269492.8920999, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 195.315}
+{"t": 1791269493.1587698, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 195.582}
+{"t": 1791269493.4254322, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 195.848}
+{"t": 1791269493.6921418, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 196.115}
+{"t": 1791269493.9587908, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 196.382}
+{"t": 1791269494.225455, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 196.648}
+{"t": 1791269494.4920952, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 196.915}
+{"t": 1791269494.7587597, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 197.182}
+{"t": 1791269495.0254169, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 197.448}
+{"t": 1791269495.2920866, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 197.715}
+{"t": 1791269495.5588083, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 197.982}
+{"t": 1791269495.8254318, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 198.248}
+{"t": 1791269496.0921986, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 198.515}
+{"t": 1791269496.3587646, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 198.782}
+{"t": 1791269496.625444, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 199.048}
+{"t": 1791269496.892101, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 199.315}
+{"t": 1791269497.158773, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 199.582}
+{"t": 1791269497.4254212, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 199.848}
+{"t": 1791269497.6921096, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 200.115}
+{"t": 1791269497.958771, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 200.382}
+{"t": 1791269498.225435, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 200.648}
+{"t": 1791269498.492216, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 200.915}
+{"t": 1791269498.758824, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 201.182}
+{"t": 1791269499.0255446, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 201.449}
+{"t": 1791269499.2921994, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 201.715}
+{"t": 1791269499.5588193, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 201.982}
+{"t": 1791269499.8255181, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 202.249}
+{"t": 1791269500.0921276, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 202.515}
+{"t": 1791269500.3587825, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 202.782}
+{"t": 1791269500.6254616, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 203.048}
+{"t": 1791269500.8921213, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 203.315}
+{"t": 1791269501.1587608, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 203.582}
+{"t": 1791269501.4254417, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 203.848}
+{"t": 1791269501.6920955, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 204.115}
+{"t": 1791269501.958757, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 204.382}
+{"t": 1791269502.2254107, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 204.648}
+{"t": 1791269502.492091, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 204.915}
+{"t": 1791269502.7587483, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 205.182}
+{"t": 1791269503.0254319, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 205.448}
+{"t": 1791269503.2921038, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 205.715}
+{"t": 1791269503.5587485, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 205.982}
+{"t": 1791269503.825419, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 206.248}
+{"t": 1791269504.0920782, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 206.515}
+{"t": 1791269504.3587904, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 206.782}
+{"t": 1791269504.6254268, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 207.048}
+{"t": 1791269504.892124, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 207.315}
+{"t": 1791269505.158759, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 207.582}
+{"t": 1791269505.4254234, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 207.848}
+{"t": 1791269505.6920862, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 208.115}
+{"t": 1791269505.9587824, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 208.382}
+{"t": 1791269506.225441, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 208.648}
+{"t": 1791269506.4921367, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 208.915}
+{"t": 1791269506.7588062, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 209.182}
+{"t": 1791269507.025439, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 209.448}
+{"t": 1791269507.2921002, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 209.715}
+{"t": 1791269507.5587602, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 209.982}
+{"t": 1791269507.8254337, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 210.248}
+{"t": 1791269508.0921428, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 210.515}
+{"t": 1791269508.3587668, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 210.782}
+{"t": 1791269508.625417, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 211.048}
+{"t": 1791269508.8921096, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 211.315}
+{"t": 1791269509.1587675, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 211.582}
+{"t": 1791269509.4254124, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 211.848}
+{"t": 1791269509.6920972, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 212.115}
+{"t": 1791269509.9587464, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 212.382}
+{"t": 1791269510.2254286, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 212.648}
+{"t": 1791269510.4921033, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 212.915}
+{"t": 1791269510.7587729, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 213.182}
+{"t": 1791269511.025417, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 213.448}
+{"t": 1791269511.2920985, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 213.715}
+{"t": 1791269511.558736, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 213.982}
+{"t": 1791269511.8254097, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 214.248}
+{"t": 1791269512.0921347, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 214.515}
+{"t": 1791269512.358762, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 214.782}
+{"t": 1791269512.6254208, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 215.048}
+{"t": 1791269512.8921041, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 215.315}
+{"t": 1791269513.1587443, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 215.582}
+{"t": 1791269513.4254193, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 215.848}
+{"t": 1791269513.6921263, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 216.115}
+{"t": 1791269513.9587564, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 216.382}
+{"t": 1791269514.2254338, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 216.648}
+{"t": 1791269514.4920874, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 216.915}
+{"t": 1791269514.758742, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 217.182}
+{"t": 1791269515.0254357, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 217.448}
+{"t": 1791269515.2921004, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 217.715}
+{"t": 1791269515.5587647, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 217.982}
+{"t": 1791269515.8254144, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 218.248}
+{"t": 1791269516.0921156, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 218.515}
+{"t": 1791269516.3587565, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 218.782}
+{"t": 1791269516.6254292, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 219.048}
+{"t": 1791269516.8921008, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 219.315}
+{"t": 1791269517.1587427, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 219.582}
+{"t": 1791269517.425418, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 219.848}
+{"t": 1791269517.6921144, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 220.115}
+{"t": 1791269517.9587376, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 220.382}
+{"t": 1791269518.2254312, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 220.648}
+{"t": 1791269518.4921193, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 220.915}
+{"t": 1791269518.7587428, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 221.182}
+{"t": 1791269519.0254416, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 221.448}
+{"t": 1791269519.2921598, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 221.715}
+{"t": 1791269519.5587654, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 221.982}
+{"t": 1791269519.8254416, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 222.248}
+{"t": 1791269520.0921094, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 222.515}
+{"t": 1791269520.358779, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 222.782}
+{"t": 1791269520.625423, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 223.048}
+{"t": 1791269520.8920906, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 223.315}
+{"t": 1791269521.1587768, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 223.582}
+{"t": 1791269521.425445, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 223.848}
+{"t": 1791269521.6921685, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 224.115}
+{"t": 1791269521.9587533, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 224.382}
+{"t": 1791269522.225452, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 224.648}
+{"t": 1791269522.4921737, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 224.915}
+{"t": 1791269522.7587707, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 225.182}
+{"t": 1791269523.0254486, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 225.448}
+{"t": 1791269523.2921665, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 225.715}
+{"t": 1791269523.5587568, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 225.982}
+{"t": 1791269523.8254158, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 226.248}
+{"t": 1791269524.0921278, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 226.515}
+{"t": 1791269524.3587592, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 226.782}
+{"t": 1791269524.62544, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 227.048}
+{"t": 1791269524.8921123, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 227.315}
+{"t": 1791269525.1587546, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 227.582}
+{"t": 1791269525.425435, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 227.848}
+{"t": 1791269525.6921618, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 228.115}
+{"t": 1791269525.9587672, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 228.382}
+{"t": 1791269526.2254486, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 228.648}
+{"t": 1791269526.492156, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 228.915}
+{"t": 1791269526.7587492, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 229.182}
+{"t": 1791269527.0254214, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 229.448}
+{"t": 1791269527.2920966, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 229.715}
+{"t": 1791269527.5587475, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 229.982}
+{"t": 1791269527.82542, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 230.248}
+{"t": 1791269528.092143, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 230.515}
+{"t": 1791269528.3587587, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 230.782}
+{"t": 1791269528.6254094, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 231.048}
+{"t": 1791269528.892113, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 231.315}
+{"t": 1791269529.158761, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 231.582}
+{"t": 1791269529.4254282, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 231.848}
+{"t": 1791269529.6921082, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 232.115}
+{"t": 1791269529.9587736, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 232.382}
+{"t": 1791269530.2254138, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 232.648}
+{"t": 1791269530.4920895, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 232.915}
+{"t": 1791269530.7587297, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 233.182}
+{"t": 1791269531.0254714, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 233.449}
+{"t": 1791269531.292082, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 233.715}
+{"t": 1791269531.5587509, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 233.982}
+{"t": 1791269531.8255239, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 234.249}
+{"t": 1791269532.092109, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 234.515}
+{"t": 1791269532.3587596, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 234.782}
+{"t": 1791269532.6254287, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 235.048}
+{"t": 1791269532.892091, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 235.315}
+{"t": 1791269533.1587887, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 235.582}
+{"t": 1791269533.4254215, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 235.848}
+{"t": 1791269533.6921225, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 236.115}
+{"t": 1791269533.9587693, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 236.382}
+{"t": 1791269534.2254157, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 236.648}
+{"t": 1791269534.492081, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 236.915}
+{"t": 1791269534.7587388, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 237.182}
+{"t": 1791269535.0254326, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 237.448}
+{"t": 1791269535.2920802, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 237.715}
+{"t": 1791269535.5587742, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 237.982}
+{"t": 1791269535.8254719, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 238.249}
+{"t": 1791269536.092073, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 238.515}
+{"t": 1791269536.3588343, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 238.782}
+{"t": 1791269536.625467, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 239.049}
+{"t": 1791269536.8921223, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 239.315}
+{"t": 1791269537.1587684, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 239.582}
+{"t": 1791269537.425434, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 239.848}
+{"t": 1791269537.6920824, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 240.115}
+{"t": 1791269537.9587533, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 240.382}
+{"t": 1791269538.22544, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 240.648}
+{"t": 1791269538.4920943, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 240.915}
+{"t": 1791269538.758758, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 241.182}
+{"t": 1791269539.0254645, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 241.448}
+{"t": 1791269539.292085, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 241.715}
+{"t": 1791269539.5587506, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 241.982}
+{"t": 1791269539.8254354, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 242.248}
+{"t": 1791269540.092139, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 242.515}
+{"t": 1791269540.3587472, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 242.782}
+{"t": 1791269540.6254187, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 243.048}
+{"t": 1791269540.8921368, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 243.315}
+{"t": 1791269541.1587665, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 243.582}
+{"t": 1791269541.4254317, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 243.848}
+{"t": 1791269541.6920974, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 244.115}
+{"t": 1791269541.9587438, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 244.382}
+{"t": 1791269542.2254388, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 244.648}
+{"t": 1791269542.4921165, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 244.915}
+{"t": 1791269542.7588108, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 245.182}
+{"t": 1791269543.025442, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 245.448}
+{"t": 1791269543.2922034, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 245.715}
+{"t": 1791269543.558816, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 245.982}
+{"t": 1791269543.8254733, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 246.249}
+{"t": 1791269544.092159, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 246.515}
+{"t": 1791269544.3587584, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 246.782}
+{"t": 1791269544.625441, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 247.048}
+{"t": 1791269544.8921034, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 247.315}
+{"t": 1791269545.1587932, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 247.582}
+{"t": 1791269545.4254394, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 247.848}
+{"t": 1791269545.6920984, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 248.115}
+{"t": 1791269545.9587696, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 248.382}
+{"t": 1791269546.2254298, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 248.648}
+{"t": 1791269546.4920962, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 248.915}
+{"t": 1791269546.758793, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 249.182}
+{"t": 1791269547.0254304, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 249.448}
+{"t": 1791269547.2920992, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 249.715}
+{"t": 1791269547.5587597, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 249.982}
+{"t": 1791269547.825443, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 250.248}
+{"t": 1791269548.0921106, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 250.515}
+{"t": 1791269548.3587778, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 250.782}
+{"t": 1791269548.6254504, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 251.048}
+{"t": 1791269548.8921132, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 251.315}
+{"t": 1791269549.1587758, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 251.582}
+{"t": 1791269549.4254627, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 251.848}
+{"t": 1791269549.692086, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 252.115}
+{"t": 1791269549.9587698, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 252.382}
+{"t": 1791269550.2254016, "position": [-68.09155578608397, -18.724570072725392, 22.0], "status": "NO_SENSOR", "age_s": 252.648}

@@ -1,0 +1,122 @@
+{
+  "presentation_date": "2026-10-16",
+  "main_slides": 8,
+  "appendix_slides": 5,
+  "font_family": "Noto Sans KR",
+  "font_embedded": true,
+  "main_numbering": "cover unnumbered, content 01 through 07; appendix 부록1 through 부록5",
+  "plot_provenance": {
+    "plots": [
+      {
+        "plot": "docs/presentation/plots_path_planning/astar_and_recorded_odom_world_xy.png",
+        "renderer": "Matplotlib",
+        "transform": "none: original world XY, equal metre scale",
+        "series": [
+          {
+            "label": "A*",
+            "points": 38,
+            "csv": "docs/presentation/plots_path_planning/astar_and_recorded_odom_world_xy_astar.csv",
+            "csv_sha256": "06d19b4c30fa29312680d568d583045fed745cdf01615d59e94a123e3169c3ee"
+          },
+          {
+            "label": "odom",
+            "points": 6340,
+            "csv": "docs/presentation/plots_path_planning/astar_and_recorded_odom_world_xy_odom.csv",
+            "csv_sha256": "6b18fd542858073bc39757437f85e6698c338d588ac27ae6be4053e91d835749"
+          }
+        ]
+      },
+      {
+        "plot": "docs/presentation/plots_path_planning/selected_prediction_world_xy.png",
+        "renderer": "Matplotlib",
+        "transform": "none: original world XY, equal metre scale",
+        "series": [
+          {
+            "label": "curve",
+            "points": 31,
+            "csv": "docs/presentation/plots_path_planning/selected_prediction_world_xy_curve.csv",
+            "csv_sha256": "4cd8647b352c9d481875158368935435dc64dd73678b616108d6dcebf20e50b9"
+          },
+          {
+            "label": "first",
+            "points": 16,
+            "csv": "docs/presentation/plots_path_planning/selected_prediction_world_xy_first.csv",
+            "csv_sha256": "231e608a18be92d593a945b3a9decf9b9922f8e7bf454a9bda3b5f616ede10df"
+          },
+          {
+            "label": "later",
+            "points": 16,
+            "csv": "docs/presentation/plots_path_planning/selected_prediction_world_xy_later.csv",
+            "csv_sha256": "4db269796a5b29545717bbffc5b17e656c70281457f621f01d4472a0f8b0f435"
+          }
+        ]
+      },
+      {
+        "plot": "docs/presentation/plots_path_planning/actual_map_aerial_route.png",
+        "renderer": "Matplotlib over Gazebo camera image",
+        "image": "artifacts/presentation_overhead_20261014/overhead_original_map.png",
+        "image_sha256": "6102ff1916c4989599f48cf721f3a3be47722311baa273bcacc9e1f2e721dfc6",
+        "map_sha256": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09",
+        "projection_metadata": "artifacts/presentation_overhead_20261014/map_projection.json",
+        "coordinate_mapping": "camera K and downward pose; planned route z=22m, actual full recorded XYZ",
+        "registration_scope": "camera-calibrated projection; not independently surveyed ground-control registration"
+      }
+    ],
+    "selected_plan_index": 2,
+    "selected_plan_record_time": 79306.330627379,
+    "selection_rule": "first OK velocity_rollout with abs(current_yaw_rate_rps)>0.3 and current_speed_mps>2; illustrative turning case, not a representative statistical claim",
+    "sources": {
+      "artifacts/metropolis_rollout_video_20261012/delivery_route.json": "5451356dc2f02b2d61cabad7fd496fffba26b5e0dbf9f028206fc30dd2c69077",
+      "artifacts/metropolis_rollout_video_20261012/flight_samples.json": "fa1633d8a9829523da3603b1101e1b5b5c796586122cb8d93e76a1800ce2e82f"
+    }
+  },
+  "numeric_audit": {
+    "normal_trials": 4,
+    "fault_trials": 2,
+    "primitive_samples": 56591,
+    "primitive_collision_samples": 0,
+    "mesh_overlap_samples": 0,
+    "minimum_primitive_body_clearance_m": 0.48271420707380513,
+    "maximum_normal_yaw_increment_deg": 2.0000000000000044,
+    "synthetic_selections": 612,
+    "synthetic_unsafe": 0,
+    "synthetic_per_horizon": [
+      204,
+      204,
+      204
+    ],
+    "synthetic_medians_ms": [
+      10.500314998353133,
+      25.133901501249056,
+      109.64364650135394
+    ]
+  },
+  "pdf_status": "conversion_authorized_by_user",
+  "template": "build_html_deck_compact.py:CSS with calm monochrome overrides",
+  "embedded_video": true,
+  "embedded_korean_font": true,
+  "sources": [
+    "artifacts/research_planning_20261011/global_final/global_comparison.json",
+    "artifacts/research_planning_20261011/final_stack_v3/research_regression.json",
+    "artifacts/metropolis_rollout_video_20261012/flight_samples.json",
+    "artifacts/metropolis_rollout_video_20261012/metropolis_planning_evidence.mp4"
+  ],
+  "normal_flights": 4,
+  "expected_fault_outcomes": 2,
+  "normal_trials_per_goal": 1,
+  "titles": [
+    "종합설계 · 경로설정",
+    "발표 흐름과 출발한 의문",
+    "답: 지도·관측을 다음 위치·방향 명령으로 연결한다",
+    "A*가 출발·목표에서 전체 경로를 자동 생성한다",
+    "1초 앞의 2스텝을 평가하고 첫 명령만 실행한다",
+    "시험한 네 코스에서 도착·궤적 검사를 통과했다",
+    "비행 영상: 예측과 실제 궤적을 함께 확인",
+    "경로는 자동 생성·갱신하며, 검증은 시험한 조건에 한정된다",
+    "왜 A*와 주변 재계획을 결합했는가?",
+    "예측한 움직임을 실제 다음 좌표로 연결",
+    "수치의 근거와 후보 선택 비용",
+    "실패를 보존하고 최종 버전을 분리",
+    "핵심 의문에 대한 구현과 근거"
+  ]
+}

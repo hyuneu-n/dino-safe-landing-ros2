@@ -1,0 +1,163 @@
+{
+  "layout": "metropolis",
+  "seed": 0,
+  "start_xy": [
+    -210.0,
+    -88.0
+  ],
+  "target_xy": [
+    70.0,
+    -104.0
+  ],
+  "waypoints_xy": [
+    [
+      -210.0,
+      -88.0
+    ],
+    [
+      -199.57142857142858,
+      -89.71428571428571
+    ],
+    [
+      -189.14285714285714,
+      -91.42857142857143
+    ],
+    [
+      -178.71428571428572,
+      -93.14285714285714
+    ],
+    [
+      -168.28571428571428,
+      -94.85714285714286
+    ],
+    [
+      -157.85714285714286,
+      -96.57142857142857
+    ],
+    [
+      -147.42857142857144,
+      -98.28571428571428
+    ],
+    [
+      -137.0,
+      -100.0
+    ],
+    [
+      -125.5,
+      -100.22222222222223
+    ],
+    [
+      -114.0,
+      -100.44444444444444
+    ],
+    [
+      -102.5,
+      -100.66666666666667
+    ],
+    [
+      -91.0,
+      -100.88888888888889
+    ],
+    [
+      -79.5,
+      -101.11111111111111
+    ],
+    [
+      -68.0,
+      -101.33333333333333
+    ],
+    [
+      -56.5,
+      -101.55555555555556
+    ],
+    [
+      -45.0,
+      -101.77777777777777
+    ],
+    [
+      -33.5,
+      -102.0
+    ],
+    [
+      -22.0,
+      -102.22222222222223
+    ],
+    [
+      -10.5,
+      -102.44444444444444
+    ],
+    [
+      1.0,
+      -102.66666666666667
+    ],
+    [
+      12.5,
+      -102.88888888888889
+    ],
+    [
+      24.0,
+      -103.11111111111111
+    ],
+    [
+      35.5,
+      -103.33333333333333
+    ],
+    [
+      47.0,
+      -103.55555555555556
+    ],
+    [
+      58.5,
+      -103.77777777777777
+    ],
+    [
+      70.0,
+      -104.0
+    ]
+  ],
+  "selected_destination": {
+    "id": "subway_delivery",
+    "label": "써브웨이 · 도심 매장",
+    "kind": "restaurant",
+    "x": 70.0,
+    "y": -104,
+    "z": 0,
+    "note": "빌딩 1층 상가, 차양·보도·주변 도로의 좁은 배송 공간",
+    "requires_elevation_support": false,
+    "flight_validated": false,
+    "nominal_target_blocked": false,
+    "obstacles": [
+      "railing",
+      "low cargo",
+      "planter"
+    ],
+    "scan_altitude": 12
+  },
+  "global_algorithm": "astar_8_connected",
+  "global_plan": {
+    "altitude_m": 22.0,
+    "resolution_m": 1.0,
+    "obstacle_inflation_m": 1.2,
+    "cell_cover_margin_m": 0.7071067811865476,
+    "explicit_obstacles": 139,
+    "parsed_meshes": 110,
+    "altitude_active_meshes": 22,
+    "planning_bounds": [
+      [
+        -290.0,
+        -184.0
+      ],
+      [
+        150.0,
+        -8.0
+      ]
+    ],
+    "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+    "scope": "Known static SDF prior, not camera-only mapping or SLAM",
+    "status": "OK",
+    "expanded": 3100,
+    "grid_cost_m": 286.6274169979695,
+    "planning_ms": 1215.151715790853
+  },
+  "surface_z_m": 0.0
+}

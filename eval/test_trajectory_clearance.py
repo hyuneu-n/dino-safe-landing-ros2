@@ -2,7 +2,8 @@ import tempfile
 from pathlib import Path
 import unittest
 
-from eval.trajectory_clearance import audit_trajectory
+from eval.trajectory_clearance import DEFAULT_DRONE_RADIUS_M, audit_trajectory, ObstacleIndex, _signed_surface_distance
+import numpy as np
 
 
 WORLD = """<sdf version='1.6'><world name='w'>
@@ -12,6 +13,22 @@ WORLD = """<sdf version='1.6'><world name='w'>
 
 
 class TrajectoryClearanceTest(unittest.TestCase):
+    def test_index_matches_brute_force_for_rotated_and_large_shapes(self):
+        rng = np.random.default_rng(7)
+        obstacles = [dict(name=str(i), kind='box', x=float(rng.uniform(-50,50)),
+                          y=float(rng.uniform(-50,50)), sx=float(rng.uniform(1,60)),
+                          sy=float(rng.uniform(1,30)), yaw=float(rng.uniform(-3,3))) for i in range(80)]
+        obstacles.append(dict(name='cylinder', kind='cylinder', x=3., y=4., radius=5.))
+        index = ObstacleIndex(obstacles)
+        for point in rng.uniform(-70,70,(100,2)):
+            expected = min((_signed_surface_distance(point,o),o['name']) for o in obstacles)
+            actual = index.nearest(point)
+            self.assertAlmostEqual(actual[0],expected[0],places=8)
+            self.assertEqual(actual[1],expected[1])
+
+    def test_default_radius_covers_propeller_envelope(self):
+        self.assertGreaterEqual(DEFAULT_DRONE_RADIUS_M, (2 * 0.21 ** 2) ** 0.5 + 0.15)
+
     def test_detects_collision_and_clear_route(self):
         with tempfile.TemporaryDirectory() as tmp:
             world = Path(tmp) / "test.world"

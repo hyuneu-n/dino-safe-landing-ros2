@@ -1,0 +1,8 @@
+{
+  "scope": "Real unchanged-city Gazebo/ROS, user map clicks and confirmed goals; no generated trajectory",
+  "trials": [],
+  "checks": [],
+  "page_errors": [],
+  "passed": false,
+  "last_stage": "real sized obstacle placement and deletion"
+}

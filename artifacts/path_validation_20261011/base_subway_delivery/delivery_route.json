@@ -1,0 +1,80 @@
+{
+  "layout": "metropolis",
+  "seed": 0,
+  "start_xy": [
+    -210.0,
+    -88.0
+  ],
+  "target_xy": [
+    70.0,
+    -104.0
+  ],
+  "waypoints_xy": [
+    [
+      -210.0,
+      -88.0
+    ],
+    [
+      -175.0,
+      -88.0
+    ],
+    [
+      -175.0,
+      -112.0
+    ],
+    [
+      -150.0,
+      -112.0
+    ],
+    [
+      -150.0,
+      -56.0
+    ],
+    [
+      -150.0,
+      0.0
+    ],
+    [
+      -90.0,
+      0.0
+    ],
+    [
+      -30.0,
+      0.0
+    ],
+    [
+      30.0,
+      0.0
+    ],
+    [
+      90.0,
+      0.0
+    ],
+    [
+      150.0,
+      0.0
+    ],
+    [
+      70.0,
+      -104.0
+    ]
+  ],
+  "selected_destination": {
+    "id": "subway_delivery",
+    "label": "써브웨이 · 도심 매장",
+    "kind": "restaurant",
+    "x": 70.0,
+    "y": -104,
+    "z": 0,
+    "note": "빌딩 1층 상가, 차양·보도·주변 도로의 좁은 배송 공간",
+    "requires_elevation_support": false,
+    "flight_validated": false,
+    "nominal_target_blocked": false,
+    "obstacles": [
+      "railing",
+      "low cargo",
+      "planter"
+    ],
+    "scan_altitude": 12
+  }
+}

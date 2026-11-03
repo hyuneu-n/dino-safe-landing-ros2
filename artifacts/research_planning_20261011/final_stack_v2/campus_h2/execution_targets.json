@@ -1,0 +1,10 @@
+{
+  "eligible_previews": 398,
+  "matched_actual_pose_commands": 398,
+  "unmatched_previews": 0,
+  "missing_command_window": 0,
+  "maximum_nearest_command_xy_error_m": 0.0,
+  "tolerance_m": 1e-06,
+  "command_window_sec": 0.15,
+  "scope": "ROS /mission/setpoint XY vs next-tick preview, not milestone1; gated/stopped previews and transport loss remain unmatched. Actual odom clearance is audited separately."
+}

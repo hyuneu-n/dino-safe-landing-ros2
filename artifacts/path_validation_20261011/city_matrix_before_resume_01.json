@@ -1,0 +1,90 @@
+{
+  "completed": 2,
+  "planned": 11,
+  "runs": [
+    {
+      "label": "base_a22",
+      "configuration": "base",
+      "overrides": {},
+      "ahead": 22,
+      "destination": "mcdonalds_delivery",
+      "exit_code": 0,
+      "mesh_audit_exit_code": 0,
+      "overall_passed": true,
+      "world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+      "goal": [
+        172.0,
+        68.0
+      ],
+      "elapsed_sec": 120.82658024999546,
+      "final_position": [
+        171.84955005054778,
+        67.29502856342936,
+        0.45999651535044456
+      ],
+      "goal_distance_m": 0.7208466644652353,
+      "trajectory_collision_samples": 0,
+      "trajectory_sample_count": 10228,
+      "minimum_horizontal_surface_clearance_m": 2.6833450140573114,
+      "geometry_scope": "Explicit SDF boxes/cylinders only, excludes model:// included meshes; conservative vertical quantization. Not a complete landing-surface or physics validation.",
+      "source_files": [
+        "flight_check.json",
+        "full_flight_audit.json"
+      ],
+      "mesh_surface_clear": true,
+      "mesh_overlap_samples": 0,
+      "parsed_mesh_count": 110,
+      "unsupported_mesh_count": 0,
+      "plan_ms_median": 17.841,
+      "plan_ms_p95": 23.69,
+      "status_counts": {
+        "NO_SENSOR": 8,
+        "OK": 255
+      },
+      "odom_path_length_m": 572.7574362628351,
+      "strict_passed": true
+    },
+    {
+      "label": "base_a18",
+      "configuration": "base",
+      "overrides": {},
+      "ahead": 18,
+      "destination": "mcdonalds_delivery",
+      "exit_code": 0,
+      "mesh_audit_exit_code": 0,
+      "overall_passed": true,
+      "world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+      "goal": [
+        172.0,
+        68.0
+      ],
+      "elapsed_sec": 119.57864037202671,
+      "final_position": [
+        172.02160974119727,
+        68.13503765042766,
+        0.4399983215332039
+      ],
+      "goal_distance_m": 0.13675579676063615,
+      "trajectory_collision_samples": 0,
+      "trajectory_sample_count": 10147,
+      "minimum_horizontal_surface_clearance_m": 2.774510872687511,
+      "geometry_scope": "Explicit SDF boxes/cylinders only, excludes model:// included meshes; conservative vertical quantization. Not a complete landing-surface or physics validation.",
+      "source_files": [
+        "flight_check.json",
+        "full_flight_audit.json"
+      ],
+      "mesh_surface_clear": true,
+      "mesh_overlap_samples": 0,
+      "parsed_mesh_count": 110,
+      "unsupported_mesh_count": 0,
+      "plan_ms_median": 18.794,
+      "plan_ms_p95": 26.139,
+      "status_counts": {
+        "NO_SENSOR": 8,
+        "OK": 255
+      },
+      "odom_path_length_m": 572.1565313167189,
+      "strict_passed": true
+    }
+  ]
+}

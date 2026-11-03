@@ -1,0 +1,100 @@
+{
+  "city_completed": 11,
+  "city_planned": 11,
+  "city_strict_passes": 9,
+  "parameter_groups": [
+    {
+      "name": "base",
+      "trials": 3,
+      "strict_passes": 3,
+      "median_elapsed_sec": 120.215715917,
+      "worst_goal_distance_m": 0.8053874504060392,
+      "minimum_primitive_surface_clearance_m": 2.3068429402761135,
+      "median_of_run_plan_medians_ms": 18.794,
+      "worst_run_plan_p95_ms": 27.266
+    },
+    {
+      "name": "radius08",
+      "trials": 3,
+      "strict_passes": 3,
+      "median_elapsed_sec": 120.67108906300001,
+      "worst_goal_distance_m": 0.7189151575968209,
+      "minimum_primitive_surface_clearance_m": 2.101295399693913,
+      "median_of_run_plan_medians_ms": 18.61,
+      "worst_run_plan_p95_ms": 25.25
+    },
+    {
+      "name": "grid025",
+      "trials": 3,
+      "strict_passes": 3,
+      "median_elapsed_sec": 124.23428052600002,
+      "worst_goal_distance_m": 1.079962203256491,
+      "minimum_primitive_surface_clearance_m": 2.0208024252861057,
+      "median_of_run_plan_medians_ms": 34.882999999999996,
+      "worst_run_plan_p95_ms": 45.592
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "configuration": "radius08",
+      "ahead": 18,
+      "both_strict_passed": true,
+      "elapsed_difference_sec": 0.003470792973303105,
+      "clearance_difference_m": 0.6569850365413608
+    },
+    {
+      "configuration": "radius08",
+      "ahead": 22,
+      "both_strict_passed": true,
+      "elapsed_difference_sec": -0.15549118699544806,
+      "clearance_difference_m": 0.7297652473392011
+    },
+    {
+      "configuration": "radius08",
+      "ahead": 26,
+      "both_strict_passed": true,
+      "elapsed_difference_sec": 1.1291091540000622,
+      "clearance_difference_m": -0.20554754058220048
+    },
+    {
+      "configuration": "grid025",
+      "ahead": 18,
+      "both_strict_passed": true,
+      "elapsed_difference_sec": 4.907504310973195,
+      "clearance_difference_m": 0.6569850365413608
+    },
+    {
+      "configuration": "grid025",
+      "ahead": 22,
+      "both_strict_passed": true,
+      "elapsed_difference_sec": 3.4077002760045616,
+      "clearance_difference_m": 0.7297652473392011
+    },
+    {
+      "configuration": "grid025",
+      "ahead": 26,
+      "both_strict_passed": true,
+      "elapsed_difference_sec": -0.9767106489999691,
+      "clearance_difference_m": -0.2860405149900078
+    }
+  ],
+  "synthetic_normal_trial_count": 1938,
+  "synthetic_normal_unsafe_selections": 0,
+  "synthetic_normal_selected_count": 1693,
+  "synthetic_normal_no_path_count": 245,
+  "adversarial_trial_count": 5,
+  "adversarial_unsafe_selections": 4,
+  "safety_verdict": "NOT validated for sensor failures; explicit counterexamples remain.",
+  "optimality_verdict": "Only minimum of enumerated candidates verified; bounded one-factor and 3-config city comparisons do not establish joint/global optimum.",
+  "interrupted_runs": [
+    "base_a26_interrupted_01"
+  ],
+  "limitations": [
+    "Designed finite cases are not an IID population sample; success proportions are descriptive, not a general safety probability.",
+    "Synthetic scenes assume radial-range depth; actual sensor optical-z/range convention and extrinsic/time calibration remain unverified. Synthetic and real sensor evidence are separate.",
+    "All routes share the original feeder waypoints; extra destinations extend the final leg, not independently planned global routes.",
+    "Kinematic Gazebo position commands, no dynamics/physical touchdown validation.",
+    "Mesh surface audit is conservative sampled envelope vs triangle surfaces, not initial solid containment."
+  ],
+  "overall_validation_passed": false
+}

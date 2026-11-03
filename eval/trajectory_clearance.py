@@ -9,13 +9,19 @@ import xml.etree.ElementTree as ET
 import numpy as np
 
 
+# delivery_drone 모델의 모터 중심은 (±0.21, ±0.21)m이고 프로펠러 반경은
+# 0.15m다. 따라서 수평면에서 모든 프로펠러를 감싸는 최소 원의 반경은
+# hypot(0.21, 0.21) + 0.15 = 0.44698...m다. 감사에서는 0.45m로 올림한다.
+DEFAULT_DRONE_RADIUS_M = 0.45
+
+
 def _pose(text):
     values = [float(v) for v in (text or "0 0 0 0 0 0").split()]
     return (values + [0.0] * 6)[:6]
 
 
 def load_obstacles(world_path, flight_z=22.0, drone_half_height=0.25):
-    root = ET.parse(world_path)
+    root = world_path if isinstance(world_path, ET.ElementTree) else ET.parse(world_path)
     obstacles = []
     for model in root.findall(".//world/model"):
         if model.get("name") == "delivery_drone":
@@ -71,7 +77,27 @@ def sample_trajectory(positions, spacing_m=0.1):
     return np.asarray(samples, np.float32)
 
 
-def audit_trajectory(positions, world_path, flight_z=22.0, drone_radius_m=0.36,
+class ObstacleIndex:
+    """Exact nearest surface with vectorized enclosing-circle lower bounds."""
+    def __init__(self, obstacles):
+        self.obstacles = obstacles
+        self.centers = np.asarray([[o['x'], o['y']] for o in obstacles], dtype=float).reshape(-1, 2)
+        self.radii = np.asarray([o['radius'] if o['kind'] == 'cylinder' else
+                                 math.hypot(o['sx']/2, o['sy']/2) for o in obstacles])
+
+    def nearest(self, point):
+        if not self.obstacles:
+            return math.inf, None
+        lower = np.linalg.norm(self.centers - np.asarray(point[:2]), axis=1) - self.radii
+        first = int(np.argmin(lower))
+        upper = _signed_surface_distance(point, self.obstacles[first])
+        candidates = np.flatnonzero(lower <= upper + 1e-9)
+        return min((_signed_surface_distance(point, self.obstacles[int(i)]),
+                    self.obstacles[int(i)]['name']) for i in candidates)
+
+
+def audit_trajectory(positions, world_path, flight_z=22.0,
+                     drone_radius_m=DEFAULT_DRONE_RADIUS_M,
                      spacing_m=0.1):
     obstacles = load_obstacles(world_path, flight_z)
     samples = sample_trajectory(positions, spacing_m)
@@ -82,10 +108,9 @@ def audit_trajectory(positions, world_path, flight_z=22.0, drone_radius_m=0.36,
     minimum = math.inf
     nearest = None
     collision_samples = 0
+    index = ObstacleIndex(obstacles)
     for point in samples:
-        distances = [(_signed_surface_distance(point, obstacle), obstacle["name"])
-                     for obstacle in obstacles]
-        distance, name = min(distances)
+        distance, name = index.nearest(point)
         if distance < minimum:
             minimum, nearest = distance, name
         if distance < drone_radius_m:
@@ -99,4 +124,3 @@ def audit_trajectory(positions, world_path, flight_z=22.0, drone_radius_m=0.36,
         "collision_sample_count": collision_samples,
         "collision_free": collision_samples == 0,
     }
-

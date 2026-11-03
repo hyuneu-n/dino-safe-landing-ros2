@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "faults": [
+    {
+      "kind": "down_inf",
+      "start": 1563991.176519763,
+      "end": null,
+      "settle_sec": 0.35,
+      "measured_window_sec": 29.629270632052794,
+      "odom_samples": 1479,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 59,
+      "hold_verified": true
+    }
+  ],
+  "final_mission": "ABORTED HOLD \u2014 NO_FRESH_GOAL_BOUNDED_TARGET",
+  "scope": "Actual camera -> controlled relay -> real controller and Gazebo odom. Not physical hardware corruption.",
+  "replay_detection_budget_sec": "0.8s source timeout + 0.25s replan; measure after 1.25s, not instant stop."
+}

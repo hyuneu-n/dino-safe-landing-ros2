@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "cruise_orientation_pairs": 7369,
+  "max_odom_yaw_increment_deg": 2.0000000000000284,
+  "p95_odom_yaw_increment_deg": 0.9333333333333431,
+  "commanded_yaw_rate_max_deg_s": 59.99999999999999,
+  "rollout_plan_count": 433,
+  "predicted_segments": [
+    2
+  ],
+  "horizon_sec": [
+    1.0
+  ],
+  "scope": "Actual Gazebo odom and logged command states; irregular callback timing, normal cruise and stop events included; no force/wind model. 5deg visual-jump policy, not optimum."
+}

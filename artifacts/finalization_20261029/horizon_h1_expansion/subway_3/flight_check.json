@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+  "goal": [
+    70.0,
+    -104.0
+  ],
+  "elapsed_sec": 83.49160710605793,
+  "final_mission": "LANDED",
+  "arrival_tolerance_m": 2.0,
+  "final_position": [
+    69.93886276102694,
+    -105.05263987961794,
+    0.39999912261962967
+  ],
+  "goal_distance_m": 1.0544138078341563,
+  "placed": {
+    "name": "dashboard_obstacle_7a8cd4a20a12_1",
+    "x": -188.0,
+    "y": -88.0,
+    "width": 3.0,
+    "height": 32.0,
+    "status": "active"
+  },
+  "nearby_placement_rejected": true,
+  "depth_before_m": [
+    71.72501373291016,
+    71.72501373291016,
+    71.72501373291016,
+    71.72501373291016,
+    71.72501373291016
+  ],
+  "depth_after_m": [
+    71.68661499023438,
+    71.53062438964844,
+    19.518028259277344,
+    19.226106643676758,
+    18.64438819885254,
+    17.967506408691406,
+    17.375988006591797,
+    68.47581481933594,
+    67.7359390258789,
+    66.94434356689453
+  ],
+  "depth_obstacle_seen": true,
+  "turning_plans_after_spawn": 68,
+  "cruise_trajectory_audit": {
+    "explicit_obstacle_count": 136,
+    "trajectory_sample_count": 4254,
+    "minimum_surface_clearance_m": 2.1402095987043035,
+    "nearest_obstacle": "dashboard_obstacle_7a8cd4a20a12_1",
+    "drone_radius_m": 0.45,
+    "collision_sample_count": 0,
+    "collision_free": true
+  },
+  "dynamic_obstacle_surface_clearance_m": 2.1402095987043035,
+  "dynamic_obstacle_collision_samples": 0,
+  "clear_result": {
+    "ok": true,
+    "deleted": [
+      "dashboard_obstacle_7a8cd4a20a12_1"
+    ],
+    "failures": []
+  },
+  "limitation": "Cruise audit covers explicit SDF box/cylinder geometry; included meshes and landing-surface safety are not fully audited."
+}

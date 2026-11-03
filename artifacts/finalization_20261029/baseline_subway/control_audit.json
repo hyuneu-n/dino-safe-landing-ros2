@@ -1,0 +1,65 @@
+{
+  "scope": "Actual odom XY displacement / observer wall dt, not aerodynamic airspeed. Cruise includes safety holds and in-place turns.",
+  "cruise_odom_pairs": 2834,
+  "odom_wall_interval_s": {
+    "count": 2834,
+    "median": 0.020001398981548846,
+    "p95": 0.02053398545831442,
+    "maximum": 0.02419728203676641
+  },
+  "observed_xy_speed_wall_mps": {
+    "count": 2834,
+    "median": 3.3429343096995865,
+    "p95": 13.404764335009153,
+    "maximum": 26.43253018409516
+  },
+  "yaw_increment_deg": {
+    "count": 2834,
+    "median": 0.0,
+    "p95": 0.8666666666666667,
+    "maximum": 2.0000000000000044
+  },
+  "cruise_low_translation_wall_s": 25.509799838531762,
+  "stationary_definition": "XY/Z displacement <0.001m and yaw change <0.0001rad; long event threshold 0.15 wall seconds. Distinguish odom oversampling from actual holds.",
+  "stationary_events_ge_150ms": [
+    {
+      "duration_s": 0.3600834528915584,
+      "reasons": [
+        "CRUISE H2 wp2/25 cost=0.31",
+        "CRUISE H2 wp2/25 cost=0.34",
+        "CRUISE H2 wp2/25 cost=0.44"
+      ]
+    },
+    {
+      "duration_s": 0.18056390201672912,
+      "reasons": [
+        "CRUISE H2 wp2/25 cost=0.37"
+      ]
+    },
+    {
+      "duration_s": 0.2800518998410553,
+      "reasons": [
+        "CRUISE H2 wp3/25 cost=0.43"
+      ]
+    },
+    {
+      "duration_s": 0.3401107210665941,
+      "reasons": [
+        "CRUISE H2 wp9/25 cost=0.39",
+        "CRUISE H2 wp9/25 cost=0.41"
+      ]
+    },
+    {
+      "duration_s": 0.20016872812993824,
+      "reasons": [
+        "CRUISE H2 wp9/25 cost=0.42",
+        "CRUISE H2 wp9/25 cost=0.43"
+      ]
+    }
+  ],
+  "status_counts": {
+    "NO_PATH": 6,
+    "NO_SENSOR": 1,
+    "OK": 173
+  }
+}

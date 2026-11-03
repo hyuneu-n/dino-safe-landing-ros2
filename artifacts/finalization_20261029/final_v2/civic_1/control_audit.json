@@ -1,0 +1,62 @@
+{
+  "scope": "Actual odom XY displacement / observer wall dt, not aerodynamic airspeed. Cruise includes safety holds and in-place turns.",
+  "cruise_odom_pairs": 2745,
+  "odom_wall_interval_s": {
+    "count": 2745,
+    "median": 0.019997074035927653,
+    "p95": 0.020575806312263013,
+    "maximum": 0.0259544278960675
+  },
+  "observed_xy_speed_wall_mps": {
+    "count": 2745,
+    "median": 4.006955872736148,
+    "p95": 16.05060107451231,
+    "maximum": 30.463665272449543
+  },
+  "yaw_increment_deg": {
+    "count": 2745,
+    "median": 0.0,
+    "p95": 0.6191999999999952,
+    "maximum": 1.3439999999999768
+  },
+  "cruise_low_translation_wall_s": 22.088003270793706,
+  "stationary_definition": "XY/Z displacement <0.001m and yaw change <0.0001rad; long event threshold 0.15 wall seconds. Distinguish odom oversampling from actual holds.",
+  "stationary_events_ge_150ms": [],
+  "status_counts": {
+    "NO_SENSOR": 1,
+    "OK": 164
+  },
+  "control_events": 15586,
+  "commands": 3334,
+  "command_ack_ms": {
+    "count": 3333,
+    "median": 5.583588033914566,
+    "p95": 8.957087062299246,
+    "maximum": 34.6724868286401
+  },
+  "command_failures": 0,
+  "command_unacknowledged": 1,
+  "integration_dt_s": {
+    "count": 3333,
+    "median": 0.03999999999999915,
+    "p95": 0.04000000000000625,
+    "maximum": 0.08000000000000185
+  },
+  "tick_compute_ms": {
+    "count": 3333,
+    "median": 0.9157098829746246,
+    "p95": 3.9358706213533634,
+    "maximum": 16.740388004109263
+  },
+  "measured_xy_speed_sim_mps": {
+    "count": 2752,
+    "median": 4.000000000000066,
+    "p95": 16.00000000000045,
+    "maximum": 30.08000000000192
+  },
+  "gate_counts": {
+    "WAIT_SERVICE": 2,
+    "WAIT_ODOM": 0,
+    "STALE_ODOM": 27
+  }
+}

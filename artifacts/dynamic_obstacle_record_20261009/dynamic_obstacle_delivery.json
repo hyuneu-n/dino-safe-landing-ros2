@@ -1,0 +1,23 @@
+{
+  "kind": "autonomous_delivery_chase_camera",
+  "autonomous_flight": true,
+  "destination": "Live obstacle injection / H2",
+  "completed": true,
+  "duration_seconds": 107.46666666666667,
+  "fps": 15,
+  "frames": 1612,
+  "final_mission_status": "LANDED",
+  "final_odom": [
+    148.75405788704288,
+    -1.6329656219498392,
+    0.3
+  ],
+  "phase_frame_counts": {
+    "TAKEOFF": 16,
+    "CRUISE": 608,
+    "ARRIVE": 313,
+    "SCAN": 120,
+    "DESCEND": 508,
+    "LANDED": 47
+  }
+}

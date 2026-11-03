@@ -8,6 +8,7 @@ source /usr/share/gazebo/setup.sh 2>/dev/null || true
 SL="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 SEED="${1:-0}"
 MODE="${2:-demo}"
+[[ "$SEED" == 0 ]] || { echo "사용자 비행 데모는 기존 metropolis_seed0 맵만 사용합니다."; exit 2; }
 export GAZEBO_MODEL_DATABASE_URI="http://127.0.0.1:9"
 export GAZEBO_MODEL_PATH="$HOME/.gazebo/models:${GAZEBO_MODEL_PATH:-}"
 mkdir -p "$SL/logs" "$SL/frames" "$SL/worlds/generated"
@@ -16,13 +17,24 @@ mkdir -p "$GAZEBO_LOG_PATH"
 TS=$(date +%Y%m%d_%H%M%S)
 LOG="$SL/logs/city_$TS.log"
 WORLD="$SL/worlds/generated/metropolis_seed${SEED}.world"
-export WAYPOINTS_FILE="$SL/worlds/generated/metropolis_seed${SEED}.waypoints.json"
+MANIFEST="$SL/worlds/generated/metropolis_seed${SEED}.waypoints.json"
+[[ -f "$WORLD" && -f "$MANIFEST" ]] || { echo "기존 맵/manifest가 없습니다. 자동 재생성하지 않습니다."; exit 2; }
+export GLOBAL_PLANNER_WORLD="$WORLD"
+export LOCAL_PLANNER_ALGORITHM="${LOCAL_PLANNER_ALGORITHM:-velocity_rollout}"
 export LOCAL_PLANNER_MODE="${LOCAL_PLANNER_MODE:-multistep}"
 export LOCAL_PLANNER_HORIZON="${LOCAL_PLANNER_HORIZON:-2}"
 export LOCAL_PLANNER_LOG="${LOCAL_PLANNER_LOG:-$SL/logs/planner_$TS.jsonl}"
 export FRAMES_DIR="$SL/frames/city_$TS"
 mkdir -p "$FRAMES_DIR"
-python3 "$SL/worlds/generate_metropolis.py" --seed "$SEED" --out "$WORLD" | tee "$LOG"
+sha256sum "$WORLD" "$MANIFEST" > "$SL/logs/city_${TS}_map.sha256"
+if [[ "$MODE" != world ]]; then
+  export WAYPOINTS_FILE="$SL/logs/city_${TS}_route.json"
+  DESTINATION="${CITY_DESTINATION:-mcdonalds_delivery}"
+  python3 "$SL/eval/prepare_delivery_route.py" "$MANIFEST" "$DESTINATION" "$WAYPOINTS_FILE" --world "$WORLD" > "$LOG"
+  read -r CITY_TARGET_X CITY_TARGET_Y CITY_SURFACE_Z < <(python3 -c 'import json,sys; d=json.load(open(sys.argv[1])); print(*d["target_xy"],d["surface_z_m"])' "$WAYPOINTS_FILE")
+  export LANDING_TARGET_X="$CITY_TARGET_X" LANDING_TARGET_Y="$CITY_TARGET_Y" LANDING_SURFACE_Z="$CITY_SURFACE_Z"
+  export LANDING_ORIGIN_CLEARANCE="${LANDING_ORIGIN_CLEARANCE:-0.35}"
+fi
 
 # Only processes started by this invocation are stopped on exit.
 PIDS=()
@@ -70,7 +82,7 @@ if [[ "$MODE" != norviz ]]; then
   rviz2 -d "$SL/demo.rviz" >> "$LOG" 2>&1 &
   PIDS+=("$!")
 fi
-echo "기본 미션: 물류창고 (-210, -88) → 도심 대로 → East Gate (150, 0). 종료: Ctrl+C"
+echo "미션: 기존 도시 · A* 생성 경로 → $DESTINATION. 종료: Ctrl+C"
 echo "지역 경로 계획: mode=$LOCAL_PLANNER_MODE horizon=$LOCAL_PLANNER_HORIZON 로그=$LOCAL_PLANNER_LOG"
 echo "목적지 좌표와 구역 정보: $WAYPOINTS_FILE"
 wait

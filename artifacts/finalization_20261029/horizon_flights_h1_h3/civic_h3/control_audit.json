@@ -1,0 +1,220 @@
+{
+  "scope": "Actual odom XY displacement / observer wall dt, not aerodynamic airspeed. Cruise includes safety holds and in-place turns.",
+  "cruise_odom_pairs": 5286,
+  "odom_wall_interval_s": {
+    "count": 5286,
+    "median": 0.020009134546853602,
+    "p95": 0.02063071500742808,
+    "maximum": 0.04383377591148019
+  },
+  "observed_xy_speed_wall_mps": {
+    "count": 5286,
+    "median": 1.4122921939792121,
+    "p95": 10.164597821936363,
+    "maximum": 18.4069123590671
+  },
+  "yaw_increment_deg": {
+    "count": 5286,
+    "median": 0.0,
+    "p95": 0.480000000000025,
+    "maximum": 2.3040000000003444
+  },
+  "cruise_low_translation_wall_s": 48.02806319342926,
+  "stationary_definition": "XY/Z displacement <0.001m and yaw change <0.0001rad; long event threshold 0.15 wall seconds. Distinguish odom oversampling from actual holds.",
+  "stationary_events_ge_150ms": [
+    {
+      "duration_s": 0.23202996118925512,
+      "reasons": [
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.1604451290331781,
+      "reasons": [
+        "CRUISE H3 wp7/26 cost=0.21",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.1596803399734199,
+      "reasons": [
+        "CRUISE H3 wp7/26 cost=0.19",
+        "CRUISE H3 wp7/26 cost=0.28",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.21987048699520528,
+      "reasons": [
+        "CRUISE H3 wp8/26 cost=0.27",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.16037592105567455,
+      "reasons": [
+        "CRUISE H3 wp8/26 cost=0.19",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.2600989800412208,
+      "reasons": [
+        "CRUISE H3 wp9/26 cost=0.27",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.15997262601740658,
+      "reasons": [
+        "CRUISE H3 wp9/26 cost=0.28",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.15988443908281624,
+      "reasons": [
+        "CRUISE H3 wp9/26 cost=0.38",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.16122000198811293,
+      "reasons": [
+        "CRUISE H3 wp10/26 cost=0.28",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.22048510517925024,
+      "reasons": [
+        "CRUISE H3 wp10/26 cost=0.25",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.26014659786596894,
+      "reasons": [
+        "CRUISE H3 wp10/26 cost=0.24",
+        "CRUISE H3 wp10/26 cost=0.25",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.20043284306302667,
+      "reasons": [
+        "CRUISE H3 wp10/26 cost=0.24",
+        "CRUISE H3 wp10/26 cost=0.26",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.16109494282864034,
+      "reasons": [
+        "CRUISE H3 wp10/26 cost=0.27",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.25996703398413956,
+      "reasons": [
+        "CRUISE H3 wp10/26 cost=0.27",
+        "CRUISE H3 wp10/26 cost=0.29",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.1600535900797695,
+      "reasons": [
+        "CRUISE H3 wp10/26 cost=0.29",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.20022364519536495,
+      "reasons": [
+        "CRUISE H3 wp11/26 cost=0.18",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.16162556409835815,
+      "reasons": [
+        "CRUISE H3 wp14/26 cost=0.33"
+      ]
+    },
+    {
+      "duration_s": 0.2201464029494673,
+      "reasons": [
+        "CRUISE H3 wp19/26 cost=0.27",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.26170194311998785,
+      "reasons": [
+        "CRUISE H3 wp21/26 cost=0.26",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.16060016094706953,
+      "reasons": [
+        "CRUISE H3 wp22/26 cost=0.29",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.2600952931679785,
+      "reasons": [
+        "CRUISE H3 wp22/26 cost=0.11",
+        "CRUISE H3 wp22/26 cost=0.29",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    },
+    {
+      "duration_s": 0.1597632511984557,
+      "reasons": [
+        "CRUISE H3 wp22/26 cost=0.26",
+        "CRUISE STOP \u2014 NO_SENSOR"
+      ]
+    }
+  ],
+  "status_counts": {
+    "NO_SENSOR": 1,
+    "OK": 207
+  },
+  "control_events": 22874,
+  "commands": 4884,
+  "command_ack_ms": {
+    "count": 4883,
+    "median": 6.168147083371878,
+    "p95": 9.635891229845575,
+    "maximum": 939.6014038939029
+  },
+  "command_failures": 0,
+  "command_unacknowledged": 1,
+  "integration_dt_s": {
+    "count": 4883,
+    "median": 0.03999999999999204,
+    "p95": 0.040000000000020464,
+    "maximum": 0.1
+  },
+  "tick_compute_ms": {
+    "count": 4883,
+    "median": 0.9454030077904463,
+    "p95": 2.701754984445865,
+    "maximum": 22.05575886182487
+  },
+  "measured_xy_speed_sim_mps": {
+    "count": 5288,
+    "median": 1.4399999999990798,
+    "p95": 10.239999999999673,
+    "maximum": 18.599999999986867
+  },
+  "gate_counts": {
+    "WAIT_SERVICE": 34,
+    "WAIT_ODOM": 1,
+    "STALE_ODOM": 0
+  }
+}

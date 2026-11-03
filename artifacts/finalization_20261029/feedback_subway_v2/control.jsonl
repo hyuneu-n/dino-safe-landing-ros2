@@ -1,0 +1,56 @@
+{"event": "STALE_ODOM", "wall": 1242533.374359696, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.407783579, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.440982368, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.474381476, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.507676716, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.541063261, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.574277627, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.607714305, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.640971124, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.67431674, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.707679688, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.741073337, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.774318401, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.807640883, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.841008882, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.874363425, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.90765653, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.941010145, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242533.974328347, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242534.00764158, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242534.040992067, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242534.074358251, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242534.107658854, "state": "TAKEOFF"}
+{"event": "STALE_ODOM", "wall": 1242534.141033454, "state": "ABORTED"}
+{"event": "STALE_ODOM", "wall": 1242534.174311482, "state": "ABORTED"}
+{"event": "STALE_ODOM", "wall": 1242534.207656106, "state": "ABORTED"}
+{"event": "STALE_ODOM", "wall": 1242534.240960955, "state": "ABORTED"}
+{"event": "ODOM", "wall": 1242534.244848929, "state": "ABORTED", "stamp": 12.764, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1242534.264940105, "state": "ABORTED", "stamp": 12.784, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1242534.27456324, "state": "ABORTED", "sequence": 1, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03333333333333333}
+{"event": "TICK", "wall": 1242534.275157489, "state": "ABORTED", "dt": 0.03333333333333333, "elapsed_ms": 0.8369400165975094, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1242534.284944825, "state": "ABORTED", "stamp": 12.804, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1242534.2878324, "state": "ABORTED", "sequence": 1, "success": true, "message": ""}
+{"event": "COMMAND", "wall": 1242534.312429211, "state": "ABORTED", "sequence": 2, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1242534.312892661, "state": "ABORTED", "dt": 0.019999999999999574, "elapsed_ms": 0.6316890940070152, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1242534.317577537, "state": "ABORTED", "stamp": 12.824, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1242534.329258879, "state": "ABORTED", "stamp": 12.844, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1242534.334416737, "state": "ABORTED", "sequence": 2, "success": true, "message": ""}
+{"event": "COMMAND", "wall": 1242534.345098733, "state": "ABORTED", "sequence": 3, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.03999999999999915}
+{"event": "TICK", "wall": 1242534.345489445, "state": "ABORTED", "dt": 0.03999999999999915, "elapsed_ms": 0.5367288831621408, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1242534.356616256, "state": "ABORTED", "stamp": 12.864, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1242534.360519789, "state": "ABORTED", "sequence": 3, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1242534.373477283, "state": "ABORTED", "stamp": 12.884, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1242534.375851652, "state": "ABORTED", "sequence": 4, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1242534.37645588, "state": "ABORTED", "dt": 0.040000000000000924, "elapsed_ms": 1.303104916587472, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1242534.385618643, "state": "ABORTED", "sequence": 4, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1242534.393040365, "state": "ABORTED", "stamp": 12.904, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1242534.407957674, "state": "ABORTED", "sequence": 5, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.019999999999999574}
+{"event": "TICK", "wall": 1242534.408470147, "state": "ABORTED", "dt": 0.019999999999999574, "elapsed_ms": 0.7603440899401903, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "ODOM", "wall": 1242534.414018975, "state": "ABORTED", "stamp": 12.924, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1242534.414559184, "state": "ABORTED", "sequence": 5, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1242534.433471481, "state": "ABORTED", "stamp": 12.944, "pose": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND", "wall": 1242534.44125371, "state": "ABORTED", "sequence": 6, "target": [-210.0, -88.0, 7.0, 0.0], "measured": [-210.0, -88.0, 7.0], "dt": 0.040000000000000924}
+{"event": "TICK", "wall": 1242534.441777124, "state": "ABORTED", "dt": 0.040000000000000924, "elapsed_ms": 0.7744410540908575, "position": [-210.0, -88.0, 7.0], "command": [-210.0, -88.0, 7.0, 0.0]}
+{"event": "COMMAND_ACK", "wall": 1242534.448440657, "state": "ABORTED", "sequence": 6, "success": true, "message": ""}
+{"event": "ODOM", "wall": 1242534.452917921, "state": "ABORTED", "stamp": 12.964, "pose": [-210.0, -88.0, 7.0, 0.0]}

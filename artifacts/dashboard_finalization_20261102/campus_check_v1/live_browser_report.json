@@ -1,0 +1,16 @@
+{
+  "scope": "Live HTTP responses from actual ROS dashboard/Gazebo; no trajectory interpolation",
+  "viewport": [
+    1920,
+    1080
+  ],
+  "recording": false,
+  "frames": {},
+  "page_errors": [],
+  "console_errors": [],
+  "started_wall": 1793615088.039907,
+  "live_checks": {},
+  "samples": 19,
+  "destination_clicked_wall": 1793615117.4996574,
+  "finished_wall": 1793615121.3129237
+}

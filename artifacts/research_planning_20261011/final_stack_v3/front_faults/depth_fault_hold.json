@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "faults": [
+    {
+      "kind": "nan",
+      "start": 57327.086865776,
+      "end": 57328.875553563,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.2886877869968885,
+      "odom_samples": 64,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 13,
+      "hold_verified": true
+    },
+    {
+      "kind": "zero",
+      "start": 57330.906832557,
+      "end": 57332.87862186,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.471789303002879,
+      "odom_samples": 73,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 15,
+      "hold_verified": true
+    },
+    {
+      "kind": "inf",
+      "start": 57334.900422795,
+      "end": 57336.879462375,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.479039580000972,
+      "odom_samples": 74,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 15,
+      "hold_verified": true
+    },
+    {
+      "kind": "partial_nan",
+      "start": 57338.881077835,
+      "end": 57340.87968252,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.498604684995371,
+      "odom_samples": 75,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 15,
+      "hold_verified": true
+    },
+    {
+      "kind": "partial_inf",
+      "start": 57342.902217605,
+      "end": 57344.901950828,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.4997332230050233,
+      "odom_samples": 75,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 15,
+      "hold_verified": true
+    },
+    {
+      "kind": "replay",
+      "start": 57346.883555539,
+      "end": 57348.884179366,
+      "settle_sec": 1.25,
+      "measured_window_sec": 0.6006238269983442,
+      "odom_samples": 30,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 2,
+      "hold_verified": true
+    }
+  ],
+  "final_mission": "LANDED",
+  "scope": "Actual camera -> controlled relay -> real controller and Gazebo odom. Not physical hardware corruption.",
+  "replay_detection_budget_sec": "0.8s source timeout + 0.25s replan; measure after 1.25s, not instant stop."
+}

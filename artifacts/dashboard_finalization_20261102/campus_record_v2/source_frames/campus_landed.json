@@ -1,0 +1,107 @@
+{
+  "path": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/campus_landed.png",
+  "wall": 1793616183.8926907,
+  "state_sample_wall": 1793616183.4026961,
+  "mission": "LANDED",
+  "position": [
+    340.3080687083265,
+    330.0703355055218,
+    12.410002212524413
+  ],
+  "distance_to_nominal_target_m": 0.3159959056490745,
+  "health": {
+    "odom": {
+      "state": "ok",
+      "age_s": 0.002,
+      "reason": null,
+      "source_stamp": 231.876
+    },
+    "mission": {
+      "state": "ok",
+      "age_s": 0.014,
+      "reason": null,
+      "source_stamp": null
+    },
+    "planning": {
+      "state": "stale",
+      "age_s": 40.716,
+      "reason": null,
+      "source_stamp": null
+    },
+    "front_depth": {
+      "state": "ok",
+      "age_s": 0.212,
+      "reason": null,
+      "source_stamp": 231.32
+    },
+    "down_depth": {
+      "state": "ok",
+      "age_s": 0.211,
+      "reason": null,
+      "source_stamp": 231.32
+    },
+    "chase": {
+      "state": "ok",
+      "age_s": 0.205,
+      "reason": null,
+      "source_stamp": 231.32
+    },
+    "landing": {
+      "state": "stale",
+      "age_s": 220.481,
+      "reason": null,
+      "source_stamp": 0.0
+    },
+    "candidates": {
+      "state": "stale",
+      "age_s": 40.719,
+      "reason": null,
+      "source_stamp": null
+    },
+    "selected_path": {
+      "state": "stale",
+      "age_s": 40.717,
+      "reason": null,
+      "source_stamp": 1793616142.6550093
+    },
+    "costmap": {
+      "state": "stale",
+      "age_s": 40.775,
+      "reason": null,
+      "source_stamp": 1793616142.6550093
+    },
+    "setpoint": {
+      "state": "ok",
+      "age_s": 0.009,
+      "reason": null,
+      "source_stamp": 1793616183.3889368
+    },
+    "landing_status": {
+      "state": "ok",
+      "age_s": 0.357,
+      "reason": null,
+      "source_stamp": null
+    }
+  },
+  "viewport": [
+    1920,
+    1080
+  ],
+  "motion": {
+    "speed_mps": 0.005728146422860405,
+    "yaw_rad": 0.42185931078433975,
+    "speed_window_s": 0.3199999999999932,
+    "speed_source": "measured_odom_position_deltas"
+  },
+  "source": "Native browser screenshot; live Gazebo camera + ROS telemetry",
+  "route_world_sha256": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09",
+  "chase": {
+    "jpeg": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/campus_landed_chase.jpg",
+    "png": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_record_v2/source_frames/campus_landed_chase.png",
+    "size": [
+      640,
+      400
+    ],
+    "source": "Native resolution ROS camera/overlay encoded by backend JPEG quality82, decoded without resize"
+  }
+}

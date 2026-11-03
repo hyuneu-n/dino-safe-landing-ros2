@@ -1,0 +1,68 @@
+[
+  {
+    "label": "base_a22",
+    "collision_free": true,
+    "samples": 10229,
+    "collision_samples": 0
+  },
+  {
+    "label": "base_a18",
+    "collision_free": true,
+    "samples": 10148,
+    "collision_samples": 0
+  },
+  {
+    "label": "base_a26",
+    "collision_free": true,
+    "samples": 10174,
+    "collision_samples": 0
+  },
+  {
+    "label": "radius08_a22",
+    "collision_free": true,
+    "samples": 10162,
+    "collision_samples": 0
+  },
+  {
+    "label": "radius08_a18",
+    "collision_free": true,
+    "samples": 10127,
+    "collision_samples": 0
+  },
+  {
+    "label": "radius08_a26",
+    "collision_free": true,
+    "samples": 10204,
+    "collision_samples": 0
+  },
+  {
+    "label": "grid025_a22",
+    "collision_free": true,
+    "samples": 10504,
+    "collision_samples": 0
+  },
+  {
+    "label": "grid025_a18",
+    "collision_free": true,
+    "samples": 10480,
+    "collision_samples": 0
+  },
+  {
+    "label": "grid025_a26",
+    "collision_free": true,
+    "samples": 10238,
+    "collision_samples": 0
+  },
+  {
+    "label": "base_civic_plaza",
+    "collision_free": true,
+    "samples": 10569,
+    "collision_samples": 0
+  },
+  {
+    "label": "base_subway_delivery",
+    "collision_free": true,
+    "samples": 11908,
+    "collision_samples": 0
+  }
+]

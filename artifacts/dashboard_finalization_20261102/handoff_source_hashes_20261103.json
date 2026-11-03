@@ -1,0 +1,10 @@
+{
+  "mission_controller.py": "3b5be257b83a62f45798e5ae78224db22c61de3198232ab3067324e6d757d628",
+  "mission_goal.py": "81938f337480c5d8db919f98d2f7168da0c8e73e79e4572c3c4c9b2f646163a6",
+  "landing_detector.py": "a3a2bf41fe5dd0777110267b4d76c6e4c88b8ab9a12989be0e35e97e25cef826",
+  "dashboard/city_map.py": "52ebb18e040cbabdfab2412dbf68ee27c6bae214575eae8c75a0f176782cf91a",
+  "dashboard/telemetry.py": "9f59a6bbba606a350aa14fbb34934d5b2a79329f83b088b557420692a95aa86a",
+  "dashboard/map.js": "7b9c679e4711fde255a5b90b13eea3bc8e48030c429ed7e40574828c85f1b831",
+  "dashboard/app.js": "f8f732b98eee9cc3e139452a4da3a57c004b8ec167b8db61477c6af48f512766",
+  "docs/FINAL_HANDOFF_20261103.md": "d4a61d189c66a1c1e9e1e0056f04f3d5d6b981af576e332dae24ab3838c4a3ce"
+}

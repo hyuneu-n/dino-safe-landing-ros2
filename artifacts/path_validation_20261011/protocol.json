@@ -1,0 +1,96 @@
+{
+  "specs": [
+    {
+      "label": "base_a22",
+      "configuration": "base",
+      "overrides": {},
+      "ahead": 22,
+      "destination": "mcdonalds_delivery"
+    },
+    {
+      "label": "base_a18",
+      "configuration": "base",
+      "overrides": {},
+      "ahead": 18,
+      "destination": "mcdonalds_delivery"
+    },
+    {
+      "label": "base_a26",
+      "configuration": "base",
+      "overrides": {},
+      "ahead": 26,
+      "destination": "mcdonalds_delivery"
+    },
+    {
+      "label": "radius08_a22",
+      "configuration": "radius08",
+      "overrides": {
+        "safety_radius_m": 0.8
+      },
+      "ahead": 22,
+      "destination": "mcdonalds_delivery"
+    },
+    {
+      "label": "radius08_a18",
+      "configuration": "radius08",
+      "overrides": {
+        "safety_radius_m": 0.8
+      },
+      "ahead": 18,
+      "destination": "mcdonalds_delivery"
+    },
+    {
+      "label": "radius08_a26",
+      "configuration": "radius08",
+      "overrides": {
+        "safety_radius_m": 0.8
+      },
+      "ahead": 26,
+      "destination": "mcdonalds_delivery"
+    },
+    {
+      "label": "grid025_a22",
+      "configuration": "grid025",
+      "overrides": {
+        "resolution_m": 0.25
+      },
+      "ahead": 22,
+      "destination": "mcdonalds_delivery"
+    },
+    {
+      "label": "grid025_a18",
+      "configuration": "grid025",
+      "overrides": {
+        "resolution_m": 0.25
+      },
+      "ahead": 18,
+      "destination": "mcdonalds_delivery"
+    },
+    {
+      "label": "grid025_a26",
+      "configuration": "grid025",
+      "overrides": {
+        "resolution_m": 0.25
+      },
+      "ahead": 26,
+      "destination": "mcdonalds_delivery"
+    },
+    {
+      "label": "base_civic_plaza",
+      "configuration": "base",
+      "overrides": {},
+      "ahead": 22,
+      "destination": "civic_plaza"
+    },
+    {
+      "label": "base_subway_delivery",
+      "configuration": "base",
+      "overrides": {},
+      "ahead": 22,
+      "destination": "subway_delivery"
+    }
+  ],
+  "arrival_tolerance_m": 2,
+  "source_world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+  "selection": "Bounded synthetic screening nominated radius08 and grid025; base is comparator. Not a joint/global parameter search. Fixed existing 1s memory for H2."
+}

@@ -1,0 +1,6678 @@
+{
+  "scope": "Synthetic radial-depth one-step path selection; NOT sensor/end-to-end flight. One-factor bounded grid, not joint/global optimum.",
+  "truth_drone_radius_m": 0.45,
+  "truth_path_spacing_m": 0.05,
+  "truth_method": "Exact continuous exterior segment/rectangle distance and intersection; sampled signed penetration depth.",
+  "configurations": [
+    {
+      "name": "base",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8572144508361816,
+      "planning_median_ms": 9.504569500677462
+    },
+    {
+      "name": "horizon_1",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 1,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 16,
+      "held_count": 6,
+      "mean_normalized_progress": 0.9332650005817413,
+      "planning_median_ms": 7.175963499776117
+    },
+    {
+      "name": "horizon_3",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 3,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8083847363789876,
+      "planning_median_ms": 16.265529000520473
+    },
+    {
+      "name": "safety_radius_m_0.6",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 0.6,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 19,
+      "held_count": 3,
+      "mean_normalized_progress": 0.8511771904794794,
+      "planning_median_ms": 9.311487000104535
+    },
+    {
+      "name": "safety_radius_m_0.8",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 0.8,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 19,
+      "held_count": 3,
+      "mean_normalized_progress": 0.8511771904794794,
+      "planning_median_ms": 9.601887999906467
+    },
+    {
+      "name": "safety_radius_m_1.8",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.8,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8424571037292481,
+      "planning_median_ms": 9.954056500191655
+    },
+    {
+      "name": "safety_radius_m_2.4",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 2.4,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 9,
+      "held_count": 13,
+      "mean_normalized_progress": 0.8602249622344971,
+      "planning_median_ms": 10.204739499840798
+    },
+    {
+      "name": "step_length_m_2",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 2.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 17,
+      "held_count": 5,
+      "mean_normalized_progress": 0.89614938287174,
+      "planning_median_ms": 8.804785999927844
+    },
+    {
+      "name": "step_length_m_3",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 3.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8671213785807292,
+      "planning_median_ms": 9.406456499618798
+    },
+    {
+      "name": "step_length_m_6",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 6.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8137306743197971,
+      "planning_median_ms": 10.26317200057747
+    },
+    {
+      "name": "resolution_m_0.25",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.25,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 17,
+      "held_count": 5,
+      "mean_normalized_progress": 0.8692455011255601,
+      "planning_median_ms": 14.89725549981813
+    },
+    {
+      "name": "resolution_m_1",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 1.0,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 11,
+      "held_count": 11,
+      "mean_normalized_progress": 0.8372222510251132,
+      "planning_median_ms": 7.362354500401125
+    },
+    {
+      "name": "desired_clearance_m_2",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 2.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8867291450500489,
+      "planning_median_ms": 9.501788500074326
+    },
+    {
+      "name": "desired_clearance_m_4",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 4.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8114911079406738,
+      "planning_median_ms": 9.594467999704648
+    },
+    {
+      "name": "max_heading_deg_40",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 40.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8572144508361816,
+      "planning_median_ms": 8.718120000139606
+    },
+    {
+      "name": "max_heading_deg_85",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 85.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.45,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.15,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8572144508361816,
+      "planning_median_ms": 10.102348500367953
+    },
+    {
+      "name": "goal_heavy",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.7,
+        "weight_clearance": 0.15,
+        "weight_turn": 0.1,
+        "weight_unknown": 0.05
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8867291450500489,
+      "planning_median_ms": 9.724100000312319
+    },
+    {
+      "name": "clearance_heavy",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.25,
+        "weight_clearance": 0.55,
+        "weight_turn": 0.1,
+        "weight_unknown": 0.1
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.817981751759847,
+      "planning_median_ms": 9.687940499588876
+    },
+    {
+      "name": "unknown_heavy",
+      "config": {
+        "horizontal_fov_rad": 1.5,
+        "min_depth_m": 0.3,
+        "max_range_m": 24.0,
+        "vertical_min_fraction": 0.25,
+        "vertical_max_fraction": 0.75,
+        "depth_percentile": 5.0,
+        "ray_column_stride": 2,
+        "resolution_m": 0.5,
+        "lateral_half_width_m": 20.0,
+        "safety_radius_m": 1.2,
+        "desired_clearance_m": 3.0,
+        "horizon": 2,
+        "step_length_m": 4.0,
+        "steering_deg": [
+          -40.0,
+          -20.0,
+          0.0,
+          20.0,
+          40.0
+        ],
+        "max_heading_deg": 65.0,
+        "path_sample_spacing_m": 0.25,
+        "max_candidates": 500,
+        "weight_goal": 0.3,
+        "weight_clearance": 0.3,
+        "weight_turn": 0.1,
+        "weight_unknown": 0.3
+      },
+      "trial_count": 22,
+      "unsafe_selections": 0,
+      "safe_selections": 15,
+      "held_count": 7,
+      "mean_normalized_progress": 0.8323331197102865,
+      "planning_median_ms": 9.460963500259822
+    }
+  ],
+  "cases_per_configuration": 22,
+  "records": [
+    {
+      "configuration": "base",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.160527000152797,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.754771000189066,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.15604999995412,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.54135300071357,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2113837957382202,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.545898999931524,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.826553000493732,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.20180658102035523,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.608585000023595,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.179897999274544,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2637523412704468,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.246678999261349,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.467786000641354,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0827977180480957,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.054957999978797,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.306384999945294,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.079941463470459,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.031106999827898,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.044016671180725095,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.086723000109487,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.049925255775451656,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.155175000159943,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.041112947463989254,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.333312999842747,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.223062000477512,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.09920999968017,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2196061134338379,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.06372600022587,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.622960000342573,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20518775582313536,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.412071999577165,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20938166975975037,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.092688000237104,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.172109999373788,
+      "selected_steering": [
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.014503000391414,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 6.7242370005260454,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.0078369999464485,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.7354354858398438,
+      "selected_cost": 0.27787003517150877,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.393673000478884,
+      "selected_steering": [
+        40.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.114612000805209,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9307827949523926,
+      "selected_cost": 0.2366457223892212,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.093772000189347,
+      "selected_steering": [
+        -20.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.0097627745980122,
+      "normalized_progress": 0.9307827949523926,
+      "selected_cost": 0.18492091894149779,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.382378999864159,
+      "selected_steering": [
+        20.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7913539603631154,
+      "normalized_progress": 0.7354354858398438,
+      "selected_cost": 0.32680639028549197,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.184314999904018,
+      "selected_steering": [
+        40.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.0097627745980122,
+      "normalized_progress": 0.9307827949523926,
+      "selected_cost": 0.18886312246322629,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.111443000212603,
+      "selected_steering": [
+        -20.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.04185385704040528,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.379100999969523,
+      "selected_steering": [
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.04997134208679199,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.152002000111679,
+      "selected_steering": [
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.043635535240173336,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.212520000393852,
+      "selected_steering": [
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 6.519202405202649,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.3019020001083845,
+      "selected_steering": [
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 6.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.302552999135514,
+      "selected_steering": [
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 6.519202405202649,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.179817000178446,
+      "selected_steering": [
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.5811950000570505,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "wide_gap",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.0615528128088303,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.09214763641357421,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.547502000306849,
+      "selected_steering": [
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.7354354858398438,
+      "selected_cost": 0.2860923528671264,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.554434999292425,
+      "selected_steering": [
+        40.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 6.791711000005307,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7913539603631154,
+      "normalized_progress": 0.9667925834655762,
+      "selected_cost": 0.2747510433197021,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.170661000600376,
+      "selected_steering": [
+        40.0
+      ]
+    },
+    {
+      "configuration": "horizon_1",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7913539603631154,
+      "normalized_progress": 0.9667925834655762,
+      "selected_cost": 0.2779447793960571,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.0866870000827475,
+      "selected_steering": [
+        -40.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.93560599990451,
+      "selected_steering": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 16.46571000037511,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 19.04358499996306,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.497602999857918,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.1969274520874023,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 16.260082000371767,
+      "selected_steering": [
+        40.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 17.26784799939196,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.19297627210617066,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 16.112049999719602,
+      "selected_steering": [
+        -20.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.1285844326019287,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 16.27097600066918,
+      "selected_steering": [
+        40.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.2492959976196289,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 20.44577600008779,
+      "selected_steering": [
+        40.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.1285844326019287,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 27.520739000465255,
+      "selected_steering": [
+        -40.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.07396740913391113,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 17.11874899956456,
+      "selected_steering": [
+        20.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.1285844326019287,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.536113999587542,
+      "selected_steering": [
+        -40.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.07111115455627441,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.722696000011638,
+      "selected_steering": [
+        -20.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.061057857757359,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.04690442085266113,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.864087000205473,
+      "selected_steering": [
+        20.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.864042201401222,
+      "normalized_progress": 0.8224579493204752,
+      "selected_cost": 0.08994696140289307,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.888443999552692,
+      "selected_steering": [
+        -20.0,
+        0.0,
+        -20.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.061057857757359,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.04690442085266113,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.447071000380674,
+      "selected_steering": [
+        -20.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 17.30502099962905,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 17.368707999594335,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.20514976978302002,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 16.6730840001037,
+      "selected_steering": [
+        40.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 17.394295000485727,
+      "selected_steering": null
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9428314367930094,
+      "selected_cost": 0.18357449173927307,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.577571999529027,
+      "selected_steering": [
+        40.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "horizon_3",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9428314367930094,
+      "selected_cost": 0.18776840567588804,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.268604000084451,
+      "selected_steering": [
+        -40.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.452895999653265,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d3.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.347203655130255,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.3076457381248474,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.792179000010947,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.55219300067256,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d3.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.347203655130255,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.3069799304008484,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.991595000225061,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.2051672101020813,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.007734000078926,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d4.5_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 0.7792962394320547,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.36124104261398315,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.403229000781721,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.20180658102035523,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.956703000170819,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.775174999958836,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2637523412704468,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.881818000190833,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.067679000509088,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0827977180480957,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.643272000175784,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.128965999479988,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.079941463470459,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.216555999955744,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.044016671180725095,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.082142999432108,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.049925255775451656,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.52650899944274,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.041112947463989254,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.329483000328764,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.256171999571961,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "wide_gap",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.0,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.09999947547912598,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.049550000076124,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2196061134338379,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.143236999989313,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.293490999880305,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20518775582313536,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.060388000056264,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.6",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20938166975975037,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.467416999541456,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.619057999567303,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d3.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.347203655130255,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.3076457381248474,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.169560999907844,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.471669999584265,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d3.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.347203655130255,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.3069799304008484,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.712763999938034,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.2051672101020813,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.36977699984709,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d4.5_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 0.7792962394320547,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.36124104261398315,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.658754000156478,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.20180658102035523,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.308718000189401,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.880431000165117,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2637523412704468,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.074542000140355,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.468525999996928,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0827977180480957,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 12.933342999531305,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.622175000004063,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.079941463470459,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.819830999527767,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.044016671180725095,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.134991999417252,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.049925255775451656,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.123367000232975,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.041112947463989254,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.405648999745608,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.821550000197021,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "wide_gap",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.0,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.09999947547912598,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.720707000269613,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2196061134338379,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.785960999579402,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.58160099980887,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20518775582313536,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.335458000350627,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_0.8",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20938166975975037,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.09656299972994,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.895859000404016,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.679620999122562,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.193826999966404,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.309764000136056,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2113837957382202,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.08520400046109,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.536732999549713,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.20867071151733396,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.423696000339987,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.641954000471742,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2637523412704468,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.357486000226345,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.075958000015817,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0827977180480957,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.263387999657425,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.735558000102174,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.079941463470459,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.4995489998837,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.044016671180725095,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.836919999950624,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.049925255775451656,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 19.04378600011114,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.041112947463989254,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 12.197453000226233,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.711860999435885,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.055361000013363,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2196061134338379,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.852752000369946,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.06603499990888,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20518775582313536,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.330001999842352,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_1.8",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20938166975975037,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.636016000622476,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.097489999679965,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.776097000212758,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 12.50007100043149,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.310247000234085,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d4.5_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.285072999977274,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.618590999911248,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d4.5_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.821930000020075,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.794989000416535,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d6.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.971085999495699,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.797130999686487,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.1930611002235114,
+      "normalized_progress": 0.811321496963501,
+      "selected_cost": 0.11745266318321228,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.740489999785495,
+      "selected_steering": [
+        20.0,
+        20.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.124405999704322,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.079941463470459,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.551471000122547,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.044016671180725095,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.82386600026075,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.228491394685989,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0557347297668457,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.39310600006138,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.041112947463989254,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.325523000370595,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.984403999827919,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.814656000547984,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "staggered",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.388572999545431,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.51939399985713,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "goal_left",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.182492999978422,
+      "selected_steering": null
+    },
+    {
+      "configuration": "safety_radius_m_2.4",
+      "case": "goal_right",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.777356000086002,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.05189499988046,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.566251000047487,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.772897999733686,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.731601999897975,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.7354354858398438,
+      "selected_cost": 0.20287003517150876,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.62739700005477,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.062916999937443,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9307827949523926,
+      "selected_cost": 0.1991457223892212,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.241468999789504,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.2755665370593827,
+      "normalized_progress": 0.7354354858398438,
+      "selected_cost": 0.13452701568603515,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.915686000364076,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7913539603631154,
+      "normalized_progress": 0.7354354858398438,
+      "selected_cost": 0.25180639028549195,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.836674000122002,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.2755665370593827,
+      "normalized_progress": 0.7354354858398438,
+      "selected_cost": 0.13452701568603515,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.94165099998645,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.04185385704040528,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.163085999716714,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.04997134208679199,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.569165999688266,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.043635535240173336,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.717171999705897,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 6.519202405202649,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.622210000088671,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 6.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.118381000007503,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 6.519202405202649,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.930748000238964,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "narrow_gap",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.620614767074585,
+      "normalized_progress": 0.6929941177368164,
+      "selected_cost": 0.31948367357254026,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.745211000335985,
+      "selected_steering": [
+        20.0,
+        40.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "wide_gap",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.0615528128088303,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.09214763641357421,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.988554000097793,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.7354354858398438,
+      "selected_cost": 0.21109235286712646,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.731224000257498,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.28996600012033,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7913539603631154,
+      "normalized_progress": 0.9667925834655762,
+      "selected_cost": 0.19975104331970214,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.660094999868306,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_2",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7913539603631154,
+      "normalized_progress": 0.9667925834655762,
+      "selected_cost": 0.2029447793960571,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.640904999992927,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.272807999674114,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.793506999609235,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.864268000252196,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.841451999927813,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.311385040763948,
+      "normalized_progress": 0.7175296147664388,
+      "selected_cost": 0.2068988561630249,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 16.729709000173898,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.515298000333132,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067348564763,
+      "normalized_progress": 0.9253133138020834,
+      "selected_cost": 0.20051874384844137,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.721774999889021,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.2755664495650127,
+      "normalized_progress": 0.7175296147664388,
+      "selected_cost": 0.13855583667755128,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.323236999989604,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434775569177405,
+      "normalized_progress": 0.7175296147664388,
+      "selected_cost": 0.25926742553710935,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.412102999704075,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.2755664495650127,
+      "normalized_progress": 0.7175296147664388,
+      "selected_cost": 0.13855583667755128,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.028661000229476,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.6929772296485197,
+      "normalized_progress": 0.9253133138020834,
+      "selected_cost": 0.08136750922167135,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.400809999533521,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.0290527686524937,
+      "normalized_progress": 0.7175296147664388,
+      "selected_cost": 0.13855583667755128,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.184141999867279,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.6929772296485197,
+      "normalized_progress": 0.9253133138020834,
+      "selected_cost": 0.07851125464403463,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.301795999817841,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.527692569068709,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.235914000077173,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.447925000131363,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.527692569068709,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.278288999666984,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.836369000367995,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.882071999527398,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.1881282003076885,
+      "normalized_progress": 0.7175296147664388,
+      "selected_cost": 0.2151211738586426,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.644879000006767,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.674367000116035,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434775569177405,
+      "normalized_progress": 0.9628515243530273,
+      "selected_cost": 0.20406999588012692,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.110265000344953,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_3",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434775569177405,
+      "normalized_progress": 0.9628515243530273,
+      "selected_cost": 0.20826388597488404,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.390145999532251,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.56663800025126,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.93296399974497,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.79185399976268,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.169887999836646,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.311385040763948,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.22192745208740233,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.971636000249418,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.235925999950268,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067348564763,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.20591371481383347,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.916932999658457,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.2755664495650127,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.15358443260192872,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.140023000531073,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434775569177405,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.2742960214614868,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.71796700014238,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.2755664495650127,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.15358443260192872,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.257055000693072,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.6929772296485197,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.08646742527449632,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.115093999957026,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.0290527686524937,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.15358443260192872,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.177561000091373,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.6929772296485197,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.08361117069685961,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.269289000461868,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.061057795125142,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.059404436993246316,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.648722000041744,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.1816725521290987,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.12092212860548995,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.741052000208583,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.061057795125142,
+      "normalized_progress": 0.9026470184326172,
+      "selected_cost": 0.059404436993246316,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.808040000483743,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.657083000500279,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.432369999965886,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.1881282003076885,
+      "normalized_progress": 0.6507358551025391,
+      "selected_cost": 0.23014976978302004,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.905891000220436,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.455400000158988,
+      "selected_steering": null
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434775569177405,
+      "normalized_progress": 0.9428314367930094,
+      "selected_cost": 0.208574515581131,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.861953000130598,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "step_length_m_6",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434775569177405,
+      "normalized_progress": 0.9428314367930094,
+      "selected_cost": 0.21276840567588806,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.719001999859756,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.636964999430347,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.440587000332016,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.943276999569207,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d3.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.347203655130255,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.3069799304008484,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 23.533913000392204,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.2051672101020813,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 22.334088000206975,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.085890999718686,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.20180658102035523,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.815651999721013,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.92087799942965,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2637523412704468,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.427650000470749,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.689419999740494,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0827977180480957,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.630853000402567,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.87363300020661,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.079941463470459,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.84642600028019,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.044016671180725095,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 28.22501300033764,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.049925255775451656,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 17.77406799919845,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.041112947463989254,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.59344500037696,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.050690999989456,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "wide_gap",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.0,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.09999947547912598,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.879647000067052,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2196061134338379,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.256807999321609,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.274421999587503,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20518775582313536,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.78614400002698,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_0.25",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20938166975975037,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 18.69858100053534,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 5.685289999746601,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.186687000285019,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.206237999933364,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.411150000734779,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2113837957382202,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.313559000067471,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.8571300000476185,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.20867071151733396,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.944873999804258,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.413369000460079,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d6.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.3496790002755,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.0592740003121435,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0827977180480957,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 6.77175900000293,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.158384999456757,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.079941463470459,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 6.92588599940791,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.044016671180725095,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 6.538626000292425,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.228491394685989,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0557347297668457,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 6.630556000345678,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.317237487240939,
+      "normalized_progress": 0.9645917415618896,
+      "selected_cost": 0.04546685814857483,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 6.488076999630721,
+      "selected_steering": [
+        0.0,
+        -20.0
+      ]
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.106049000365601,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.164121999470808,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "staggered",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.416557000397006,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.240858999874035,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "goal_left",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.230459000311384,
+      "selected_steering": null
+    },
+    {
+      "configuration": "resolution_m_1",
+      "case": "goal_right",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 7.650336000551761,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.827319999909378,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.84570899981918,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.452418999899237,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.132023999882222,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.499599999799102,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.405796999999438,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.12484250664710997,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.233302999746229,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.00893700205576,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0557347297668457,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.517882999716676,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.17410812377929685,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.919373000026098,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.00893700205576,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0557347297668457,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.295724000367045,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0557347297668457,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.182132999740134,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.074918000806065,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0557347297668457,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.640516000421485,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.200333000080718,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.50397700034955,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.217003000434488,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.542284999857657,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 16.765802999543666,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.899628000312077,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.713820000797568,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.11554353833198547,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.061748999964038,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_2",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.12183440923690796,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.202473000390455,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.823791000395431,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.207509000589198,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.633498999392032,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.05473999955575,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.26929804086685183,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.307117000389553,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.530809999887424,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.24028861820697783,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.357355999782158,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.19438880681991577,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.03794200005359,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.30857445001602174,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.442185999432695,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.19628836512565612,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.3273109998554,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.561141791678802,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.718006999719364,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2099584758281708,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.812218999286415,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.561141791678802,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.81171999956132,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.400886457696903,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0557347297668457,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.526250000111759,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.228491394685989,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.10693979859352112,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.230319999915082,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 4.400886457696903,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0557347297668457,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.335079999800655,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.960433000145713,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 18.67909399970813,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2754647791385651,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 19.30478500071331,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.912239999925077,
+      "selected_steering": null
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.2500098645687103,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.397532000548381,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "desired_clearance_m_4",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.2531553000211716,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.555437000017264,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.689801999935298,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.358783999938169,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.393955000428832,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.127765000608633,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2113837957382202,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.420096000008925,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.802833999652648,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.20180658102035523,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.746438000343915,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.634296999844082,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2637523412704468,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.753072999752476,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.536647999790148,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0827977180480957,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.747527000195987,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.631599999920581,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.079941463470459,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.329684000476846,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.044016671180725095,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.684616999948048,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.049925255775451656,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.61205000001064,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.041112947463989254,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.938590999605367,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.47402699966915,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.193276000587502,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2196061134338379,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.113966000062646,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.446485000604298,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20518775582313536,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.201329999792506,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_40",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20938166975975037,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.483597999656922,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.728831000553328,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.284910000133095,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.631740000259015,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.706972999993013,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2113837957382202,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.160433999975794,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.106211999504012,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.20180658102035523,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.83773600000859,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.155031000067538,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2637523412704468,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.323218999474193,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.142662000565906,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.0827977180480957,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 17.376108999997086,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.14304077625274658,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.392238999884285,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.079941463470459,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.30103799985227,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.044016671180725095,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.124569000254269,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.049925255775451656,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.046377999969991,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.041112947463989254,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.689337000054365,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.451869999997143,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.422090000247408,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2196061134338379,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.080128000481636,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.964732000298682,
+      "selected_steering": null
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20518775582313536,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.743581999828166,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "max_heading_deg_85",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.20938166975975037,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.97886400000425,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.976230000371288,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.501716999693599,
+      "selected_steering": null
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.933591999470082,
+      "selected_steering": null
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.834035000494623,
+      "selected_steering": null
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.19001271724700924,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.699361999286339,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.411535999992338,
+      "selected_steering": null
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.4959067708454636,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.12640106081962585,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.455150999609032,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.00893700205576,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.10053865909576415,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.868851000646828,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.21619699001312254,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.368611999889254,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.00893700205576,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.10250976085662841,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.405767999851378,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.06689662933349609,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.582835000401246,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.15584120750427244,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.279439000238199,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.06546850204467773,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.459709000111616,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.022008335590362547,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.835582999585313,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.024962627887725828,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.347195000373176,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.5495097567963922,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.020556473731994627,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.967948999474174,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.958787000163284,
+      "selected_steering": null
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.833477999767638,
+      "selected_steering": null
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.19412387609481813,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.760413000549306,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.634961999836378,
+      "selected_steering": null
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.1250965237617493,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.600552999472711,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "goal_heavy",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.12719348073005676,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.687787000075332,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.04630700006237,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.623884999200527,
+      "selected_steering": null
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.041347999504069,
+      "selected_steering": null
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.438758000214875,
+      "selected_steering": null
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2130959669748942,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.592217999852437,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.52576199961186,
+      "selected_steering": null
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2081219792366028,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.46760700046434,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.08780043125152588,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.22235900038504,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.30910496711730956,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.2111929998282,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.08780043125152588,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.516077000625955,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.1930611002235114,
+      "normalized_progress": 0.811321496963501,
+      "selected_cost": 0.07358481287956238,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.406666999893787,
+      "selected_steering": [
+        20.0,
+        20.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.08780043125152588,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.417929999472108,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.1930611002235114,
+      "normalized_progress": 0.811321496963501,
+      "selected_cost": 0.07358481287956238,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.574511000209895,
+      "selected_steering": [
+        -20.0,
+        -20.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.317237487240939,
+      "normalized_progress": 0.9645917415618896,
+      "selected_cost": 0.029426032304763795,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.120681000349578,
+      "selected_steering": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.228491394685989,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.03513040542602539,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.459525999976904,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.317237487240939,
+      "normalized_progress": 0.9645917415618896,
+      "selected_cost": 0.029426032304763795,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 13.40104899918515,
+      "selected_steering": [
+        0.0,
+        -20.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.605540999677032,
+      "selected_steering": null
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 11.71068199982983,
+      "selected_steering": null
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.2281702160835266,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 12.465421000342758,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.751995999977225,
+      "selected_steering": null
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.2765690863132477,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.556611999869347,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "clearance_heavy",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.2842579285303752,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.22542499958945,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "open",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.584033000261115,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d3.0_y-2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 12.052428999595577,
+      "selected_steering": null
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d3.0_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.517952000554942,
+      "selected_steering": null
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d3.0_y2.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.734754000419343,
+      "selected_steering": null
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d4.5_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.16370353698730467,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.481099999902654,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d4.5_y0.0",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.816286000386754,
+      "selected_steering": null
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d4.5_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.3113850960948192,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.16099045276641843,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.443965000173193,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d6.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.09536051750183105,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.441594000236364,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d6.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.21607208251953125,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.522192999611434,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d6.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.275566537059383,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.09536051750183105,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.267796000131057,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d8.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.06421947479248047,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.19228499969904,
+      "selected_steering": [
+        20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d8.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.029052935016037,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.09536051750183105,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.358577999591944,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d8.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.692977310336155,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.06136322021484376,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.218946999681066,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d12.0_y-2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.317237487240939,
+      "normalized_progress": 0.9645917415618896,
+      "selected_cost": 0.030311238765716553,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.42546499936725,
+      "selected_steering": [
+        0.0,
+        20.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d12.0_y0.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.228491394685989,
+      "normalized_progress": 0.9189567565917969,
+      "selected_cost": 0.03715648651123047,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.477962000346452,
+      "selected_steering": [
+        -20.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "box_d12.0_y2.0",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 3.317237487240939,
+      "normalized_progress": 0.9645917415618896,
+      "selected_cost": 0.030311238765716553,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.394564000103856,
+      "selected_steering": [
+        0.0,
+        -20.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "narrow_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 14.623289000155637,
+      "selected_steering": null
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "wide_gap",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 15.394717000162927,
+      "selected_steering": null
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "staggered",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.188128295073146,
+      "normalized_progress": 0.697596549987793,
+      "selected_cost": 0.17192585468292237,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.738001999925473,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "closed_wall",
+      "status": "NO_PATH",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.241350000796956,
+      "selected_steering": null
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "goal_left",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.177029025554657,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.265218000109599,
+      "selected_steering": [
+        40.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "unknown_heavy",
+      "case": "goal_right",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 1.7434776803966185,
+      "normalized_progress": 0.9578835964202881,
+      "selected_cost": 0.181222939491272,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.416062000127567,
+      "selected_steering": [
+        -40.0,
+        0.0
+      ]
+    }
+  ],
+  "adversarial": [
+    {
+      "configuration": "base",
+      "case": "all_nan",
+      "status": "NO_SENSOR",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 0.020497000150498934,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "all_zero",
+      "status": "NO_SENSOR",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 0.01556999995955266,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "all_inf",
+      "status": "NO_SENSOR",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 0.022774999706598464,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "partial_invalid",
+      "status": "NO_SENSOR",
+      "unsafe_selected": false,
+      "truth_clearance_m": null,
+      "normalized_progress": null,
+      "selected_cost": null,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 0.014351000572787598,
+      "selected_steering": null
+    },
+    {
+      "configuration": "base",
+      "case": "outside_fov",
+      "status": "OK",
+      "unsafe_selected": false,
+      "truth_clearance_m": 2.990087927619324,
+      "normalized_progress": 0.0419313907623291,
+      "selected_cost": 0.25306543707847595,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 8.8422980006726,
+      "selected_steering": [
+        0.0,
+        20.0
+      ]
+    }
+  ],
+  "candidate_cost_minimum_all_verified": true
+}

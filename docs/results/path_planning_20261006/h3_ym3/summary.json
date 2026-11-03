@@ -1,0 +1,65 @@
+{
+  "record_count": 167,
+  "status_counts": {
+    "NO_SENSOR": 5,
+    "OK": 152,
+    "NO_PATH": 6,
+    "RECOVERY_YAW": 4
+  },
+  "horizon": 3,
+  "turning_plan_count": 34,
+  "turning_fraction": 0.2236842105263158,
+  "recovery_yaw_count": 4,
+  "plan_ms_median": 30.497500000000002,
+  "plan_ms_p95": 44.937,
+  "plan_ms_max": 54.893,
+  "minimum_observed_clearance_m": 1.539,
+  "logged_route_length_m": 322.13330046608974,
+  "net_progress_m": 293.7484624538484,
+  "start_position": [
+    -150.0,
+    -3.0,
+    22.0
+  ],
+  "end_position": [
+    143.737,
+    -5.595,
+    22.0
+  ],
+  "selected_steering_sequences": {
+    "(0.0, 0.0, 0.0)": 118,
+    "(-20.0, 0.0, 0.0)": 4,
+    "(20.0, 20.0, 20.0)": 1,
+    "(0.0, 40.0, 0.0)": 4,
+    "(20.0, 0.0, 0.0)": 5,
+    "(20.0, 0.0, -20.0)": 1,
+    "(0.0, -40.0, -20.0)": 1,
+    "(0.0, 0.0, 20.0)": 1,
+    "(0.0, 20.0, 0.0)": 1,
+    "(0.0, 20.0, 20.0)": 1,
+    "(-40.0, 0.0, 40.0)": 1,
+    "(40.0, 0.0, 20.0)": 1,
+    "(20.0, 0.0, 40.0)": 1,
+    "(-40.0, 0.0, 0.0)": 1,
+    "(0.0, 0.0, -20.0)": 3,
+    "(0.0, -20.0, 0.0)": 4,
+    "(-20.0, 0.0, 40.0)": 1,
+    "(40.0, 0.0, 0.0)": 2,
+    "(20.0, 20.0, 0.0)": 1
+  },
+  "final_goal_world": [
+    150.0,
+    0.0
+  ],
+  "goal_distance_m": 8.398166109336017,
+  "near_goal_10m": true,
+  "trajectory_audit": {
+    "explicit_obstacle_count": 17,
+    "trajectory_sample_count": 3323,
+    "minimum_surface_clearance_m": 1.6968509284839624,
+    "nearest_obstacle": "t_pair_r",
+    "drone_radius_m": 0.45,
+    "collision_sample_count": 0,
+    "collision_free": true
+  }
+}

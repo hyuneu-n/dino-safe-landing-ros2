@@ -1,0 +1,48 @@
+{
+  "scope": "Real unchanged-city Gazebo/ROS, user map clicks and confirmed goals; no generated trajectory",
+  "trials": [
+    {
+      "name": "city_ground",
+      "goal": [
+        -180.0,
+        -88.0
+      ],
+      "surface_z_m": -0.035,
+      "final_position": [
+        -178.88213737573574,
+        -87.99999112813342,
+        0.35000259399414124
+      ],
+      "goal_error_m": 1.1178626242994678,
+      "elapsed_wall_s": 60.843072953866795,
+      "sample_start": 487,
+      "sample_end": 3523,
+      "passed": true
+    },
+    {
+      "name": "campus_ground",
+      "goal": [
+        310.0,
+        340.0
+      ],
+      "surface_z_m": 12.0,
+      "final_position": [
+        310.3211506798915,
+        340.73705757626084,
+        12.434003334045409
+      ],
+      "goal_error_m": 0.8039848443336949,
+      "elapsed_wall_s": 167.62108408100903,
+      "sample_start": 3670,
+      "sample_end": 12034,
+      "passed": true
+    }
+  ],
+  "checks": [
+    "real Gazebo 4x2x12m obstacle spawn confirmed",
+    "real single owned obstacle deletion confirmed"
+  ],
+  "page_errors": [],
+  "passed": true,
+  "last_stage": "complete"
+}

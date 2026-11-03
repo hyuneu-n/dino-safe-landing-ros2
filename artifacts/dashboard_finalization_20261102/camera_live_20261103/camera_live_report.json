@@ -1,0 +1,16 @@
+{
+  "scope": "Actual unchanged Gazebo world at initial position + real DINOv2 overlay. Stationary sensor/UI check, no mission or landing success claim.",
+  "checks": [
+    "real overlay RGB source stamp advances",
+    "actual landing tab receives real DINO image",
+    "owned detector stopped: stale endpoint and LIVE hidden",
+    "actual detector restart recovers camera without page reload"
+  ],
+  "page_errors": [],
+  "source_stamps": [
+    10.964,
+    12.432
+  ],
+  "recovered_source_stamp": 19.764,
+  "passed": true
+}

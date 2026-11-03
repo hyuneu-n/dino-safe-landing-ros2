@@ -1,0 +1,568 @@
+[
+  {
+    "destination": "mcdonalds_delivery",
+    "algorithm": "astar",
+    "seed": 0,
+    "planning_ms": 316.79356299719075,
+    "segment_safe": true,
+    "path_length_m": 415.75020704442574,
+    "info": {
+      "status": "OK",
+      "expanded": 36149,
+      "grid_cost_m": 446.61731573020376
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          252.0,
+          148.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "mcdonalds_delivery",
+    "algorithm": "rrtstar",
+    "seed": 0,
+    "planning_ms": 689.5600110001396,
+    "segment_safe": true,
+    "path_length_m": 436.12290936474017,
+    "info": {
+      "status": "OK",
+      "nodes": 962,
+      "iterations": 1200,
+      "seed": 0,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          252.0,
+          148.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "mcdonalds_delivery",
+    "algorithm": "rrtstar",
+    "seed": 1,
+    "planning_ms": 641.625121999823,
+    "segment_safe": true,
+    "path_length_m": 434.4338937973775,
+    "info": {
+      "status": "OK",
+      "nodes": 984,
+      "iterations": 1200,
+      "seed": 1,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          252.0,
+          148.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "mcdonalds_delivery",
+    "algorithm": "rrtstar",
+    "seed": 2,
+    "planning_ms": 646.2068769978941,
+    "segment_safe": true,
+    "path_length_m": 449.3654597068436,
+    "info": {
+      "status": "OK",
+      "nodes": 942,
+      "iterations": 1200,
+      "seed": 2,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          252.0,
+          148.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "civic_plaza",
+    "algorithm": "astar",
+    "seed": 0,
+    "planning_ms": 127.71781199990073,
+    "segment_safe": true,
+    "path_length_m": 296.0095808204331,
+    "info": {
+      "status": "OK",
+      "expanded": 16842,
+      "grid_cost_m": 316.8061325481602
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          140.0,
+          105.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "civic_plaza",
+    "algorithm": "rrtstar",
+    "seed": 0,
+    "planning_ms": 633.9550310003688,
+    "segment_safe": true,
+    "path_length_m": 321.2055793895207,
+    "info": {
+      "status": "OK",
+      "nodes": 966,
+      "iterations": 1200,
+      "seed": 0,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          140.0,
+          105.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "civic_plaza",
+    "algorithm": "rrtstar",
+    "seed": 1,
+    "planning_ms": 698.0921940048574,
+    "segment_safe": true,
+    "path_length_m": 313.8174237619866,
+    "info": {
+      "status": "OK",
+      "nodes": 982,
+      "iterations": 1200,
+      "seed": 1,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          140.0,
+          105.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "civic_plaza",
+    "algorithm": "rrtstar",
+    "seed": 2,
+    "planning_ms": 680.8372699961183,
+    "segment_safe": true,
+    "path_length_m": 308.06613003395205,
+    "info": {
+      "status": "OK",
+      "nodes": 963,
+      "iterations": 1200,
+      "seed": 2,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          140.0,
+          105.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "subway_delivery",
+    "algorithm": "astar",
+    "seed": 0,
+    "planning_ms": 28.97675499843899,
+    "segment_safe": true,
+    "path_length_m": 281.01837068862443,
+    "info": {
+      "status": "OK",
+      "expanded": 3100,
+      "grid_cost_m": 286.6274169979695
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -184.0
+        ],
+        [
+          150.0,
+          -8.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "subway_delivery",
+    "algorithm": "rrtstar",
+    "seed": 0,
+    "planning_ms": 781.9054470019182,
+    "segment_safe": true,
+    "path_length_m": 282.6137421152202,
+    "info": {
+      "status": "OK",
+      "nodes": 1044,
+      "iterations": 1200,
+      "seed": 0,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -184.0
+        ],
+        [
+          150.0,
+          -8.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "subway_delivery",
+    "algorithm": "rrtstar",
+    "seed": 1,
+    "planning_ms": 705.6860949960537,
+    "segment_safe": true,
+    "path_length_m": 287.79452657578815,
+    "info": {
+      "status": "OK",
+      "nodes": 1031,
+      "iterations": 1200,
+      "seed": 1,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -184.0
+        ],
+        [
+          150.0,
+          -8.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "subway_delivery",
+    "algorithm": "rrtstar",
+    "seed": 2,
+    "planning_ms": 724.305119998462,
+    "segment_safe": true,
+    "path_length_m": 304.38268556101497,
+    "info": {
+      "status": "OK",
+      "nodes": 1016,
+      "iterations": 1200,
+      "seed": 2,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -184.0
+        ],
+        [
+          150.0,
+          -8.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "campus_delivery",
+    "algorithm": "astar",
+    "seed": 0,
+    "planning_ms": 660.3040710033383,
+    "segment_safe": true,
+    "path_length_m": 707.625784864957,
+    "info": {
+      "status": "OK",
+      "expanded": 75636,
+      "grid_cost_m": 726.0702012600921
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          420.0,
+          410.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "campus_delivery",
+    "algorithm": "rrtstar",
+    "seed": 0,
+    "planning_ms": 199.8054450014024,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "NO_PATH",
+      "nodes": 732,
+      "iterations": 1200,
+      "seed": 0
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          420.0,
+          410.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "campus_delivery",
+    "algorithm": "rrtstar",
+    "seed": 1,
+    "planning_ms": 526.8564869984402,
+    "segment_safe": true,
+    "path_length_m": 721.2227028304883,
+    "info": {
+      "status": "OK",
+      "nodes": 780,
+      "iterations": 1200,
+      "seed": 1,
+      "scope": "Bounded finite seeded RRT* baseline; no finite-run optimality claim"
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          420.0,
+          410.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  },
+  {
+    "destination": "campus_delivery",
+    "algorithm": "rrtstar",
+    "seed": 2,
+    "planning_ms": 202.8351820044918,
+    "segment_safe": false,
+    "path_length_m": null,
+    "info": {
+      "status": "NO_PATH",
+      "nodes": 700,
+      "iterations": 1200,
+      "seed": 2
+    },
+    "grid": {
+      "altitude_m": 22.0,
+      "resolution_m": 1.0,
+      "obstacle_inflation_m": 1.2,
+      "cell_cover_margin_m": 0.7071067811865476,
+      "explicit_obstacles": 139,
+      "parsed_meshes": 110,
+      "altitude_active_meshes": 22,
+      "planning_bounds": [
+        [
+          -290.0,
+          -168.0
+        ],
+        [
+          420.0,
+          410.0
+        ]
+      ],
+      "mesh_policy": "Conservative AABBs of triangles clipped to cruise slab; may reject feasible passages; not solid containment",
+      "scope": "Known static SDF prior, not camera-only mapping or SLAM"
+    }
+  }
+]

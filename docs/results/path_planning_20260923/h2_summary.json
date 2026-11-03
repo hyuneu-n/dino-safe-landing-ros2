@@ -44,7 +44,7 @@
     "trajectory_sample_count": 3191,
     "minimum_surface_clearance_m": 0.8381589013758128,
     "nearest_obstacle": "t_swerve3",
-    "drone_radius_m": 0.36,
+    "drone_radius_m": 0.45,
     "collision_sample_count": 0,
     "collision_free": true
   },

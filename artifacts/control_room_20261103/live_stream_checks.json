@@ -1,0 +1,32 @@
+{
+  "scope": "Actual ROS/Gazebo streams; no new flight",
+  "passed": true,
+  "pca_source_stamp_advanced": true,
+  "health": {
+    "chase": {
+      "state": "ok",
+      "age_s": 0.008,
+      "reason": null,
+      "source_stamp": 58.356
+    },
+    "landing": {
+      "state": "ok",
+      "age_s": 0.4,
+      "reason": null,
+      "source_stamp": 57.688
+    },
+    "pca": {
+      "state": "ok",
+      "age_s": 0.326,
+      "reason": null,
+      "source_stamp": 57.688
+    },
+    "raw": {
+      "state": "ok",
+      "age_s": 0.011,
+      "reason": null,
+      "source_stamp": 58.356
+    }
+  },
+  "page_errors": []
+}

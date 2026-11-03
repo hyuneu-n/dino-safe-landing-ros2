@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "faults": [
+    {
+      "kind": "nan",
+      "start": 1563695.55718847,
+      "end": 1563697.577067181,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.5198787110857666,
+      "odom_samples": 75,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 14,
+      "hold_verified": true
+    },
+    {
+      "kind": "zero",
+      "start": 1563699.493613247,
+      "end": 1563701.493911687,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.500298439990729,
+      "odom_samples": 75,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 15,
+      "hold_verified": true
+    },
+    {
+      "kind": "inf",
+      "start": 1563703.497450751,
+      "end": 1563705.505856998,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.5084062470123172,
+      "odom_samples": 75,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 16,
+      "hold_verified": true
+    },
+    {
+      "kind": "partial_nan",
+      "start": 1563707.499376738,
+      "end": 1563709.502627699,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.5032509609591216,
+      "odom_samples": 75,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 16,
+      "hold_verified": true
+    },
+    {
+      "kind": "partial_inf",
+      "start": 1563711.503688708,
+      "end": 1563713.502688865,
+      "settle_sec": 0.35,
+      "measured_window_sec": 1.4990001569967717,
+      "odom_samples": 75,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 15,
+      "hold_verified": true
+    },
+    {
+      "kind": "replay",
+      "start": 1563715.522111211,
+      "end": 1563717.520912186,
+      "settle_sec": 1.25,
+      "measured_window_sec": 0.5988009751308709,
+      "odom_samples": 30,
+      "maximum_displacement_m": 0.0,
+      "no_sensor_plan_count": 3,
+      "hold_verified": true
+    }
+  ],
+  "final_mission": "LANDED",
+  "scope": "Actual camera -> controlled relay -> real controller and Gazebo odom. Not physical hardware corruption.",
+  "replay_detection_budget_sec": "0.8s source timeout + 0.25s replan; measure after 1.25s, not instant stop."
+}

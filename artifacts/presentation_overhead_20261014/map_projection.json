@@ -1,0 +1,37 @@
+{
+  "source_world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+  "source_sha256": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09",
+  "camera_pose": [
+    80.0,
+    110.0,
+    850.0,
+    0.0,
+    1.5707963267948966,
+    1.5707963267948966
+  ],
+  "rendering_only": true,
+  "flight_trial": false,
+  "projection": "pinhole, downward; image right=world +X, image up=world +Y",
+  "width": 1920,
+  "height": 1080,
+  "K": [
+    1403.228109194978,
+    0.0,
+    960.5,
+    0.0,
+    1403.228109194978,
+    540.5,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "distortion": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "image_stamp_sec": 5.568,
+  "image_sha256": "6102ff1916c4989599f48cf721f3a3be47722311baa273bcacc9e1f2e721dfc6"
+}

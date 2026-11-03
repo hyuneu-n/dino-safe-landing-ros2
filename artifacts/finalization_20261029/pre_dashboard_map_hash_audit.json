@@ -1,0 +1,132 @@
+{
+  "protocol_hashes_unchanged": true,
+  "runs": [
+    {
+      "label": "subway_1",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "mcdonalds_1",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "civic_1",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "campus_1",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "subway_2",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "mcdonalds_2",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "civic_2",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "campus_2",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "subway_3",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "mcdonalds_3",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "civic_3",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "campus_3",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "obstacle_18",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "obstacle_22",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "obstacle_26",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "front_faults",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "down_fault_abort",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "subway_h1",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "mcdonalds_h1",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "civic_h1",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "campus_h1",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "subway_h3",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "mcdonalds_h3",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "civic_h3",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    },
+    {
+      "label": "campus_h3",
+      "manifest_check_exit": 0,
+      "output": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world: OK\n/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.waypoints.json: OK"
+    }
+  ],
+  "all_map_checks_present": true,
+  "all_map_checks_pass": true
+}

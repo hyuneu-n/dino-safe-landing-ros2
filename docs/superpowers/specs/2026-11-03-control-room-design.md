@@ -1,0 +1,6 @@
+# Control-room dashboard design
+User approved the proposed sequence: four-pane light control room, box/pillar presets and PCA, then validated bridge landing, then moving pedestrian and roof support after checking control requirements. Do not silently relax landing safety.
+Use equal overview/live/local/landing panes, compact telemetry and explicit controls. Existing Canvas/HTML/Python/ROS; no new frontend framework. Each pane expandable. Chase stays visible while landing overlay/raw/PCA has independent stream and freshness. Landing phase highlights analysis; user can override.
+Obstacle palette defaults to preset geometry; position clicked on actual map, footprint preview before spawn. Show matching marked point in overview/local; no mandatory coordinate entry.
+Serialize browser preview requests and retain only latest pending click. Keep server one-preview limit as cross-client protection. Never silently turn a superseded click into a flight.
+Bridge and roof selection require actual load-bearing surface classification and corresponding approach/landing planning, not removing bounds. Dynamic person requires real simulation motion and measured collision/avoidance validation. Preserve existing world and successful evidence.

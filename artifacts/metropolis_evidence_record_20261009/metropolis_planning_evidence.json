@@ -1,0 +1,16 @@
+{
+  "completed": true,
+  "native_frames": 3310,
+  "native_wall_fps": 26.6726751307442,
+  "native_stamp_fps": 26.689788675592837,
+  "frame_interval_p95_sec": 0.060000000000002274,
+  "duplicate_sensor_stamps": 0,
+  "writer_dropped_frames": 0,
+  "validated_plan_frames": 1698,
+  "h2_first_target_mismatch_frames": 0,
+  "h2_bad_step_length_frames": 0,
+  "observation_only_camera": true,
+  "output_fps": 30,
+  "output_duration_sec": 124.05954722501338,
+  "held_output_frames": 891
+}

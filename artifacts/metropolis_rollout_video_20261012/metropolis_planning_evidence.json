@@ -1,0 +1,19 @@
+{
+  "completed": true,
+  "native_frames": 2895,
+  "native_wall_fps": 22.06553635282599,
+  "native_stamp_fps": 22.08081547946042,
+  "frame_interval_p95_sec": 0.0759999999999934,
+  "duplicate_sensor_stamps": 0,
+  "writer_dropped_frames": 0,
+  "validated_plan_frames": 1708,
+  "h2_first_target_mismatch_frames": 0,
+  "h2_bad_step_length_frames": 0,
+  "observation_only_camera": true,
+  "output_fps": 30,
+  "algorithm": "A* + geometric velocity rollout",
+  "rollout_evidence_mismatch_frames": 0,
+  "candidate_display_segment_stride": 3,
+  "output_duration_sec": 131.15475435199915,
+  "held_output_frames": 1223
+}

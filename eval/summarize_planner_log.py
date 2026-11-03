@@ -56,6 +56,13 @@ def summarize(rows, world_path=None):
                 tuple(r.get("selected_steering_deg") or []) for r in ok).items()
         },
     }
+    goals = [r.get("goal_world") for r in ok if r.get("goal_world")]
+    if end and goals:
+        goal = goals[-1]
+        goal_distance = math.hypot(end[0] - goal[0], end[1] - goal[1])
+        result["final_goal_world"] = goal
+        result["goal_distance_m"] = goal_distance
+        result["near_goal_10m"] = goal_distance <= 10.0
     if world_path:
         result["trajectory_audit"] = audit_trajectory(positions, world_path)
     return result
@@ -81,6 +88,11 @@ def markdown(summary):
         f"- 시작: `{summary['start_position']}`",
         f"- 종료: `{summary['end_position']}`",
     ]
+    if summary.get("goal_distance_m") is not None:
+        lines.extend([
+            f"- 최종 지역 목표까지 거리: {f(summary['goal_distance_m'])} m",
+            f"- 목표 10m 이내: {'예' if summary['near_goal_10m'] else '아니오'}",
+        ])
     audit = summary.get("trajectory_audit")
     if audit:
         lines.extend([

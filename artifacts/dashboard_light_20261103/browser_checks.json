@@ -1,0 +1,21 @@
+{
+  "scope": "HTTP/ROS-free interaction fixture; spawn/flight callbacks are test doubles, not flight evidence",
+  "passed": true,
+  "checks": [
+    "light theme",
+    "drag pans without selecting goal",
+    "wheel zoom",
+    "latest rapid click wins without busy rejection",
+    "click ground previews actual A* before flight",
+    "explicit confirmation posts goal and displays acceptance",
+    "building point rejected with reason",
+    "local map expansion and restore",
+    "PCA explanation and manual selection",
+    "pillar preset",
+    "sized obstacle preview does not spawn",
+    "explicit sized obstacle placement",
+    "single owned obstacle delete",
+    "no horizontal overflow at desktop/tablet/mobile"
+  ],
+  "page_errors": []
+}

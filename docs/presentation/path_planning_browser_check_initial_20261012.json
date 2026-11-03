@@ -1,0 +1,162 @@
+{
+  "passed": false,
+  "checks": {
+    "slide_count": true,
+    "embedded_video_duration": true,
+    "arrow_navigation": true,
+    "end_main_not_appendix": true,
+    "appendix_navigation": true,
+    "notes_toggle": true,
+    "clip_stops": false,
+    "leaving_slide_pauses_video": true,
+    "fits_1280x720": true
+  },
+  "issues": [],
+  "layout": [
+    {
+      "overflowText": [],
+      "bodyScroll": 0,
+      "bodyHeight": 0,
+      "contentBottom": 0,
+      "footerTop": 900,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": false,
+      "slide": 1
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 568.234375,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 2
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 615.234375,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 3
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 622.34375,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 4
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 735.5,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 5
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 665.5,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 6
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 644.4375,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 7
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 750.125,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 8
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 772,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 9
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 603.71875,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 10
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 640.4375,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 11
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 640.96875,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 12
+    },
+    {
+      "overflowText": [],
+      "bodyScroll": 690,
+      "bodyHeight": 690,
+      "contentBottom": 583.484375,
+      "footerTop": 862,
+      "slideWidth": 1600,
+      "slideHeight": 900,
+      "embeddedFont": true,
+      "slide": 13
+    }
+  ],
+  "screenshots": 13,
+  "pdf": "/home/hyuneun/safe_landing/docs/presentation/path_planning_seminar_20261012.pdf"
+}

@@ -1,0 +1,18 @@
+{
+  "passed": false,
+  "exit_codes": {
+    "flight_runner": 1,
+    "live_browser": 1,
+    "mesh": 1,
+    "motion": 1,
+    "control": 1
+  },
+  "sources_unchanged": true,
+  "map_unchanged": true,
+  "expected_target_xy": [
+    340,
+    330
+  ],
+  "geometry": {},
+  "flight_check": {}
+}

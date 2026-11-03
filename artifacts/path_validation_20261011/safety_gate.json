@@ -1,0 +1,70 @@
+{
+  "passed": false,
+  "exit_code": 1,
+  "evaluated_path_selections": 1943,
+  "unsafe_selections": 4,
+  "failures": [
+    {
+      "configuration": "base",
+      "case": "all_nan",
+      "status": "OK",
+      "unsafe_selected": true,
+      "truth_clearance_m": -1.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.855744000105915,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "all_zero",
+      "status": "OK",
+      "unsafe_selected": true,
+      "truth_clearance_m": -1.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 10.36416499994175,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "all_inf",
+      "status": "OK",
+      "unsafe_selected": true,
+      "truth_clearance_m": -1.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.943933000045035,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "configuration": "base",
+      "case": "partial_invalid",
+      "status": "OK",
+      "unsafe_selected": true,
+      "truth_clearance_m": -1.5,
+      "normalized_progress": 1.0,
+      "selected_cost": 0.0,
+      "candidate_cost_minimum_verified": true,
+      "planning_ms": 9.97705700001461,
+      "selected_steering": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "criterion": "No selected synthetic path intersects independent 0.45m envelope truth, including sensor-failure inputs.",
+  "scope": "Synthetic path safety check, NOT real end-to-end flight."
+}

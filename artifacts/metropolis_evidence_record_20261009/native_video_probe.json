@@ -1,0 +1,18 @@
+{
+    "programs": [
+
+    ],
+    "streams": [
+        {
+            "width": 1280,
+            "height": 720,
+            "level": 42,
+            "avg_frame_rate": "331000/12401",
+            "nb_read_frames": "3310"
+        }
+    ],
+    "format": {
+        "duration": "123.990000",
+        "size": "42086808"
+    }
+}

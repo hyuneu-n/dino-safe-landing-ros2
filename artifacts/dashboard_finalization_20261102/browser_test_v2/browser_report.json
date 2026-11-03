@@ -1,0 +1,23 @@
+{
+  "scope": "SYNTHETIC UI TEST ONLY; not a ROS/flight result",
+  "checks": [
+    "campus supported at surface12; ground destinations locked",
+    "actual SDF map loaded; explicit candidate counts rendered",
+    "no horizontal overflow at 1920px",
+    "no horizontal overflow at 1440px",
+    "no horizontal overflow at 900px",
+    "no horizontal overflow at 390px",
+    "old odom and camera hidden; no false LIVE or LANDED",
+    "camera/state recover after new receipts",
+    "server failure hides current values and camera"
+  ],
+  "console_errors": [
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED",
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "page_errors": [],
+  "passed": true
+}

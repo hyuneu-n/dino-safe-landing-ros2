@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "checks": [
+    "large left map",
+    "local inset bottom right inside map",
+    "right video panel",
+    "drag map",
+    "camera tabs",
+    "responsive"
+  ],
+  "page_errors": []
+}

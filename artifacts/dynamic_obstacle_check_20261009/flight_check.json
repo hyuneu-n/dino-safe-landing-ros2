@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "elapsed_sec": 122.12725300499005,
+  "final_mission": "LANDED",
+  "final_position": [
+    148.39761945184463,
+    4.1518803733793614,
+    0.3
+  ],
+  "goal_distance_m": 4.450363362239025,
+  "placed": {
+    "name": "dashboard_obstacle_77868bb0bcfb_1",
+    "x": -128.0,
+    "y": 0.0,
+    "width": 3.0,
+    "height": 32.0,
+    "status": "active"
+  },
+  "nearby_placement_rejected": true,
+  "depth_before_m": [
+    84.50605010986328,
+    85.88105773925781,
+    89.45108795166016,
+    93.02120971679688,
+    96.59142303466797
+  ],
+  "depth_after_m": [
+    99.73162078857422,
+    99.73162078857422,
+    20.300004959106445,
+    19.500003814697266,
+    18.69999885559082,
+    18.16667366027832,
+    17.100008010864258,
+    16.300004959106445,
+    15.5,
+    14.699999809265137
+  ],
+  "depth_obstacle_seen": true,
+  "turning_plans_after_spawn": 9,
+  "cruise_trajectory_audit": {
+    "explicit_obstacle_count": 18,
+    "trajectory_sample_count": 4547,
+    "minimum_surface_clearance_m": 3.4130986761081354,
+    "nearest_obstacle": "dashboard_obstacle_77868bb0bcfb_1",
+    "drone_radius_m": 0.45,
+    "collision_sample_count": 0,
+    "collision_free": true
+  },
+  "dynamic_obstacle_surface_clearance_m": 3.4130986761081354,
+  "dynamic_obstacle_collision_samples": 0,
+  "clear_result": {
+    "ok": true,
+    "deleted": [
+      "dashboard_obstacle_77868bb0bcfb_1"
+    ],
+    "failures": []
+  },
+  "limitation": "Cruise audit covers explicit SDF box/cylinder geometry; included meshes and landing-surface safety are not fully audited."
+}

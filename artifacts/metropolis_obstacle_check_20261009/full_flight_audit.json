@@ -1,0 +1,10 @@
+{
+  "sample_count": 10232,
+  "minimum_surface_clearance_m": -8.703408809143198,
+  "nearest_obstacle": "mcdonalds_signs_court",
+  "collision_samples": 14,
+  "collision_free": false,
+  "drone_radius_m": 0.45,
+  "vertical_half_height_m": 0.3,
+  "limitation": "Explicit SDF boxes/cylinders only, excludes model:// included meshes; conservative vertical quantization. Not a complete landing-surface or physics validation."
+}

@@ -1,0 +1,54 @@
+{
+  "specs": [
+    {
+      "label": "final_mcdonalds_r1",
+      "destination": "mcdonalds_delivery",
+      "kind": "normal",
+      "repeat": 1
+    },
+    {
+      "label": "final_civic_r1",
+      "destination": "civic_plaza",
+      "kind": "normal",
+      "repeat": 1
+    },
+    {
+      "label": "final_subway_r1",
+      "destination": "subway_delivery",
+      "kind": "normal",
+      "repeat": 1
+    },
+    {
+      "label": "final_mcdonalds_r2",
+      "destination": "mcdonalds_delivery",
+      "kind": "normal",
+      "repeat": 2
+    },
+    {
+      "label": "final_civic_r2",
+      "destination": "civic_plaza",
+      "kind": "normal",
+      "repeat": 2
+    },
+    {
+      "label": "final_subway_r2",
+      "destination": "subway_delivery",
+      "kind": "normal",
+      "repeat": 2
+    },
+    {
+      "label": "front_faults",
+      "destination": "mcdonalds_delivery",
+      "kind": "front_faults"
+    },
+    {
+      "label": "down_fault_abort",
+      "destination": "mcdonalds_delivery",
+      "kind": "down_fault_abort"
+    }
+  ],
+  "arrival_tolerance_m": 2,
+  "candidate_goal_radius_m": 1.5,
+  "source_world": "/home/hyuneun/safe_landing/worlds/generated/metropolis_seed0.world",
+  "scope": "Six normal flights, one controlled ROS front-input corruption flight, one expected no-down-observation safe abort. Kinematic simulator, not hardware."
+}

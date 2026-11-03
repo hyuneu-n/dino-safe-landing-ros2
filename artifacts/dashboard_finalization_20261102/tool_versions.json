@@ -1,0 +1,7 @@
+{
+  "playwright": "1.64.1",
+  "python": "3.10.12",
+  "browser_install": "~/.cache/ms-playwright",
+  "browser_dependencies": "~/.cache/safe_landing_browser_deps",
+  "font": "dashboard/fonts/NotoSansKR.ttf (OFL license)"
+}

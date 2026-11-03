@@ -1,0 +1,89 @@
+{
+  "path": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_check_v2/source_frames/campus_approach.png",
+  "wall": 1793615430.481101,
+  "state_sample_wall": 1793615430.0286431,
+  "mission": "CRUISE H2 wp56/61 cost=0.04",
+  "position": [
+    285.750981211356,
+    298.63051455277406,
+    22.0
+  ],
+  "distance_to_nominal_target_m": 62.66578537570855,
+  "health": {
+    "odom": {
+      "state": "ok",
+      "age_s": 0.004,
+      "reason": null
+    },
+    "mission": {
+      "state": "ok",
+      "age_s": 0.073,
+      "reason": null
+    },
+    "planning": {
+      "state": "ok",
+      "age_s": 0.285,
+      "reason": null
+    },
+    "front_depth": {
+      "state": "ok",
+      "age_s": 0.17,
+      "reason": null
+    },
+    "down_depth": {
+      "state": "ok",
+      "age_s": 0.178,
+      "reason": null
+    },
+    "chase": {
+      "state": "ok",
+      "age_s": 0.171,
+      "reason": null
+    },
+    "landing": {
+      "state": "stale",
+      "age_s": 156.18,
+      "reason": null
+    },
+    "candidates": {
+      "state": "ok",
+      "age_s": 0.289,
+      "reason": null
+    },
+    "selected_path": {
+      "state": "ok",
+      "age_s": 0.341,
+      "reason": null
+    },
+    "costmap": {
+      "state": "ok",
+      "age_s": 0.371,
+      "reason": null
+    },
+    "setpoint": {
+      "state": "ok",
+      "age_s": 0.072,
+      "reason": null
+    },
+    "landing_status": {
+      "state": "ok",
+      "age_s": 0.071,
+      "reason": null
+    }
+  },
+  "viewport": [
+    1920,
+    1080
+  ],
+  "source": "Native browser screenshot; live Gazebo camera + ROS telemetry",
+  "route_world_sha256": "9039ac7e019b4e0411a4988a18be3ea32a7223df854c09a72aef637f2e115f09",
+  "chase": {
+    "jpeg": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_check_v2/source_frames/campus_approach_chase.jpg",
+    "png": "/home/hyuneun/safe_landing/artifacts/dashboard_finalization_20261102/campus_check_v2/source_frames/campus_approach_chase.png",
+    "size": [
+      640,
+      400
+    ],
+    "source": "Native resolution ROS camera/overlay encoded by backend JPEG quality82, decoded without resize"
+  }
+}

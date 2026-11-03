@@ -1,10 +1,10 @@
 {
-  "record_count": 177,
+  "record_count": 192,
   "status_counts": {
     "OK": 97,
-    "NO_PATH": 63,
+    "NO_PATH": 66,
     "RECOVERY_YAW": 10,
-    "NO_SENSOR": 7
+    "NO_SENSOR": 19
   },
   "horizon": 3,
   "turning_plan_count": 18,
@@ -48,7 +48,7 @@
     "trajectory_sample_count": 2113,
     "minimum_surface_clearance_m": 1.3706896278198586,
     "nearest_obstacle": "t_pair_r",
-    "drone_radius_m": 0.36,
+    "drone_radius_m": 0.45,
     "collision_sample_count": 0,
     "collision_free": true
   },

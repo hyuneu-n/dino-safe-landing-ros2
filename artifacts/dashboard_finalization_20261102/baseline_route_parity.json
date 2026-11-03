@@ -1,0 +1,6 @@
+{
+  "waypoints_xy": true,
+  "target_xy": true,
+  "surface_z_m": true,
+  "global_algorithm": true
+}

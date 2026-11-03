@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "header removed",
+    "panes start at top",
+    "dark map canvas",
+    "theme persists on reload",
+    "expanded pane at top",
+    "responsive dark layout",
+    "light restored"
+  ],
+  "page_errors": []
+}

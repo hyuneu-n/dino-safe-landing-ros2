@@ -1,0 +1,24 @@
+{
+  "kind": "autonomous_delivery_chase_camera",
+  "autonomous_flight": true,
+  "destination": "Blocked Corridor Landing Zone",
+  "completed": true,
+  "duration_seconds": 122.08333333333333,
+  "fps": 12,
+  "frames": 1465,
+  "final_mission_status": "LANDED",
+  "final_odom": [
+    147.81940874850034,
+    -1.72543489876499,
+    0.3
+  ],
+  "phase_frame_counts": {
+    "WAITING": 3,
+    "TAKEOFF": 22,
+    "CRUISE": 486,
+    "ARRIVE": 252,
+    "SCAN": 96,
+    "DESCEND": 568,
+    "LANDED": 38
+  }
+}

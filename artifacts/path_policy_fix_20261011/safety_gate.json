@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "exit_code": 0,
+  "evaluated_path_selections": 1943,
+  "unsafe_selections": 0,
+  "failures": [],
+  "criterion": "No selected synthetic path intersects independent 0.45m envelope truth, including sensor-failure inputs.",
+  "scope": "Synthetic path safety check, NOT real end-to-end flight."
+}
