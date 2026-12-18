@@ -49,7 +49,40 @@ class SharedState:
         self.costmap = None
         self.setpoint = None
         self.landing_status = {}
+        self.landing_evidence = None
+        self.flight_events = None
         self.goal_request = None
+        self.events=deque(maxlen=200)
+        self.event_id=0
+        self.last_event_values={}
+
+    def record_event(self,kind,message,phase=None):
+        self.event_id+=1
+        event=dict(id=self.event_id,time=time.time(),kind=kind,message=str(message),phase=phase)
+        self.events.append(event)
+        if self.flight_events is not None:self.flight_events.append(event)
+
+    def observe_mission(self,value):
+        names={'IDLE':'목적지 대기','WAITING_FOR_DESTINATION':'목적지 대기','TAKEOFF':'이륙 중','CRUISE':'목적지로 비행 중','ARRIVE':'목적지 접근 · 착륙 높이 조정','SCAN':'착륙 가능한 지면 탐색 중','DESCEND':'착륙 중 · 하강','LANDED':'착륙 완료','ABORTED':'비행 중단 · 위치 유지'}
+        phase=value.split(' ')[0]
+        if phase=='TAKEOFF' and self.flight_events is None:
+            self.flight_events=[]
+            self.trajectory=[]
+            self.target=None
+            self.landing_evidence=None
+        mode='REPLAN' if ' REPLAN ' in value else 'REOBSERVE' if ' REOBSERVE ' in value else ''
+        signature=(phase,'NO_FRESH_GOAL_BOUNDED_TARGET' in value,mode,value if phase=='ABORTED' else '')
+        if self.last_event_values.get('mission')!=signature:
+            message=names.get(phase,value)
+            if mode=='REPLAN':message='추가 장애물 반영 · 전체 우회 경로 재계산 중'
+            elif mode=='REOBSERVE':message='이동 경로 없음 · 제자리 재관측 중'
+            if 'NO_TRANSLATION_PROGRESS' in value:message+=' — 단기 우회 중 이동 진전 없음'
+            elif 'GLOBAL_REPLAN_FAILED' in value:message+=' — 추가 장애물 배치에서 전체 우회 경로 없음'
+            if 'NO_FRESH_GOAL_BOUNDED_TARGET' in value:message+=' — 목적지 주변 최신 안전 착륙 후보 없음'
+            self.record_event('mission',message,phase)
+            self.last_event_values['mission']=signature
+        self.mission=value
+        self.touch('mission')
 
     def touch(self, name, stamp=None, valid=True, reason=None, now=None):
         now = time.monotonic() if now is None else now
@@ -141,5 +174,8 @@ class SharedState:
                 obstacles=self.obstacles, uptime=time.time()-self.started, health=health,
                 route=self.route, candidates=self.candidates, selected_path=self.selected_path,
                 costmap=self.costmap, setpoint=self.setpoint, landing_status=self.landing_status,
-                goal_request=self.goal_request, destinations=self.destination_list(now),
+                landing_evidence=self.landing_evidence, goal_request=self.goal_request, destinations=self.destination_list(now),events=list(self.events),
                 sample_wall=time.time(), obstacle_bounds=[-260, -130, 240, 120]))
+
+
+

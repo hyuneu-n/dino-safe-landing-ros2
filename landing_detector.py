@@ -127,9 +127,9 @@ class LandingDetector(Node):
         self.depth_stamp=stamp
         self.depth_received=self.get_clock().now().nanoseconds*1e-9
 
-    def publish_status(self,status):
+    def publish_status(self,status,evidence=None):
         import json
-        self.pub_status.publish(String(data=json.dumps({'status':status,'depth_stamp':self.depth_stamp})))
+        self.pub_status.publish(String(data=json.dumps({'status':status,'depth_stamp':self.depth_stamp,'evidence':evidence})))
 
     def on_click_point(self, m: PointStamped):
         if getattr(self,'ground_only',False):
@@ -347,7 +347,10 @@ class LandingDetector(Node):
         self.certificates.append(self.certified_target)
         self.lock_started=None
         self.get_logger().info(f"착륙 높이: surface={target_z-self.origin_clearance:.3f}m origin={target_z:.3f}m (Depth/odom 시간 정합)")
-        self.publish_status('VALID')
+        self.publish_status('VALID', dict(candidate_xyz=list(self.certified_target),
+            ground_height_m=target_z-self.origin_clearance,
+            ground_range_m=list(self.surface_range), footprint_radius_m=DRONE_FOOTPRINT_M,
+            observed_candidates=len(cands), method='depth_surface_footprint'))
         ps.point.z=self.certified_target[2]
         self.pub_target.publish(ps)
         tm = Marker()
@@ -431,3 +434,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

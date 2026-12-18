@@ -1,8 +1,12 @@
 """ROS-independent goal-bounded, observed-pixel landing policy."""
 import math
+import os
 import numpy as np
 
-LANDING_GOAL_RADIUS_M = 1.5  # 2m arrival requirement minus 0.5m reserve, not an optimum
+LANDING_GOAL_RADIUS_M = float(os.environ.get('LANDING_GOAL_RADIUS_M','1.5'))
+if not math.isfinite(LANDING_GOAL_RADIUS_M) or not 0 < LANDING_GOAL_RADIUS_M <= 10:
+    raise ValueError('LANDING_GOAL_RADIUS_M must be in (0,10]')
+# Legacy tests use 1.5m. Area-delivery demo explicitly uses 6m; sensor checks unchanged.
 LANDING_OBSERVATION_TIMEOUT_SEC = 2.0  # detector period .5s + processing/transport budget
 LANDING_HOLD_TIMEOUT_SEC = 30.0
 
@@ -70,3 +74,4 @@ def safe_representatives(mask,desired_pixel):
                     seen[ny,nx]=True;queue.append((ny,nx))
         out.append((best[1],best[0],area))
     return out
+

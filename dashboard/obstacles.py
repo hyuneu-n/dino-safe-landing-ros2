@@ -1,4 +1,4 @@
-"""Validated, session-owned Gazebo obstacles (no planner ground-truth input)."""
+"""Validated, session-owned scene obstacles; registered changes update global routing."""
 import math
 import threading
 import time
@@ -119,3 +119,27 @@ class ObstacleManager:
                     self.shared.obstacles.remove(obstacle)
                 deleted.append(obstacle["name"])
             return {"ok": not failures, "deleted": deleted, "failures": failures}
+
+
+
+def points_ahead(route, position):
+    """Return points 20–34 m ahead of the closest projection onto the route."""
+    segments=[]
+    traveled=0.
+    nearest=(math.inf,0.)
+    for a,b in zip(route,route[1:]):
+        dx,dy=b[0]-a[0],b[1]-a[1]
+        length=math.hypot(dx,dy)
+        if length<.001:continue
+        t=max(0.,min(1.,((position[0]-a[0])*dx+(position[1]-a[1])*dy)/length**2))
+        nearest=min(nearest,(math.dist(position,(a[0]+t*dx,a[1]+t*dy)),traveled+t*length))
+        segments.append((traveled,length,a,dx,dy))
+        traveled+=length
+    for distance in (24,20,28,32,34):
+        goal=nearest[1]+distance
+        if goal+10>traveled:continue
+        for start,length,a,dx,dy in segments:
+            if start<=goal<=start+length:
+                t=(goal-start)/length
+                yield a[0]+t*dx,a[1]+t*dy
+                break

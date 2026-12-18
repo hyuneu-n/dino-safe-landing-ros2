@@ -6,7 +6,7 @@ surface z in [-.05,.5]. DINO texture is a preference, not a geometric veto.
 import math
 import numpy as np
 from landing_geometry import DOWN_CAMERA_Z_M,LANDING_ORIGIN_CLEARANCE_M
-from landing_policy import goal_mask,pixel_from_world,safe_representatives
+from landing_policy import goal_mask,pixel_from_world,safe_representatives,LANDING_GOAL_RADIUS_M
 
 PLANE_HALF_TOLERANCE_M=.02  # max footprint height spread .04m < .10m foot gap
 LOCK_CAMERA_RANGE_M=2.0  # vertical half-FOV .629*2m > 1m footprint
@@ -43,7 +43,7 @@ def surface_candidates(depth,pose,goal,fx,fy,footprint_m=1.,surface_range=(-.05,
         if not surface_range[0]<=surface_z<=surface_range[1] or level<=PLANE_HALF_TOLERANCE_M:continue
         radius=math.ceil(footprint_m*max(fx,fy)/(level-PLANE_HALF_TOLERANCE_M))
         desired=pixel_from_world(goal,level,pose,fx,fy,w,h)
-        goal_radius_px=math.ceil(1.5*max(fx,fy)/level)
+        goal_radius_px=math.ceil(LANDING_GOAL_RADIUS_M*max(fx,fy)/level)
         reach=radius+goal_radius_px+2
         u1=max(0,int(math.floor(desired[0]-reach)));u2=min(w,int(math.ceil(desired[0]+reach+1)))
         v1=max(0,int(math.floor(desired[1]-reach)));v2=min(h,int(math.ceil(desired[1]+reach+1)))
@@ -79,3 +79,4 @@ def locked_surface_observed(depth,pose,target,fx,fy,footprint_m=1.,require_full=
     selected=depth[(xx-u)**2+(yy-v)**2<=radius**2]
     return (len(selected)>=25 and np.all(np.isfinite(selected)&(selected>=.1)) and
             bool(np.all(np.abs(selected-distance)<=.04)))
+

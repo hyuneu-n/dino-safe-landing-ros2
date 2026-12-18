@@ -2,6 +2,8 @@
 """ROS 2 web dashboard bridge for the Safe Landing public demo."""
 import argparse
 import io
+import logging
+from concurrent.futures import ThreadPoolExecutor
 import json
 import mimetypes
 import math
@@ -10,7 +12,8 @@ import time
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
-from obstacles import ObstacleManager
+from obstacles import ObstacleManager, points_ahead
+from flight_results import FlightResults
 from telemetry import SharedState, prior_validation
 from city_map import build_city_map
 
@@ -55,6 +58,9 @@ def build_ros_node(shared):
             self.obstacle_manager = ObstacleManager(shared, self.spawn_obstacle,
                                                      self.delete_obstacle)
             route_qos = QoSProfile(depth=1, durability=DurabilityPolicy.TRANSIENT_LOCAL)
+            self.obstacles_pub=self.create_publisher(String,'/scenario/obstacles',route_qos)
+            self.last_obstacles_payload=None
+            self.create_timer(.2,self.publish_navigation_obstacles)
             self.create_subscription(String, '/planning/global_route', self.on_route, route_qos)
             self.create_subscription(String, '/planning/goal_response', self.on_goal_response, 10)
             self.create_subscription(String, '/landing/status', self.on_landing_status, 10)
@@ -82,8 +88,15 @@ def build_ros_node(shared):
 
         def on_mission(self, msg):
             with shared.lock:
-                shared.mission = msg.data
-                shared.touch("mission")
+                shared.observe_mission(msg.data)
+                phase=msg.data.split()[0]
+                if phase in ('LANDED','ABORTED') and shared.flight_events is not None:
+                    snapshot=shared.snapshot()
+                    snapshot['events']=shared.flight_events
+                    shared.flight_events=None
+                    frame=shared.images['landing'] if snapshot['health']['landing']['state']=='ok' else None
+                    shared.result_worker.submit(shared.results.save,snapshot,shared.city,frame).add_done_callback(
+                        lambda task: logging.error('Result archive failed: %s',task.exception()) if task.exception() else None)
 
         def on_planning(self, msg):
             try:
@@ -92,6 +105,12 @@ def build_ros_node(shared):
                 value = {"status": msg.data}
             with shared.lock:
                 shared.planning = value
+                if isinstance(value,dict):
+                    code=value.get('status','UNKNOWN')
+                    if shared.last_event_values.get('planning')!=code and shared.mission.split(' ')[0]=='CRUISE':
+                        labels={'OK':'주변 경로 선택 완료','NO_SENSOR':'전방 센서 확인 대기 · 이동 보류','NO_VALID_PATH':'관측 범위 내 이동 경로 없음 · 재계획'}
+                        shared.record_event('planning',labels.get(code,'주변 경로 상태: '+str(code)))
+                        shared.last_event_values['planning']=code
                 shared.touch("planning", valid=isinstance(value, dict))
 
         @staticmethod
@@ -120,6 +139,7 @@ def build_ros_node(shared):
                 value = json.loads(msg.data)
                 with shared.lock:
                     if shared.goal_request and value.get('target_xy') == shared.goal_request['target_xy']:
+                        shared.record_event('goal',('목적지 수락: ' if value.get('accepted') else '목적지 거절: ')+value.get('reason',''))
                         shared.goal_request.update(state='accepted' if value.get('accepted') else 'rejected',
                                                    reason=value.get('reason', ''))
             except (ValueError, TypeError):
@@ -130,6 +150,13 @@ def build_ros_node(shared):
                 value = json.loads(msg.data)
                 with shared.lock:
                     shared.landing_status = value
+                    if shared.mission.split()[0] in ('SCAN','DESCEND') and value.get('evidence'):
+                        shared.landing_evidence=value['evidence']
+                    code=value.get('status','UNKNOWN')
+                    if shared.mission.split(' ')[0] in ('ARRIVE','SCAN','DESCEND') and shared.last_event_values.get('landing')!=code:
+                        labels={'VALID':'관측된 안전 착륙 후보 확보','NO_SAFE_TARGET':'목적지 주변 안전 착륙 후보 없음 · 하강 보류'}
+                        shared.record_event('landing',labels.get(code,'착륙 관측: '+str(code)))
+                        shared.last_event_values['landing']=code
                     shared.touch('landing_status')
             except (ValueError, TypeError):
                 return
@@ -197,7 +224,14 @@ def build_ros_node(shared):
                 if shared.touch(name, self.stamp(msg)):
                     shared.images[name] = jpg
 
+        def publish_navigation_obstacles(self):
+            with shared.lock:payload=json.dumps(shared.obstacles,sort_keys=True)
+            if payload!=self.last_obstacles_payload:
+                self.obstacles_pub.publish(String(data=payload))
+                self.last_obstacles_payload=payload
+
         def select_destination(self, spot):
+            self.publish_navigation_obstacles()
             msg = PointStamped()
             msg.header.frame_id = "world"
             msg.header.stamp = self.get_clock().now().to_msg()
@@ -249,6 +283,17 @@ def make_handler(shared, node):
 
         def do_GET(self):
             path = urlparse(self.path).path
+            if path == '/api/results':
+                self.send_bytes(200,json.dumps(shared.results.list(),ensure_ascii=False).encode(),'application/json')
+                return
+            if path.startswith('/api/results/'):
+                parts=path.split('/')
+                file=shared.results.file(*parts[3:]) if len(parts)==5 else None
+                if file:
+                    self.send_bytes(200,file.read_bytes(),mimetypes.guess_type(file.name)[0])
+                else:
+                    self.send_error(404)
+                return
             if path == '/api/map':
                 self.send_bytes(200, json.dumps(shared.city, ensure_ascii=False).encode(), 'application/json; charset=utf-8')
                 return
@@ -301,7 +346,22 @@ def make_handler(shared, node):
                     self.send_bytes(200,json.dumps(node.obstacle_manager.delete_one(body.get('name'))).encode(),'application/json')
                     return
                 if path == "/api/obstacles":
+                    if body.get('along_route') is True:
+                        with shared.lock:
+                            if shared.mission.split()[0]!='CRUISE' or not shared.odom:
+                                raise ValueError('순항 중에 경로 앞 장애물을 배치할 수 있습니다.')
+                            points=points_ahead(shared.route['waypoints_xy'],shared.odom[:2])
+                        for x,y in points:
+                            spec=dict(x=x,y=y,width=2.,depth=2.,height=30.)
+                            try:node.obstacle_manager.preview(spec)
+                            except ValueError:continue
+                            body=spec
+                            break
+                        else:raise ValueError('진행 경로 앞에 배치 가능한 지면이 없습니다.')
                     result = {"ok": True, "obstacle": node.obstacle_manager.place(body)}
+                    with shared.lock:
+                        o=result['obstacle']
+                        shared.record_event('obstacle',f"장애물 출현 · ({o['x']:.1f}, {o['y']:.1f}) · 높이 {o['height']:.1f}m")
                     self.send_bytes(200, json.dumps(result).encode(), "application/json")
                     return
                 if path == "/api/obstacles/clear":
@@ -354,6 +414,8 @@ def main():
     city = build_city_map(world, manifest)
     evidence = prior_validation(args.validation, city['world_sha256'])
     shared = SharedState(manifest, city=city, validated=evidence)
+    shared.results=FlightResults(ROOT.parent/'artifacts/flight_results')
+    shared.result_worker=ThreadPoolExecutor(max_workers=1)
     from ground_service import GroundService
     shared.ground_service=GroundService(str(world),city,shared)
     rclpy, node = build_ros_node(shared)
@@ -368,9 +430,13 @@ def main():
     finally:
         server.shutdown()
         node.destroy_node()
+        shared.result_worker.shutdown()
         if rclpy.ok():
             rclpy.shutdown()
 
 
 if __name__ == "__main__":
     main()
+
+
+

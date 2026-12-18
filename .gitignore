@@ -14,3 +14,12 @@ eval/results*/
 # Reproducible rendered videos and their generated scene assets
 artifacts/metropolis_tour/
 artifacts/autonomous_*/
+
+# AI assistant files (not part of the project)
+.agents/
+.claude/
+.codex/
+.aws/
+AGENTS.md
+CONTEXT.md
+docs/superpowers/

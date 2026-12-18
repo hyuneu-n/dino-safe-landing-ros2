@@ -11,15 +11,22 @@ export GAZEBO_MODEL_DATABASE_URI=http://127.0.0.1:9 GAZEBO_MODEL_PATH="$HOME/.ga
 export GROUND_ONLY_MODE=1 WAIT_FOR_DESTINATION=1 ENABLE_INTRUDER_DEMO=0 SAVE_FRAMES=0
 export GLOBAL_PLANNER_WORLD="$ROOT/worlds/generated/metropolis_seed0.world"
 export MISSION_START_X=-210 MISSION_START_Y=-88 LANDING_TARGET_X=172 LANDING_TARGET_Y=68 LANDING_SURFACE_Z=0 LANDING_ORIGIN_CLEARANCE=.35
+export LANDING_GOAL_RADIUS_M=6.0
 export LOCAL_PLANNER_ALGORITHM=velocity_rollout LOCAL_PLANNER_HORIZON=2
 python3 - "$PORT" "$GAZEBO_MASTER_URI" <<'PY'
-import socket,sys
+import socket,sys,time
 from urllib.parse import urlparse
 u=urlparse(sys.argv[2])
-for port in (int(sys.argv[1]),u.port):
- with socket.socket() as s:
-  s.settimeout(.2)
-  if s.connect_ex(('127.0.0.1',port))==0:raise SystemExit(f'Port {port} already in use; preserve its process.')
+ports=(int(sys.argv[1]),u.port)
+for attempt in range(25):
+ busy=[]
+ for port in ports:
+  with socket.socket() as sock:
+   sock.settimeout(.2)
+   if sock.connect_ex(('127.0.0.1',port))==0:busy.append(port)
+ if not busy:break
+ time.sleep(1)
+else:raise SystemExit(f'Ports {busy} remain occupied; preserve their processes.')
 PY
 RUN="$ROOT/artifacts/dashboard_light_20261103/demo_$(date +%Y%m%d_%H%M%S)";mkdir -p "$RUN"
 export WAYPOINTS_FILE="$RUN/delivery_route.json" GAZEBO_LOG_PATH="$RUN/gazebo" ROS_LOG_DIR="$RUN/ros"
@@ -38,3 +45,4 @@ python3 mission_controller.py > "$RUN/mission.log" 2>&1 & PIDS+=("$!")
 printf '{"launcher_pid":%s,"port":%s,"ros_domain":%s,"run":"%s"}\n' "$$" "$PORT" "$ROS_DOMAIN_ID" "$RUN" > "$ROOT/artifacts/dashboard_light_20261103/demo_running.json"
 echo "Ready after sensor connection: http://127.0.0.1:$PORT | log $RUN"
 while kill -0 "${PIDS[0]}" 2>/dev/null && kill -0 "${PIDS[2]}" 2>/dev/null && kill -0 "${PIDS[3]}" 2>/dev/null && kill -0 "${PIDS[4]}" 2>/dev/null;do sleep 3;done
+

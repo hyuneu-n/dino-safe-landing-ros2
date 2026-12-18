@@ -48,6 +48,8 @@ from landing_geometry import pose_at_depth_time
 from geometric_rollout_planner import MotionConfig,plan_rollout,motion_step,wrap,timed_rollout,execution_observed
 from motion_feedback import PoseFeedback
 from mission_goal import prepare_goal, prepare_ground_goal, anchor_route
+from scenario_navigation import validated_obstacles,ProgressWatchdog
+from local_bypass import bypass_targets
 
 LOCAL_PLANNER_ALGORITHM=os.environ.get('LOCAL_PLANNER_ALGORITHM','velocity_rollout')
 
@@ -152,6 +154,13 @@ class MissionController(Node):
         self.front_depth_time = None  # ROS clock seconds — 센서 stale 시 안전 정지
         self.front_depth_stamp = None
         self.front_depth_valid=False
+        self.navigation_obstacles=[];self.obstacle_revision=0;self.goal_obstacle_revision=0
+        self.navigation_pending=False;self.navigation_attempts=0;self.navigation_abort_reason=None
+        self.navigation_watchdog=ProgressWatchdog()
+        self.bypass_points=[]
+        self.bypass_rejoin=None
+        self.last_bypass_plan=None
+        self.create_subscription(String,'/scenario/obstacles',self.on_navigation_obstacles,route_qos)
         self.plan_generation=0
         self.goal_executor = ThreadPoolExecutor(max_workers=1)
         self.goal_future = None
@@ -245,6 +254,10 @@ class MissionController(Node):
                      surface_z_m=getattr(self,'surface_z',float(os.environ.get('LANDING_SURFACE_Z','0'))),
                      ground_only=getattr(self,'ground_only',False),
                      cruise_altitude_m=CRUISE_ALT, scan_altitude_m=getattr(self,'scan_alt',SCAN_ALT),
+                     settings=dict(cruise_m=CRUISE_ALT, horizon=self.planner_cfg.horizon,
+                                   segment_s=self.motion_cfg.segment_sec, replan_s=LOCAL_PLANNER_REPLAN_SEC,
+                                   speed_mps=self.motion_cfg.speed_targets, yaw_deg_s=self.motion_cfg.yaw_targets,
+                                   landing_radius_m=float(os.environ.get('LANDING_GOAL_RADIUS_M','1.5'))),
                      world_sha256=world_hash, frame='world', generation=self.plan_generation)
         self.pub_global_route.publish(String(data=json.dumps(value)))
 
@@ -304,6 +317,7 @@ class MissionController(Node):
             self.log_control('WARMUP_SERVICE')
             return
         before = time.monotonic()
+        if self.manage_navigation():return
         self.tick()
         self.log_control('TICK', dt=dt, elapsed_ms=(time.monotonic()-before)*1000,
                          position=self.pos, command=self.last_command_pose)
@@ -366,7 +380,7 @@ class MissionController(Node):
         markers = MarkerArray(markers=[delete])
         valid = self._line_marker(1, "valid_candidates", (0.55, 0.65, 0.75, 0.22), 0.045, stamp)
         blocked = self._line_marker(2, "blocked_candidates", (0.95, 0.18, 0.12, 0.20), 0.035, stamp)
-        indices=np.linspace(0,len(result.candidates)-1,min(64,len(result.candidates)),dtype=int) if result.candidates else []
+        indices=np.linspace(0,len(result.candidates)-1,len(result.candidates),dtype=int) if result.candidates else []
         for index in indices:
             candidate,world=result.candidates[index],world_paths[index]
             if hasattr(candidate, 'trajectory_xy'):
@@ -554,7 +568,7 @@ class MissionController(Node):
             "horizon": self.planner_cfg.horizon,
             "plan_ms": round(elapsed_ms, 3),
             "candidate_count": len(result.candidates),
-            "visualized_candidate_count":min(64,len(result.candidates)),
+            "visualized_candidate_count":len(result.candidates),
             "controller_wall_s":now,
             "worker_submit_to_apply_ms": (time.monotonic()-context['submitted_mono'])*1000
                 if completed is not None else None,
@@ -566,6 +580,7 @@ class MissionController(Node):
             "position": [round(v, 3) for v in self.pos],
             "yaw_deg": round(math.degrees(self.heading), 3),
             "goal_world": [round(float(v), 3) for v in goal_world_xy],
+            "local_bypass": bool(self.bypass_points),
             "selected_steering_deg": list(selected.steering_deg) if selected else None,
             "total_cost": round(selected.total_cost, 5) if selected else None,
             "goal_cost": round(selected.goal_cost, 5) if selected else None,
@@ -681,6 +696,60 @@ class MissionController(Node):
             self.last_avoid_log = now
         return self.avoid_swerve_y, log
 
+    def on_navigation_obstacles(self,msg):
+        try:values=validated_obstacles(json.loads(msg.data))
+        except (ValueError,TypeError,KeyError,AttributeError) as exc:
+            self.get_logger().error('Invalid scenario obstacles: '+str(exc));return
+        if values==self.navigation_obstacles:return
+        self.navigation_obstacles=values;self.obstacle_revision+=1
+    def manage_navigation(self):
+        now = time.monotonic()
+        if self.navigation_abort_reason:
+            self.say('ABORTED — '+self.navigation_abort_reason)
+            self.set_pose(*self.pos, yaw=self.heading)
+            return True
+        if self.state != 'CRUISE':
+            self.navigation_watchdog.reset(now, self.pos[:2])
+            return False
+        if not self.navigation_watchdog.stalled(now, self.pos[:2]):
+            return False
+        self.state = 'ABORTED'
+        self.command_speed = self.command_yaw_rate = 0.
+        self.navigation_abort_reason = 'NO_TRANSLATION_PROGRESS'
+        self.say('ABORTED — '+self.navigation_abort_reason)
+        self.set_pose(*self.pos, yaw=self.heading)
+        return True
+
+    def local_goal(self):
+        if self.bypass_points and dist2(self.pos, self.bypass_points[0]) < 1.5:
+            self.bypass_points.pop(0)
+            if not self.bypass_points:
+                self.wp_idx = self.bypass_rejoin
+                self.bypass_rejoin = None
+                self._log_plan({'status':'LOCAL_BYPASS_REJOIN','position':self.pos,
+                                'generation':self.plan_generation})
+            self.last_plan_time = -math.inf
+        if self.bypass_points:
+            return self.bypass_points[0]
+        result = self.latest_plan
+        if (result is not None and result is not self.last_bypass_plan and
+                result.costmap is not None and self.wp_idx < len(self.waypoints)-1):
+            self.last_bypass_plan = result
+            ref = self.plan_reference
+            remaining = [tuple(self.pos[:2]), *self.waypoints[self.wp_idx:]]
+            local = [world_to_local(point, ref[:2], ref[2]) for point in remaining]
+            bypass = bypass_targets(result.costmap, local)
+            if bypass:
+                points, rejoin = bypass
+                self.bypass_points = list(map(tuple, local_to_world(points, ref[:2], ref[2]).tolist()))
+                self.bypass_rejoin = self.wp_idx + rejoin - 1
+                self.latest_plan = None
+                self.last_plan_time = -math.inf
+                self._log_plan({'status':'LOCAL_BYPASS_START','position':self.pos,
+                                'generation':self.plan_generation,'targets':self.bypass_points})
+                return self.bypass_points[0]
+        return self.waypoints[self.wp_idx]
+
     def consume_global_goal(self):
         future = self.goal_future
         if future is None or not future.done():
@@ -688,6 +757,11 @@ class MissionController(Node):
         requested, generation = self.goal_request_context
         self.goal_future = None
         try:
+            if getattr(self,'goal_obstacle_revision',0)!=getattr(self,'obstacle_revision',0):
+                self.goal_obstacle_revision=self.obstacle_revision
+                self.goal_request_context=(requested,self.plan_generation)
+                self.goal_future=self.goal_executor.submit(prepare_ground_goal if self.ground_only else prepare_goal,os.environ['GLOBAL_PLANNER_WORLD'],tuple(self.pos[:2]),requested,list(self.navigation_obstacles))
+                return
             grid, path, status = future.result()
             if path is None:
                 raise ValueError('전체 경로 생성 실패: '+str(status))
@@ -700,6 +774,10 @@ class MissionController(Node):
                 if not status.get('ground_only'):raise ValueError('지상 목적지 검증 정보가 없습니다')
                 self.publish_ground_goal(requested,status['surface_z_m'])
             self.target_xy = requested
+            self.navigation_pending=False
+            self.navigation_watchdog.reset(time.monotonic(),self.pos[:2])
+            self.bypass_points = []
+            self.bypass_rejoin = None
             self.waypoints = route
             self.wp_idx = 1
             self.local_plan_target = None
@@ -715,6 +793,8 @@ class MissionController(Node):
         except Exception as exc:
             self.publish_goal_response(requested, False, str(exc))
             self.get_logger().warn('Goal request rejected: '+str(exc))
+            if getattr(self,'navigation_pending',False):
+                self.navigation_pending=False;self.state='ABORTED';self.navigation_abort_reason='GLOBAL_REPLAN_FAILED';self.get_logger().error('추가 장애물 우회 경로 생성 실패: '+str(exc))
 
     # ---- 목적지 클릭 수신 (RViz Publish Point) ----
     def on_click_point(self, msg: PointStamped):
@@ -724,6 +804,7 @@ class MissionController(Node):
                 f"목적지 클릭 무시 (state={self.state} — 도착 절차 시작 후엔 재지정 불가)")
             return
         requested=(msg.point.x,msg.point.y)
+        if not getattr(self,'navigation_pending',False):self.navigation_attempts=0
         if not all(math.isfinite(v) for v in requested):return
         world=os.environ.get('GLOBAL_PLANNER_WORLD')
         if world and LOCAL_PLANNER_ALGORITHM=='velocity_rollout':
@@ -740,7 +821,9 @@ class MissionController(Node):
                 self.publish_goal_response(requested, True, '준비된 전체 경로로 이륙')
                 return
             self.goal_request_context = (requested, self.plan_generation)
-            self.goal_future = self.goal_executor.submit(prepare_ground_goal if getattr(self,'ground_only',False) else prepare_goal, world, tuple(self.pos[:2]), requested)
+            self.goal_obstacle_revision=getattr(self,'obstacle_revision',0)
+            extra=getattr(self,'navigation_obstacles',[])
+            self.goal_future = self.goal_executor.submit(prepare_ground_goal if getattr(self,'ground_only',False) else prepare_goal, world, tuple(self.pos[:2]), requested, **({'extra':list(extra)} if extra else {}))
             return
         self.target_xy = requested
         # 출발 대기 중 선택하면 검증된 기본 도심 경로를 유지하고 마지막 목적지만 붙인다.
@@ -974,7 +1057,7 @@ class MissionController(Node):
                          f"pos=({self.pos[0]:.0f},{self.pos[1]:.0f})")
                 self.step_toward(step_x, step_y, CRUISE_ALT, SPEED_CRUISE, yaw=self.heading)
             else:
-                result = self.compute_local_plan((wx, wy))
+                result = self.compute_local_plan(self.local_goal())
                 if self.state=='ABORTED':self.set_pose(*self.pos,yaw=self.heading);return
                 if result is None or result.status != "OK" or self.local_plan_target is None:
                     self.command_speed=0.
@@ -1007,7 +1090,7 @@ class MissionController(Node):
                         self.heading = self.local_plan_yaw
                         self.step_toward(tx, ty, CRUISE_ALT, SPEED_CRUISE, yaw=self.heading)
 
-            if dist_to_wp < WAYPOINT_ARRIVE_DIST:
+            if not self.bypass_points and dist_to_wp < WAYPOINT_ARRIVE_DIST:
                 if self.wp_idx >= len(self.waypoints) - 1:
                     self.state = "ARRIVE"
                     self.get_logger().info("경로 완주 → 목적지 상공 도착")
@@ -1121,3 +1204,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+

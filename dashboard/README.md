@@ -56,3 +56,4 @@ python3 eval/run_dashboard_session.py <새_학교녹화_이름> --record --verif
 ```
 
 외부 모니터는 `artifacts/dashboard_finalization_20261102/progress.md`와 `progress.json`을 읽는다. PID는 실행 환경 namespace 기준이고 전체 경로·회차·로그를 함께 기록한다. 최초 sandbox 환경의 HTTP bind 실패, 개발 중 실패, 최종 검증 회차를 합산하지 않는다.
+\n\n## 추가 장애물 우회 (2026-11-06)\nUI로 생성한 장애물은 알려진 시나리오 입력으로 /scenario/obstacles에 전달하며, 높이가 순항면과 겹치면 A* 격자에 반영합니다. 비행 중 배치가 바뀌면 현재 위치에서 전체 경로를 재계산합니다. 실제 이동의 전방 Depth 충돌 검사는 유지합니다. 이는 미지 장애물의 전역 SLAM 구현을 뜻하지 않습니다. 8초간 1m 미만 이동하면 재계획하며, 재계획 2회 후에도 정체되면 명시적으로 중단합니다.\n

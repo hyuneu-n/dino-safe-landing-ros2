@@ -70,7 +70,13 @@ def test_legacy_tick_and_target_behavior_only_gain_explicit_ground_guards():
  new=ast.parse((root/'mission_controller.py').read_text())
  def method(tree,name):return next(n for c in tree.body if isinstance(c,ast.ClassDef) and c.name=='MissionController' for n in c.body if isinstance(n,ast.FunctionDef) and n.name==name)
  class Restore(ast.NodeTransformer):
+  def visit_If(self,node):
+   if ast.unparse(node.test)=='not self.bypass_points and dist_to_wp < WAYPOINT_ARRIVE_DIST':
+    node.test=ast.parse('dist_to_wp < WAYPOINT_ARRIVE_DIST',mode='eval').body
+   return self.generic_visit(node)
   def visit_Call(self,node):
+   if ast.unparse(node)=='self.compute_local_plan(self.local_goal())':
+    return ast.parse('self.compute_local_plan((wx, wy))',mode='eval').body
    if isinstance(node.func,ast.Name) and node.func.id=='getattr' and len(node.args)>1 and isinstance(node.args[1],ast.Constant) and node.args[1].value=='scan_alt':return ast.Name(id='SCAN_ALT',ctx=ast.Load())
    return self.generic_visit(node)
  assert ast.dump(method(old,'tick'),include_attributes=False)==ast.dump(Restore().visit(method(new,'tick')),include_attributes=False)
